@@ -8,6 +8,8 @@
 
 ### Customizing
 
+- [Tutorials](https://github.com/ValveSoftware/SteamOS/wiki/Tutorials)
+
 ### Other Resources
 
 - [SteamOS bugtracker](https://github.com/ValveSoftware/SteamOS/issues)
