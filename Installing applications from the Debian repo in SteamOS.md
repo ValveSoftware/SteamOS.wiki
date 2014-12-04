@@ -54,6 +54,6 @@ This is a tutorial in how to add the Debian repos to SteamOS and install applica
 
 You can find applications using the website [here](https://www.debian.org/distrib/packages) or by running this command:
 
-    `apt-cache search -t wheezy (application) | more`
+    apt-cache search -t wheezy (application) | more
 
 Unfortunately the add/remove packages GUI pre-installed won't let you see any of the packages from the Debian repo. It would work if we set the pin priority to 110, but -10 safer.
