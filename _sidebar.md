@@ -8,7 +8,7 @@
 
 ### Customizing
 
-- [Tutorials](https://github.com/ValveSoftware/SteamOS/wiki/Tutorials)
+- [[Tutorials | Tutorials]]
 
 ### Other Resources
 
