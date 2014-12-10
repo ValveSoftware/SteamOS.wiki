@@ -6,6 +6,18 @@ Known-working Hardware
 - [Steam Machine Prototype Parts List](http://www.reddit.com/r/Steam/comments/1shthm/steam_machine_prototype_parts_list/)
 - [Steam Machine Tear down](http://www.ifixit.com/Teardown/Steam+Machine+Teardown/20473)
 
+## OEM Steam Machines
+
+### Alienware Alpha
+
+- Core hardware features (video, nVIDIA graphics, audio) work out of the box
+- Can change colour of LED's in Settings
+- HDMI Input is _supposed_ to work, according to [Valve](http://steamcommunity.com/groups/steamuniverse/discussions/1/624076027610447105/#c624076027926924841), but [some are having issues getting this working](https://github.com/ValveSoftware/SteamOS/issues/249).
+
+- Comes with Windows 8.1 and custom software to launch Steam in Big Picture mode, but SteamOS can be installed with no issue as of alchemist 145.
+- OEM OS recovery media can be created with Alienware Respawn (included software), and an 8GB or higher USB key.
+- Be sure to login to Steam at least once under the original OEM install, or you won't be able to get the included games.
+
 ## PC Components
 
 ### Motherboards
