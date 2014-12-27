@@ -57,3 +57,7 @@ You can find applications using the website [here](https://www.debian.org/distri
     apt-cache search -t wheezy (application) | more
 
 Unfortunately the add/remove packages GUI pre-installed won't let you see any of the packages from the Debian repo. It would work if we set the pin priority to 110, but -10 safer.
+
+N.B. Valve issued updates in January 2014 which means there is no need to use apt-pinning for wheezy repo.  
+
+Credit to Shark http://steamcommunity.com/groups/steamuniverse/discussions/1/648814396114274132/
