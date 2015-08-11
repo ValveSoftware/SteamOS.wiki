@@ -20,11 +20,11 @@ To install SteamOS on your own, you will need:
 * The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 1 TB image on a same-size hard drive.
 * The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a EFI-compatible motherboard.
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
-## Downloading SteamOS
 
-##### Official sources and releases
+## Obtaining SteamOS
 ***
 
+##### Official sources and releases
 * [Official installers](store.steampowered.com/steamos)
 * [SteamOSDVD.ISO SteamOS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)   Legacy installer provided by Valve providing support for BIOS machines, Dual Boot support and DVD/USB drive compatible.
 
