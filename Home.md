@@ -4,11 +4,11 @@
 ### Mission Statement
 
 ![SteamOS Banner](https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg)
-```
-Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. While the Steam for Linux community page has a guides section, [Steam Universe does](https://steamcommunity.com/groups/steamuniverse) not.
 
--ProfessorKaos
-```
+> Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. While the Steam for Linux community page has a guides section, [Steam Universe does](https://steamcommunity.com/groups/steamuniverse) not.
+
+> -ProfessorKaos
+
 ### Community
 
 * [Steam Universe](https://steamcommunity.com/groups/steamuniverse)
