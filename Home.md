@@ -13,15 +13,7 @@ ProfessorKaos64
 
 ### Useful Links
 
-* [How to install SteamOS in VirtualBox](http://www.extremetech.com/gaming/172890-how-to-install-steamos-in-virtualbox)
-* [How to install SteamOS in VirtualBox Version 2](http://steamcommunity.com/sharedfiles/filedetails/?id=204085700)
-* [Info on Kernel upgrades](http://kernelnewbies.org/)  
-
-### Key installation notes
-
-* The [official zip archive](store.steampowered.com/steamos) download uses Clonezilla to lay down a 1 TB image on a same-size hard drive only. Please review the requirements page carefully.
-* The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a EFI-compatible motherboard.
-* The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
+* [Installation](https://github.com/ValveSoftware/SteamOS/wiki/Installation)
 
 ### Alternative Installers  
 * [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
