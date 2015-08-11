@@ -8,8 +8,10 @@
 
 Since SteamOS is designed for playing games, it does not have many built-in functions beyond web browsing and playing games; for example, there is no file manager or image viewer installed by default. Users can, however, access the available GNOME desktop environment and perform tasks like installing other software. Though the OS does not, in its current form, support streaming services (besides their own in the Store), Valve is in talks with streaming companies such as Spotify and Netflix to bring their features to SteamOS. The OS natively supports Nvidia, Intel, and AMD graphics processors.[<sup>1</sup>](#cite1)
 
-[![What is SteamOS -The Linux Gamer ?](http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg)](www.youtube.com/watch?v=vrEEKIinjvE) 
-What is SteamOS? (Superb community video).
+<a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="400" height="200" /></a>
+#####Video: What is SteamOS?
+
+[![What is SteamOS -The Linux Gamer ?]
 
 ### About this wiki
 Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. Most primary resources are located in the table of contents sidebar to your right. While the Steam for Linux community page has a guides section, [Steam Universe does](https://steamcommunity.com/groups/steamuniverse) not. 
