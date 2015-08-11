@@ -7,19 +7,3 @@ Contributions and documentation are very welcome. This wiki is very much communi
 Regards,  
 ProfessorKaos64
 
-### Community
-
-* [Steam Universe](https://steamcommunity.com/groups/steamuniverse)
-
-### Useful Links
-
-* [Installation](https://github.com/ValveSoftware/SteamOS/wiki/Installation)
-
-### Alternative Installers  
-* [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
-Community SteamOS (respin) installer for non-Uefi systems, EFI, USB, DVD-compatible, Vbox Support, dual-boot, custom partition, Etc. 
-* [VaporOS SteamOS](https://github.com/sharkwouter/steamos-installer)  
-Community (respin) providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is based on Stephenson's Rocket/Ye Olde. 
-* [SteamOSDVD.ISO SteamOS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
-Legacy installer provided by Valve providing support for BIOS machines, Dual Boot support and DVD/USB drive compatible.
-
