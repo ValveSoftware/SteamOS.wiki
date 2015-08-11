@@ -10,13 +10,13 @@
 
 - [Steam for Linux Guides section](https://steamcommunity.com/linux)
 
-### Other Resources (official)
+### Valve Resources
 
 - [SteamOS bugtracker](https://github.com/ValveSoftware/SteamOS/issues)
 - [SteamOS on Github](https://github.com/ValveSoftware/SteamOS)
 - [SteamOS kernel](https://github.com/ValveSoftware/steamos_kernel)
 
-### Other Resources (community)
+### Community Resources
 
 - [Stephenson's Rocket](https://github.com/directhex/steamos-installer)
 - [VaporOS](https://steamcommunity.com/groups/vaporos)
