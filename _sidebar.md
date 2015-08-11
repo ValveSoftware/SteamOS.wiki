@@ -14,7 +14,7 @@
 * [Steam Controller](store.steampowered.com/universe/controller)
 * [Steam Link](store.steampowered.com/universe/link)
 
-### Customizing SteaamOS
+### Customizing SteamOS
 
 - [Steam for Linux Guides section](https://steamcommunity.com/linux)
 
