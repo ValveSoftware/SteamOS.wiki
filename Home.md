@@ -2,8 +2,18 @@
 
 ![SteamOS Banner](https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg)
 
+### About SteamOS
+
+[SteamOS](https://en.wikipedia.org/wiki/SteamOS) is designed primarily for playing video games. Users will be able to stream games from their Windows or Mac computers to one running SteamOS, and it will incorporate the same family sharing and restrictions as Steam on the desktop. Valve claims that it has "achieved significant performance increases in graphics processing" through SteamOS. The operating system is open source, allowing users to build on or adapt the source code.
+
+Since SteamOS is designed for playing games, it does not have many built-in functions beyond web browsing and playing games; for example, there is no file manager or image viewer installed by default. Users can, however, access the available GNOME desktop environment and perform tasks like installing other software. Though the OS does not, in its current form, support streaming services, Valve is in talks with streaming companies such as Spotify and Netflix to bring their features to SteamOS. The OS natively supports Nvidia, Intel, and AMD graphics processors.[<sup>1</sup>](#cite1)
+
+
+### About this wiki
 Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. Most primary resources are located in the table of contents sidebar to your right. While the Steam for Linux community page has a guides section, [Steam Universe does](https://steamcommunity.com/groups/steamuniverse) not. 
 
 Regards,  
 ProfessorKaos64
 
+### References
+1. <a name="cite1"></a>[SteamOS (Wikipedia)](https://en.wikipedia.org/wiki/SteamOS)
