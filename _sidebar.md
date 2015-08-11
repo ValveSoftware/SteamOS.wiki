@@ -1,5 +1,5 @@
 # Table of Contents
-### Using SteamOS
+### SteamOS
 
 - [[HOME | Home]]
 - [[Getting Started | GettingStarted]]
@@ -7,6 +7,12 @@
 - [FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
 - [Steam Universe (Community)](http://steamcommunity.com/groups/steamuniverse/discussions/1/)
 - [Steam Hardware (Community)](http://steamcommunity.com/app/223300/discussions/)
+
+### Hardware
+
+* [Steam Machines](store.steampowered.com/universe/machine)
+* [Steam Controller](store.steampowered.com/universe/controller)
+* [Steam Link](store.steampowered.com/universe/link)
 
 ### Customizing
 
