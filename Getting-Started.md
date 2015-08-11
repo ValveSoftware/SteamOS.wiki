@@ -22,7 +22,7 @@ To install SteamOS on your own, you will need:
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
 ## Downloading SteamOS
 
-#### Official sources and releases
+### Official sources and releases
 ***
 
 * [Official installers](store.steampowered.com/steamos)
