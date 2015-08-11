@@ -3,18 +3,25 @@
 
 - [[Getting Started | GettingStarted]]
 - [FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
-- [SteamOS - Steam Group Sub Forum Discussions](http://steamcommunity.com/groups/steamuniverse/discussions/1/)
-- [Steam Hardware - Steam Group Discussions](http://steamcommunity.com/app/223300/discussions/)
+- [Steam Universe (Community)](http://steamcommunity.com/groups/steamuniverse/discussions/1/)
+- [Steam Hardware (Community)](http://steamcommunity.com/app/223300/discussions/)
 
 ### Customizing
 
-- [[Tutorials | Tutorials]]
+- [Steam for Linux Guides section](https://steamcommunity.com/linux)
 
-### Other Resources
+### Other Resources (official)
 
 - [SteamOS bugtracker](https://github.com/ValveSoftware/SteamOS/issues)
 - [SteamOS on Github](https://github.com/ValveSoftware/SteamOS)
+- [SteamOS kernel](https://github.com/ValveSoftware/steamos_kernel)
+
+### Other Resources (community)
+
 - [Stephenson's Rocket](https://github.com/directhex/steamos-installer)
-- [r/steamos](http://reddit.com/r/steamos)
-- [r/steam](http://reddit.com/r/steam)
+- [VaporOS](https://steamcommunity.com/groups/vaporos)
+- [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools)
+- [/r/steamos](http://reddit.com/r/steamos)
+- [/r/linux_gaming](http://reddit.com/r/linux_gaming)
+- [/r/steam](http://reddit.com/r/steam)
 - [Debian](http://www.debian.org) 
