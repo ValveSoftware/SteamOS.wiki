@@ -1,7 +1,7 @@
 # Table of Contents
+[[HOME | Home]]
 ### SteamOS
 
-- [[HOME | Home]]
 - [[Getting Started | GettingStarted]]
 - [[Installation | Installation-Standard ]]
 - [FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
