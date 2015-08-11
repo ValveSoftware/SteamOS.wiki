@@ -2,7 +2,7 @@
 ### Using SteamOS
 
 - [[Getting Started | GettingStarted]]
-- [[Installation | Installation ]]
+- [[Installation | Installation-Standard ]]
 - [FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
 - [Steam Universe (Community)](http://steamcommunity.com/groups/steamuniverse/discussions/1/)
 - [Steam Hardware (Community)](http://steamcommunity.com/app/223300/discussions/)
