@@ -22,26 +22,27 @@ To install SteamOS on your own, you will need:
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
 ## Downloading SteamOS
 
-### Official sources and releases
+##### Official sources and releases
 ***
 
 * [Official installers](store.steampowered.com/steamos)
 * [SteamOSDVD.ISO SteamOS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)   Legacy installer provided by Valve providing support for BIOS machines, Dual Boot support and DVD/USB drive compatible.
 
-#### Alternative Installers  
+##### Alternative Installers  
 * [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
 Community SteamOS (respin) installer for non-Uefi systems, EFI, USB, DVD-compatible, Vbox Support, dual-boot, custom partition, Etc. 
 * [VaporOS SteamOS](https://github.com/sharkwouter/steamos-installer)  
 Community (respin) providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is based on Stephenson's Rocket/Ye Olde. 
-## Creating a USB key
 
+## Creating a USB key
+***
 There are many methods to create a USB key, some better than others. Below are what are generally considered good methods by the community at large.
 
 #### For Windows
 #### For OSX
 #### For Linux
 
-#####Using unzip (main installers)
+######Using unzip (main installers)
 
 1. Locate you usb drive (e.g. /dev/sdX)
 ```
@@ -55,7 +56,7 @@ lsblk
 sudo unzip MyZipFile.zip -d /dev/sdX
 ```
 
-#####Using dd (ISO image installations)
+######Using dd (ISO image installations)
 
 1. Download the installation media desired from Valve or the community installer pages
 2. Open a terminal window and use the following syntax below.
@@ -68,9 +69,6 @@ Create the image
 ```
 sudo dd if=/path/to/installation/media.iso of=/dev/sdX
 ``` 
-
-## Booting Onto the USB media
-***
 
 ## Installation
 
