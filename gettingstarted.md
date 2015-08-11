@@ -73,5 +73,13 @@ sudo dd if=/path/to/installation/media.iso of=/dev/sdX
 ***
 
 ## Installation
+
+See the below wiki pages for installation (official and non-official)
+
+* [Official Valve documentation](http://store.steampowered.com/steamos/buildyourown)
+* [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-Standard) - Standard installation
+* [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VMware) - VMware installation
+* [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VirtualBox) - VirtualBox installation
+
 ***
 
