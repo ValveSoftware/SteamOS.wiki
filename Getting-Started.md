@@ -1,5 +1,3 @@
-## Getting Started
-***
 To install SteamOS on your own, you will need:
 
 * A compatible CD-ROM drive and/or USB drive
