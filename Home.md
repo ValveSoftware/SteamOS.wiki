@@ -14,10 +14,9 @@ Contributions and documentation are very welcome. This wiki is very much communi
 
 ### Key installation notes
 
-* The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 1 TB image on a same-size hard drive.
+* The [official zip archive](store.steampowered.com/steamos) download uses Clonezilla to lay down a 1 TB image on a same-size hard drive only. Please review the requirements page carefully.
 * The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a EFI-compatible motherboard.
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
-
 
 ### Alternative Installers  
 * [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
