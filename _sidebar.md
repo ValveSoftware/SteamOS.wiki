@@ -14,7 +14,7 @@
 
 ### Customization
 
-- [Steam for Linux Guides section](https://steamcommunity.com/linux)
+- [Steam for Linux Guides section](https://steamcommunity.com/app/221410/guides/)
 
 ### Valve Resources
 
