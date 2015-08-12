@@ -19,7 +19,9 @@
 ### Valve Resources
 
 - [SteamOS bugtracker](https://github.com/ValveSoftware/SteamOS/issues)
-- [SteamOS on Github](https://github.com/ValveSoftware/SteamOS)
+- [Steam for Linux bugtracker](https://github.com/ValveSoftware/steam-for-linux/issues)
+- [Steam for Linux (GitHub)](https://github.com/ValveSoftware/steam-for-linux)
+- [SteamOS (Github)](https://github.com/ValveSoftware/SteamOS)
 - [SteamOS kernel](https://github.com/ValveSoftware/steamos_kernel)
 
 ### Community
