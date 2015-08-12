@@ -30,3 +30,4 @@
 - [/r/linux_gaming](http://reddit.com/r/linux_gaming)
 - [/r/steam](http://reddit.com/r/steam)
 - [Debian](http://www.debian.org) 
+- [Distrowatch (SteamOS)](distrowatch.com/steamos)
