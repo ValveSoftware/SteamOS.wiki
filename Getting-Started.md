@@ -6,7 +6,7 @@ While this wiki is a nice resource for those looking at utilizing SteamOS, pleas
 ***
 The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
-######System Requirements
+#####System Requirements
 * Intel or AMD 64-bit capable processor
 * 4 GB (or more) RAM
 * 500 GB or larger hard disk
@@ -17,12 +17,12 @@ The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered
 ## Assessing your system for compatibility
 ***
 
-######Hard drives
+#####Hard drives
 For standard installation, a 500 GB hard drive is required to copy the pre-made Clonezilla image. However, the custom installer, and ISO image of SteamOS will allow you to specify smaller hard drives. You can specify as low as a 40 GB hard drive, however this will severely limit what you can install, and can impact the update process significantly for future upgrades.
 
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
-######Graphics cards
+#####Graphics cards
 Experiences with older or non-supported GPUs may vary. It is best to compare the version package [here](distrowatch.com/steamos), under the official release (currently Alchemist), to the details page of your manufacturers driver. Pages, such as Nvidia's drive release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
 
 Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems like GNU\Linux distributions.
