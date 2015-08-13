@@ -41,9 +41,9 @@ Community (respin) providing many improvements on official installers (custom an
 ***
 There are many methods to create a USB key, some better than others. Below are what are generally considered good methods by the community at large.
 
-* [For Windows]
-* [For OSX]
-* [For Linux](https://github.com/ValveSoftware/SteamOS/wiki/creating-usb-linux)
+* [For Windows](https://github.com/ValveSoftware/SteamOS/wiki/Creating-USB-installation-media-in-Windows)
+* [For OSX](https://github.com/ValveSoftware/SteamOS/wiki/Creating-USB-installation-media-in-OSX)
+* [For Linux](https://github.com/ValveSoftware/SteamOS/wiki/Creating-USB-installation-media-in-Linux)
 
 ## Installation
 ***
