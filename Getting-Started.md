@@ -78,4 +78,5 @@ sudo dd if=/path/to/installation/media.iso of=/dev/sdX
 See the below [installation HUB page](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
 
 ### References
+***
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](http://store.steampowered.com/steamos/buildyourown)
