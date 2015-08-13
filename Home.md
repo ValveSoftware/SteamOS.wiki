@@ -11,6 +11,10 @@ Since SteamOS is designed for playing games, it does not have many built-in func
 <a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="650" height="320" /></a>
 <p align=center>Video: What is SteamOS (Click to play)</p>
 
+### Alternate community versions of SteamOS
+
+On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](stephensonsrocket.horse/) and [VaporOS](http://vaporos.net/doku.php). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
+
 ### About this wiki
 Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. Most primary resources are located in the table of contents sidebar to your right. While the Steam for Linux community page has a guides section, [Steam Universe does](https://steamcommunity.com/groups/steamuniverse) not. 
 
