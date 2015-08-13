@@ -1,5 +1,4 @@
-
-######Using unzip (main installers)
+###Using unzip (main installers)
 
 1. Locate you usb drive (e.g. /dev/sdX)
 ```
@@ -13,7 +12,7 @@ lsblk
 sudo unzip MyZipFile.zip -d /dev/sdX
 ```
 
-######Using dd (ISO image installations)
+###Using dd (ISO image installations)
 
 1. Download the installation media desired from Valve or the community installer pages
 2. Open a terminal window and use the following syntax below.
