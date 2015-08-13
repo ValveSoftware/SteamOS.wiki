@@ -41,37 +41,9 @@ Community (respin) providing many improvements on official installers (custom an
 ***
 There are many methods to create a USB key, some better than others. Below are what are generally considered good methods by the community at large.
 
-#### For Windows
-#### For OSX
-#### For Linux
-
-######Using unzip (main installers)
-
-1. Locate you usb drive (e.g. /dev/sdX)
-```
-lsblk
-```
-
-2. Download either the standard or custom installer from the [SteamOS download page](store.steampowered.com/steamos)
-3. Locate the zip file in your GUI environment or in a terminal window.
-4. unzip the contents directly to a formatted / clean FAT32-formatted USB drive, using a GUI archive utility, or a command such as below.
-```
-sudo unzip MyZipFile.zip -d /dev/sdX
-```
-
-######Using dd (ISO image installations)
-
-1. Download the installation media desired from Valve or the community installer pages
-2. Open a terminal window and use the following syntax below.
-
-Locate you usb drive (e.g. /dev/sdX)
-```
-lsblk
-```
-Create the image
-```
-sudo dd if=/path/to/installation/media.iso of=/dev/sdX
-``` 
+* [For Windows]
+* [For OSX]
+* [For Linux](https://github.com/ValveSoftware/SteamOS/wiki/creating-usb-linux)
 
 ## Installation
 ***
