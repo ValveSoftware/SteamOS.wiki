@@ -1,18 +1,21 @@
-## Obtaining installation media
+## System Requirements
 ***
-To install SteamOS on your own, you will need:
+The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
-* A compatible CD-ROM drive and/or USB drive
-* A compatible hard drive compatible with the installer type you choose (See: [download page notes](store.steampowered.com/steamos/buildyourown))
-* A compatible GPU
- * Note: Experiences with older or non-supported GPUs may vary. It is best to compare the version package [here](distrowatch.com/steamos), under the official release (currently Alchemist), to the details page of your manufacturers driver. Pages, such as Nvidia's drive release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
-* A network connection (for updates)
+######System Requirements
+* Intel or AMD 64-bit capable processor
+* 4 GB (or more) RAM
+* 500 GB or larger hard disk
+* NVIDIA (post-Fermi graphics cards),[14] Intel, or AMD graphics card (Radeon 8500 or newer)
+* USB port for installation
+* Optional: UEFI boot support
 
-## Key installation notes
+## Assessing your system for compatibility
 ***
-* The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 1 TB image on a same-size hard drive.
-* The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a EFI-compatible motherboard.
-* The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
+
+######Graphics cards
+Experiences with older or non-supported GPUs may vary. It is best to compare the version package [here](distrowatch.com/steamos), under the official release (currently Alchemist), to the details page of your manufacturers driver. Pages, such as Nvidia's drive release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
+
 
 ## Before we begin
 ***
@@ -71,7 +74,8 @@ sudo dd if=/path/to/installation/media.iso of=/dev/sdX
 ``` 
 
 ## Installation
-
+***
 See the below [installation HUB page](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
 
-***
+### References
+1. <a name="cite1"></a>[SteamOS (Wikipedia)](http://store.steampowered.com/steamos/buildyourown)
