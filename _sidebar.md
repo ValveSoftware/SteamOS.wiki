@@ -2,7 +2,7 @@
 [[HOME | Home]]
 ### SteamOS
 
-- [[Getting Started | GettingStarted]]
+- [[Getting Started | Getting-Started]]
 - [[Installation | Installation-Standard ]]
 - [FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
 
