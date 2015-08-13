@@ -3,7 +3,7 @@
 ### SteamOS
 
 - [[Getting Started | Getting-Started]]
-- [[Installation | Installation-Standard ]]
+- [[Installation | Installation ]]
 - [FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
 
 ### Hardware
