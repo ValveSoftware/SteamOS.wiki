@@ -43,7 +43,8 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 
 ##### Official sources and releases
 * [Official installers](store.steampowered.com/steamos)
-* [SteamOSDVD.ISO SteamOS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)   Legacy installer provided by Valve providing support for BIOS machines, Dual Boot support and DVD/USB drive compatible.
+* [SteamOSDVD.ISO SteamOS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
+This legacy installer is provided by Valve, provides support for BIOS machines, Dual Boot support and DVD/USB drive compatible.
 
 ##### Alternative Installers  
 * [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
