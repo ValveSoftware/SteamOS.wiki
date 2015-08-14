@@ -6,6 +6,8 @@ While this wiki is a nice resource for those looking at utilizing SteamOS, pleas
 ***
 The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
+Valve has placed standards in place for OEM's selling [Steam Machines](https://github.com/ValveSoftware/SteamOS/wiki/store.steampowered.com/universe/machine) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
+
 #####System Requirements
 * Intel or AMD 64-bit capable processor
 * 4 GB (or more) RAM
