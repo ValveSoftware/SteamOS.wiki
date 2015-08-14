@@ -1,5 +1,6 @@
 # Table of Contents
-<p align=center>[[HOME | Home]]</p>
+<p align=center><img src="http://res.freestockphotos.biz/pictures/14/14457-illustration-of-a-house-pv.png" title="What is SteamOS? - The Linux Gamer" width="30" height="30" /><span>[[HOME | Home]]</span></p>
+
 ### SteamOS
 
 - [[Getting Started | Getting-Started]]
