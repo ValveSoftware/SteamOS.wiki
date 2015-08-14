@@ -64,7 +64,7 @@ There are many methods to create a USB key, some better than others. Below are w
 
 ## Installation
 ***
-See the below [installation HUB page](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
+See the [SteamOS installation HUB page](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
 
 ### References
 ***
