@@ -1,5 +1,5 @@
 # Table of Contents
-[[HOME | Home]]
+<p align=center>[[HOME | Home]]</p>
 ### SteamOS
 
 - [[Getting Started | Getting-Started]]
