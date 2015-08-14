@@ -8,9 +8,9 @@
 
 ### Hardware
 
-* [Steam Machines](store.steampowered.com/universe/machine)
-* [Steam Controller](store.steampowered.com/universe/controller)
-* [Steam Link](store.steampowered.com/universe/link)
+* [Steam Machines](http://store.steampowered.com/universe/machine)
+* [Steam Controller](http://store.steampowered.com/universe/controller)
+* [Steam Link](http://store.steampowered.com/universe/link)
 
 ### Customization
 
