@@ -44,7 +44,8 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 ***
 
 ##### Official sources and releases
-* [Standard ZIP archives](store.steampowered.com/steamos)
+* [Standard ZIP archives](store.steampowered.com/steamos)  
+Contains links to both the standard installer (500GB disk required), and the custom installer (custom disk sizes allowed). Both installers here require an UEFI-enabled motherboard.
 * [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
 This legacy installer is provided by Valve, provides support for BIOS machines, Dual Boot support and DVD/USB drive compatible.
 
