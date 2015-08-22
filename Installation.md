@@ -1,4 +1,4 @@
-## Steam for Linux group Guides
+## Steam Community Guides
 
 * [[SteamOS] Installation on VMware Workstation](http://steamcommunity.com/sharedfiles/filedetails/?id=419422190)
 
