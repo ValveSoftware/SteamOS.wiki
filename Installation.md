@@ -1,5 +1,6 @@
 ## Steam Community Guides
 
+* [Standard installation guide](https://steamcommunity.com/linkfilter/?url=https://onedrive.live.com/redir?resid=2F8DAF8C9E72ECC7!1765&authkey=!AI00hyMkCZGUIUY&ithint=file%2cpdf)
 * [[SteamOS] Installation on VMware Workstation](http://steamcommunity.com/sharedfiles/filedetails/?id=419422190)
 
 ## Wiki Guides
