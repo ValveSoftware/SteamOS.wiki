@@ -29,11 +29,9 @@
 ### Community
 
 - [Steam Universe](http://steamcommunity.com/groups/steamuniverse/discussions/1/)
-- [Steam Hardware](http://steamcommunity.com/app/223300/discussions/)
 - [/r/steamos](http://reddit.com/r/steamos)
 - [/r/linux_gaming](http://reddit.com/r/linux_gaming)
 - [/r/steam](http://reddit.com/r/steam)
-- [Debian](http://www.debian.org) 
 - [Distrowatch](http://distrowatch.com/steamos)
 - [VaporOS](http://vaporos.net/doku.php)
 - [Stephenson's Rocket](https://github.com/ValveSoftware/SteamOS/wiki/stephensonsrocket.horse/)
