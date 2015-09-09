@@ -21,3 +21,14 @@ This tutorial will walk you through the steps of installing Google Chrome and, h
     `sudo dpkg -i google-chrome-stable_current_amd64.deb`
 
 Now Chrome should be installed and you can launch it from the Applications tray. To watch Netflix, just head to the website like you normally do.
+
+## Troubleshooting
+
+If dpkg reports a missing package or configuration errorwhen you try to install Chrome, `apt-get install -f` should resolve the dependencies. Attempt the installation again if the package is not installed. 
+
+You could also install `gdebi` to handle this, which resolves dependencies automatically for you:
+
+```
+sudo apt-get install gdebi
+sudo gdebi <PACKAGE_NAME>
+```
