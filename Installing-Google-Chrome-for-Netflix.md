@@ -32,3 +32,7 @@ You could also install `gdebi` to handle this, which resolves dependencies autom
 sudo apt-get install gdebi
 sudo gdebi <PACKAGE_NAME>
 ```
+
+## Accessing Chrome / Netflix / et. all from SteamOS BPM
+
+There is a community effort that implements Chrome via Xephyr to present an X window to SteamOS's compositor. A Workaround has now allowed this to work on Brewmaster, as well as the current official release, Alchemist. You can find more about this in the [SteamOS-Tools Wiki](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
