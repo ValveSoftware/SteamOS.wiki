@@ -25,3 +25,7 @@ Create the image
 ```
 sudo dd if=/path/to/installation/media.iso of=/dev/sdX
 ``` 
+
+###Using the SteamOS-Mega-Downloader
+
+A fan-made downloader tool is available to download, verify, and image SteamOS to a USB drive or DVD disc (ISO images only). For more information, please see the [wiki](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader) page over at SteamOS-Tools.
