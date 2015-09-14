@@ -1,5 +1,5 @@
 # Table of Contents
-<p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="What is SteamOS? - The Linux Gamer" width="30" height="30" /><span>[[HOME | Home]]</span></p>
+<p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="home" width="30" height="30" /><span>[[HOME | Home]]</span></p>
 
 ### SteamOS
 
