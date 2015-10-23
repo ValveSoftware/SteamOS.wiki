@@ -37,7 +37,7 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 ***
 
 * The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 500 GB image on a same-size hard drive.
-* The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a EFI-compatible motherboard.
+* The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a UEFI-compatible motherboard.
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
 
 ## Obtaining SteamOS
