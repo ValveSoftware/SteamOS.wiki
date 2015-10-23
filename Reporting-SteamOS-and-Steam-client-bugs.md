@@ -31,7 +31,7 @@ Please try to keep these helpful hints in mind:
 At times, bugs can manifest themselves in client updates, and more so in beta-client updates. These often are graphical mishaps, buttons / functions not working as expected, or odd behavior during normal use. Client issues are often confused with SteamOS specific issues.
 
 # Suggestions / Ideas/ Comments
-Please try to submit these to the appropriate links above. At this time, Valve does not want suggestions and ideas submitted to the bug tracker / GitHub issues page. These include:
+Please try to submit these to the appropriate links above. While the [readme](https://github.com/ValveSoftware/SteamOS/blob/master/README.md) does note "This issue tracker is meant for community support **and requests for improvements**", it may be easier for those to be seen in the other channels.
 * Feature X is not available
 * I think X is a great idea!
 * Please add X to SteamOS!
