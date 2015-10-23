@@ -1,0 +1,37 @@
+# Overview
+Some helpful guidelines for reporting bugs/suggestions/various topics.
+
+# Helpful Hints
+Please try to keep these helpful hints in mind:
+* Try to include as much detailed information as possible
+* Bug reports are much more helpful with detailed information about your system. These can be included in various forms, often the output of `lspci -v` to a [GitHub Gist](https://gist.github.com/) is very helpful
+
+# Where to report / suggest items
+* SteamOS bugs/issues
+  * [SteamOS bug tracker](https://github.com/ValveSoftware/SteamOS/issues)
+* Suggetions
+  * [SteamOS suggestions](https://steamcommunity.com/groups/steamuniverse)
+  * [/r/SteamOS](https://www.reddit.com/r/SteamOS/)
+* Steam for Linux client bugs/issues
+  * [Specific Linux client bugs](https://steamcommunity.com/groups/SteamClientBeta/discussions/0/)
+
+# SteamOS Bugs
+* Affect the operating system directly
+* Do *not* include client-specific issues that are not a result of an OS update
+* Please *do not* submit bug reports for suggestions. Submit these to the [Steam Universe group](https://steamcommunity.com/groups/steamuniverse) or [subreddit](https://www.reddit.com/r/SteamOS/).
+* Examples can include:
+  * Startup errors
+  * Recovery errors
+  * Issues with use of SteamOS
+  * Driver issues (my hardware does not work as expected)
+  * Software update and installation issues
+  * Compatibility issues
+
+# Steam for Linux issues
+At times, bugs can manifest themselves in client updates, and more so in beta-client updates. These often are graphical mishaps, buttons / functions not working as expected, or odd behavior during normal use. Client issues are often confused with SteamOS specific issues.
+
+# Suggestions / Ideas/ Comments
+Please try to submit these to the appropriate links above. At this time, Valve does not want suggestions and ideas submitted to the bug tracker / GitHub issues page. These include:
+* Feature X is not available
+* I think X is a great idea!
+* Please add X to SteamOS!
