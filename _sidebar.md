@@ -5,7 +5,7 @@
 
 - [[Getting Started | Getting-Started]]
 - [[Installation | Installation ]]
-- [Official Valve SteamOS FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
+- [Official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
 - [Community FAQ](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ)
 - [Reporting bugs/ideas](https://github.com/ValveSoftware/SteamOS/wiki/Reporting-SteamOS-and-Steam-client-bugs)
 
