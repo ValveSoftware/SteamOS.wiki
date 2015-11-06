@@ -1,7 +1,6 @@
 # Welcome to the SteamOS wiki! 
 
-<div id="steam-banner-div">
-<img alt="Client Logo" title="Client Logo" src="https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg" /></div>
+<p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg" title="What is SteamOS? - The Linux Gamer" width=100%/></a></p>
 
 ### About SteamOS
 
