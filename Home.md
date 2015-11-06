@@ -10,7 +10,7 @@ Since SteamOS is solely for playing games in the living room, it does not have m
 
 Valve stated has added support for movies, television, and music functionality to SteamOS, however the video content is only from Steam's store which has a small amount of films, while music playback only supports local music collections. It should be noted that recently, Netflix, and other DRM protected content, now function in the latest beta client and beta OS revisions of SteamOS Brewmaster (the target release for the upcoming Steam Machines) via the native built-in browser[<sup>1</sup>](#cite1).
 
-<a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="650" height="320" /></a>
+<p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: What is SteamOS (Click to play)</p>
 
 ### Alternate community versions of SteamOS
