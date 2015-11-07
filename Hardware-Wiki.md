@@ -11,6 +11,12 @@ This page will serve to provide community help with identifying compatible hardw
 ***
 ## Popular hardware known to work
 
+### Headsets
+
+Logitech G930 Wireless Headset
+Logitech G430 Headset
+Logitech H600 Wireless Headset
+
 # Bluetooth Devices
 ***
 ## Popular hardware known to work
