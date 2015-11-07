@@ -40,4 +40,3 @@
 - [VaporOS](http://vaporos.net/doku.php)
 - [Stephenson's Rocket](https://github.com/ValveSoftware/SteamOS/wiki/stephensonsrocket.horse/)
 - [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools)
--
