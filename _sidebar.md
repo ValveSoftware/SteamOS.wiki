@@ -14,6 +14,7 @@
 * [Steam Machines](http://store.steampowered.com/universe/machine)
 * [Steam Controller](http://store.steampowered.com/universe/controller)
 * [Steam Link](http://store.steampowered.com/universe/link)
+* [Hardware Wiki](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki)
 
 ### Customization
 
