@@ -16,9 +16,10 @@
 * [Steam Link](http://store.steampowered.com/universe/link)
 * [Hardware Wiki](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki)
 
-### Customization
+### Customization and How-To
 
 - [Steam for Linux Guides section](https://steamcommunity.com/app/221410/guides/)
+- [Tutorials and How-To Guides](https://github.com/ValveSoftware/SteamOS/wiki/How-To)
 
 ### Valve Resources
 
