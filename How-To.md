@@ -6,4 +6,4 @@ List of useful How-To information and help for SteamOS
 
 # Hardware
 
-# Softaware
+# Software
