@@ -4,9 +4,9 @@
 
 |   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
-| Logitech G930 Wireless Headset | Not tested | Not tested | [Link](http://google.com) | Unknown|
-| Logitech G430 Headset | Not tested | Not tested | [Link](http://google.com) | Unknown|
-| Logitech H600 Wireless Headset | Not tested | Not tested | [Link](http://google.com) | Unknown|
+| Logitech G930 Wireless Headset | Unknown |Unknown | [Link](http://google.com) | Unknown|
+| Logitech G430 Headset | Unknown | Unknown | [Link](http://google.com) | Unknown|
+| Logitech H600 Wireless Headset | Unknown | Unknown | [Link](http://google.com) | Unknown|
 
 # Full list of headsets
 
