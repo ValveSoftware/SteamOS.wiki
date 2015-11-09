@@ -58,7 +58,6 @@ I also want to try and preserve horizontal space, so the following shorthand is 
 * Nvidia 
 * AMD
 * Intel
-* AMD
 
 ## Motherboards
 
