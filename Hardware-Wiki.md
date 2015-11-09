@@ -26,7 +26,7 @@ I also want to try and preserve horizontal space, so the following shorthand is 
 ## Popular hardware known to work
 |   Device  |  SteamOS ver.    |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
-| Sony DS3 (official) | 2.0u1:2.49| 1446944191 | [Link](http://google.com) | 20151109|
+| Sony DS3 (official,wired) | 2.0u1:2.49| 1446944191 | [Link](http://google.com) | 20151109|
 
 ### Controllers 
 
