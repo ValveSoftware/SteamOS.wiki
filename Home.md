@@ -13,9 +13,16 @@ Valve stated has added support for movies, television, and music functionality t
 <p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: What is SteamOS (Click to play)</p>
 
+# About this wiki
+
+Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. Most primary resources are located in the table of contents sidebar to your right. While the Steam for Linux community page has a guides section, [Steam Universe](https://steamcommunity.com/groups/steamuniverse) does not.
+
+Regards,
+ProfessorKaos64
+
 # SteamOS wikia page
 
-Over a [wikia](http://steamos.wikia.com/), there exists a shell for a permanent wiki. There are Pro's and Con's to having a dedicated wiki, vs. markdown pages on GitHub. Please contact [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/) on Reddit if you should wish to collaborate on this effort. The effort I have added here may transition to wikia. All the text I have added here _will_ remain.
+Over a [wikia](http://steamos.wikia.com/), there exists a shell for a permanent wiki. There are Pro's and Con's to having a dedicated wiki, vs. markdown pages on GitHub. Please contact [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/) on Reddit if you should wish to collaborate on this effort. It is unknown yet if this effort will be most advantageous than concentrating efforts here.
 
 # Alternate community versions of SteamOS
 
