@@ -13,15 +13,9 @@ Valve stated has added support for movies, television, and music functionality t
 <p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: What is SteamOS (Click to play)</p>
 
-# Notice: SteamOS wikia page
+# SteamOS wikia page
 
-Over a [wikia](http://steamos.wikia.com/), there exists a shell for a permanent wiki. There are Pro's and Con's to having a dedicated wiki, vs. markdown pages on GitHub. Please contact [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/) on Reddit if you should wish to collaborate on this effort. The effort I have added here will likely transition to wikia. All the text I have added here _will_ remain.
-
-The new "SteamOS Wiki" will move to the below address. Wikia is very recognizable and has many advantages over GitHub. Due to the low count of folks editing this wiki, I suspect there will be little to no issue. Since I am not the owner whatsoever of this wiki, anyone is free to continue maintaining this. However, the efforts I have put in here, and in the future will be hosted at wikia until further notice.
-
-steamos.wikia.com
-
-- [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/)
+Over a [wikia](http://steamos.wikia.com/), there exists a shell for a permanent wiki. There are Pro's and Con's to having a dedicated wiki, vs. markdown pages on GitHub. Please contact [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/) on Reddit if you should wish to collaborate on this effort. The effort I have added here may transition to wikia. All the text I have added here _will_ remain.
 
 # Alternate community versions of SteamOS
 
