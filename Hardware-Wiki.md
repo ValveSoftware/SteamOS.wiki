@@ -24,7 +24,7 @@ I also want to try and preserve horizontal space, so the following shorthand is 
 # USB Devices
 ***
 ## Popular hardware known to work
-|   Device  |  SteamOS ver.    |    Client ver.       |  link   | Tested on | 
+|   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
 | Sony DS3 (official,wired) | 2.0u1:2.49| 1446944191 | [Link](http://google.com) | 20151109|
 
@@ -51,23 +51,23 @@ A note on wireless adapters for Xbox360 controllers: Microsoft sells an official
 # Bluetooth Devices
 ***
 ## Popular hardware known to work
-|   Device  |  SteamOS ver.    |    Client ver.       |  link   | Tested on | 
+|   Device  |      OS ver.     |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
 
 # Motherboards
 ***
 ## Popular hardware known to work
-|   Device  |  SteamOS ver.    |    Client ver.       |  link   | Tested on | 
+|   Device  |      OS ver.     |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
 
 # Networking hardware
 ***
 ## Popular hardware known to work
-|   Device  |  SteamOS ver.    |    Client ver.       |  link   | Tested on | 
+|   Device  |      OS ver.     |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
 
 # Various peripherals
 ***
 ## Popular hardware known to work
-|   Device  |  SteamOS ver.    |    Client ver.       |  link   | Tested on | 
+|   Device  |      OS ver.     |    Client ver.       |  link   | Tested on | 
 |-----------|------------------|----------------------|---------|-----------|
