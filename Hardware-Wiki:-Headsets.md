@@ -2,11 +2,11 @@
 
 # Popular hardware known to work
 
-|   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | 
-|-----------|------------------|----------------------|---------|-----------|
-| Logitech G930 Wireless Headset | Unknown |Unknown | [Link](http://google.com) | Unknown|
-| Logitech G430 Headset | Unknown | Unknown | [Link](http://google.com) | Unknown|
-| Logitech H600 Wireless Headset | Unknown | Unknown | [Link](http://google.com) | Unknown|
+|   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | Compat Lvl |
+|-----------|------------------|----------------------|---------|-----------|------------|
+| Logitech G930 Wireless Headset | Unknown |Unknown | [Link](http://google.com) | Unknown| unknown |
+| Logitech G430 Headset | Unknown | Unknown | [Link](http://google.com) | Unknown| unknown |
+| Logitech H600 Wireless Headset | Unknown | Unknown | [Link](http://google.com) | Unknown| unknown |
 
 # Full list of headsets
 
