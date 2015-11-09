@@ -15,7 +15,7 @@ This page will serve to provide community help with identifying compatible hardw
 
 # Adding hardware to this page
 
-Please use the below table structure at the top of the page when adding hardware to a category page (such as Headsets). Be sure to include the correct number of "pipes" (aka "|") to create the row. The below example should be fine, but is subject to change. For the link column, it may be good to create and link a wiki page for the device if it involves a lot of information. If you wish to include more than one link, please use "Link1,Link2" as a format. Client/OS information can be obtained from Settings > System.
+Please use the below table structure at the top of the page when adding hardware to a category page (such as Headsets). Be sure to include the correct number of "pipes" (aka "|") to create the row. The below example should be fine, but is subject to change. For the link column, it may be good to create and link a wiki page for the device if it involves a lot of information. If you wish to include more than one link, please use "Link1,Link2" as a format. Client/OS information can be obtained from Settings > System. If you do not wish to to note a column, please write "N/A" or "Unknown."
 
 ## Understanding the table structure
 
@@ -25,7 +25,7 @@ _General categories_, such as keyboards, and controllers, should be added as a _
 * Full (All basic functions work, available hotkeys work)
 
 **Note:**  
-Please _do not_ confuse compatibility with SteamOS with the compatibility in-game. If you wish to make notes about in-game issues, create a wiki page (as noted above in the first paragraph) for the device.
+Please _do not_ confuse compatibility with SteamOS with the compatibility in-game. If you wish to make notes about in-game issues, create a wiki page (as noted above in the first paragraph) for the device. 
 
 |   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | Compat. Lvl |
 |-----------|------------------|----------------------|---------|-----------|------------|
