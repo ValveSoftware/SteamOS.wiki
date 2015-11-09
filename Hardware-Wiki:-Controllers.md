@@ -1,3 +1,5 @@
+[Back to parent page](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki)
+
 SteamOS has drivers for different gamepads out of the box. You usually don't need to do anything special other than plugging it in, and then configuring the gamepad in Steam's setting.
 
 - Steam Controller :smile: 
