@@ -1,6 +1,10 @@
 # Table of contents
 * Coming soon!
 
+# Important: Please read
+
+_Please_ try to first reference Valve's [Official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) and [SteamOS DIY](store.steampowered.com/steamos/buildyourown) pages before searching this page, reporting issues, or otherwise calling for help.
+
 # About
 This page will serve to provide community help with identifying compatible hardware for the latest version of SteamOS, and offering assistance and knowledge for hardware that does not appear to work "out of the box." If your hardware does not work correctly, please do create an [issues ticket](https://github.com/ValveSoftware/SteamOS/issues) with detailed system information, including, but no limited to:
 * A [GitHub Gist](https://gist.github.com/) with the output of `lscpi -v` (See the [How-To](https://github.com/ValveSoftware/SteamOS/wiki/How-To) pages for enabling the Linux desktop)
@@ -31,26 +35,30 @@ Please _do not_ confuse compatibility with SteamOS with the compatibility in-gam
 |-----------|------------------|----------------------|---------|-----------|------------|
 | Device | text |text | [Link](http://google.com) | text| text |
 
+# Flagging hardware "out of date"
+If you run across hardware that no longer works, or is "out of date" in its information, please place two tildas around the Compat. Lvl, such as "~~Partial~~ (old)".
+
 ## Shorthand legend
 I also want to try and preserve horizontal space, so the following shorthand is used:
 * `u` - update
 * Tested on - date shorthand format YYYYMMDD
 
-# Hardware
+# Hardware List
+***
+## Bluetooth Devices
 
 ## USB Devices
-***
 * [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers)
 * [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
 
-# Bluetooth Devices
-***
+## GPUs
+* Nvidia 
+* AMD
+* Intel
+* AMD
 
-# Motherboards
-***
+## Motherboards
 
-# Networking hardware
-***
+## Networking hardware
 
-# Various peripherals
-***
+## Various peripherals
