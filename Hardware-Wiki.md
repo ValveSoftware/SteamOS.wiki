@@ -21,9 +21,12 @@ This page will serve to provide community help with identifying compatible hardw
 
 Please use the below table structure at the top of the page when adding hardware to a category page (such as Headsets). Be sure to include the correct number of "pipes" (aka "|") to create the row. The below example should be fine, but is subject to change. For the link column, it may be good to create and link a wiki page for the device if it involves a lot of information. If you wish to include more than one link, please use "Link1,Link2" as a format. Client/OS information can be obtained from Settings > System. If you do not wish to to note a column, please write "N/A" or "Unknown."
 
+_If a particular hardware does not work_, you can flag it "out of date," (seen below) and check who made the change previously in the revisions link the top of any wiki page. Hardware that does not work should always be reported, in full, to the [issues](https://github.com/ValveSoftware/SteamOS/issues) page, with information noted in the above about section.
+
 ## Understanding the table structure
 
 _General categories_, such as keyboards, and controllers, should be added as a _separate wiki page_ (if they do not already exist) to avoid creating a TL:DR mess. Please try to name the page "Hardware Wiki: NAME". The _Capt. Level_ stands for "Compatibility level," and should follow:
+
 * None (not common, but can be included to signal "avoid buying."
 * Partial (basic functions work needed for use in SteamOS)
 * Full (All basic functions work, available hotkeys work)
