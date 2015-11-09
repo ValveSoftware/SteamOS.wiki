@@ -2,7 +2,7 @@
 
 <p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg" title="What is SteamOS? - The Linux Gamer" width=100%/></a></p>
 
-### About SteamOS
+# About SteamOS
 
 [SteamOS](https://en.wikipedia.org/wiki/SteamOS) SteamOS is designed primarily for playing video games in the living room. Users will be able to stream games from their Windows, Mac or Linux computers to one running SteamOS, and it will incorporate the same family sharing and restrictions as Steam on the desktop. Valve claims that it has "achieved significant performance increases in graphics processing" through SteamOS. The operating system is open source, allowing users to build on or adapt the source code, though the actual Steam client is closed.
 
@@ -13,7 +13,10 @@ Valve stated has added support for movies, television, and music functionality t
 <p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: What is SteamOS (Click to play)</p>
 
-### Alternate community versions of SteamOS
+# SteamOS wikia page
+Over a [wikia](http://steamos.wikia.com/), there exists a shell for a permanent wiki. There are Pro's and Con's to having a dedicated wiki, vs. markdown pages on GitHub. Please contact [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/) on Reddit if you should wish to discuss this.
+
+# Alternate community versions of SteamOS
 
 On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](stephensonsrocket.horse/) and [VaporOS](http://vaporos.net/doku.php). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
 
@@ -25,7 +28,8 @@ This wiki is **always** in need of great folks to help add, update, and change i
 Regards,  
 ProfessorKaos64
 
-### Ready to begin?
+# Ready to begin?
 Head on over to the [Getting Started](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started) wiki page.
-### References
+
+# References
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](https://en.wikipedia.org/wiki/SteamOS)
