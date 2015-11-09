@@ -20,10 +20,6 @@ Contributions and documentation are very welcome. This wiki is very much communi
 Regards,
 ProfessorKaos64
 
-# SteamOS wikia page
-
-Over a [wikia](http://steamos.wikia.com/), there exists a shell for a permanent wiki. There are Pro's and Con's to having a dedicated wiki, vs. markdown pages on GitHub. Please contact [ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64/) on Reddit if you should wish to collaborate on this effort. It is unknown yet if this effort will be most advantageous than concentrating efforts here.
-
 # Alternate community versions of SteamOS
 
 On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](stephensonsrocket.horse/) and [VaporOS](http://vaporos.net/doku.php). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
