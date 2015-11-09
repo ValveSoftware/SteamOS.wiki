@@ -10,6 +10,9 @@ This page will serve to provide community help with identifying compatible hardw
   * Output of `lsb_release -a`
 * Steps to reproduce your issue
 
+# Resources for hardware and driver reference
+* [Linux-Drivers](http://www.linux-drivers.org/)
+
 # Adding hardware to this page
 Please use the below table structure when adding hardware. Be sure to include the correct number of "pipes" (aka "|") to create the row. The below example should be fine, but is subject to change. For the link column, it may be good to create and link a wiki page for the device if it involves a lot of information. If you wish to include more than one link, please use "Link1,Link2" as a format. Client/OS information can be obtained from Settings > System.
 
