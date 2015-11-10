@@ -25,7 +25,7 @@ _If a particular hardware does not work_, you can flag it "out of date," (seen b
 
 ## Understanding the table structure
 
-_General categories_, such as keyboards, and controllers, should be added as a _separate wiki page_ (if they do not already exist) to avoid creating a TL:DR mess. Please try to name the page "Hardware Wiki: NAME". The _Compat. Level_ stands for "Compatibility level," and should follow:
+_General categories_, such as keyboards, and controllers, should be added as a _separate wiki page_ (if they do not already exist) to avoid creating a TL:DR mess. Please try to name the page "Hardware Wiki: NAME". The _Compat. Lvl_ stands for "Compatibility level," and should follow:
 
 * None (not common, but can be included to signal "avoid buying."
 * Partial (basic functions work needed for use in SteamOS)
