@@ -42,17 +42,24 @@ Please _do not_ confuse compatibility with SteamOS with the compatibility in-gam
 If you run across hardware that no longer works, or is "out of date" in its information, please place two tildas around the Compat. Lvl, such as "~~Partial~~ (old)".
 
 ## Shorthand legend
-I also want to try and preserve horizontal space, so the following shorthand is used:
+I also want to try and preserve vertical and horizontal space, so the following shorthand is used:
 * `u` - update
 * Tested on - date shorthand format YYYYMMDD
 
 # Hardware List
 ***
+
 ## Bluetooth Devices
+* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers)
+* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
+* Mice
+* Keyboards
 
 ## USB Devices
 * [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers)
 * [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
+* Mice
+* Keyboards
 
 ## GPUs
 * Nvidia 
@@ -63,5 +70,7 @@ I also want to try and preserve horizontal space, so the following shorthand is 
 * [Gigabyte](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Gigabye-Motherboards)
 
 ## Networking hardware
+* [Mini-PCI cards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Mini-PCI-Network-Cards)
+* USB adapters
 
 ## Various peripherals
