@@ -17,6 +17,7 @@ List of useful How-To information and help for SteamOS
 # Recording gameplay
 * [Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Capture-devices)
 * [Remote capture over SSH](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
+
 # Videos
 * Installing SteamOS
 * Troubleshooting in-home streaming
