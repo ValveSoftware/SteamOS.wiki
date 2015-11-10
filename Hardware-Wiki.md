@@ -6,7 +6,7 @@
 _Please_ try to first reference Valve's [Official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) and [SteamOS DIY](store.steampowered.com/steamos/buildyourown) pages before searching this page, reporting issues, or otherwise calling for help.
 
 # About
-This page will serve to provide community help with identifying compatible hardware for the latest version of SteamOS, and offering assistance and knowledge for hardware that does not appear to work "out of the box." If your hardware does not work correctly, please do create an [issues ticket](https://github.com/ValveSoftware/SteamOS/issues) with detailed system information, including, but no limited to:
+This page will serve to provide community help with identifying compatible hardware for the latest version of SteamOS, and offering assistance and knowledge for hardware that does not appear to work "out of the box." If your hardware does not work correctly, please do create an [issues ticket](https://github.com/ValveSoftware/SteamOS/issues) with detailed system information, including, but not limited to:
 * A [GitHub Gist](https://gist.github.com/) with the output of `lscpi -v` (See the [How-To](https://github.com/ValveSoftware/SteamOS/wiki/How-To) pages for enabling the Linux desktop)
 * Basic system information
   * Steam version information for Settings > System in SteamOS)
