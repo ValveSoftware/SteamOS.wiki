@@ -1,0 +1,15 @@
+# About
+List of useful How-To information and help for SteamOS
+
+# Operating System
+* [[Valve]Enabling the Linux desktop](https://support.steampowered.com/kb_article.php?s=a2a5aa0d55f606402a38c14aecf13316&ref=2799-WOGK-1165)
+
+# Hardware
+* [[Valve] Main documentation](https://support.steampowered.com/kb_cat.php?id=106)
+* [[Valve] Steam Link Documentation](https://support.steampowered.com/kb_cat.php?id=108)
+* [[Valve] Steam Controller documentation](https://support.steampowered.com/kb_cat.php?id=107)
+
+# Software
+* [[Valve] How-To page for SteamOS](https://support.steampowered.com/kb_cat.php?id=102)
+* [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
+* [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
