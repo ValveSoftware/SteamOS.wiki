@@ -2,7 +2,7 @@
 List of useful How-To information and help for SteamOS
 
 # Operating System
-* [[Valve]Enabling the Linux desktop](https://support.steampowered.com/kb_article.php?s=a2a5aa0d55f606402a38c14aecf13316&ref=2799-WOGK-1165)
+* [[Valve] Enabling the Linux desktop](https://support.steampowered.com/kb_article.php?s=a2a5aa0d55f606402a38c14aecf13316&ref=2799-WOGK-1165)
 
 # Hardware
 * [[Valve] Main documentation](https://support.steampowered.com/kb_cat.php?id=106)
