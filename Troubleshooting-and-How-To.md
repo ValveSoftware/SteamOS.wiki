@@ -14,6 +14,9 @@ List of useful How-To information and help for SteamOS
 * [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
 * [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
 
+# Recording gameplay
+* [Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Capture-devices)
+* [Remote capture over SSH](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 # Videos
 * Installing SteamOS
 * Troubleshooting in-home streaming
