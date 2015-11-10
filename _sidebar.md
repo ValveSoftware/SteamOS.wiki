@@ -19,7 +19,7 @@
 ### Customization and How-To
 
 - [Steam for Linux Guides section](https://steamcommunity.com/app/221410/guides/)
-- [Tutorials and How-To Guides](https://github.com/ValveSoftware/SteamOS/wiki/How-To)
+- [How-To and Documentation](https://github.com/ValveSoftware/SteamOS/wiki/How-To-and-Documentation)
 
 ### Valve Resources
 
