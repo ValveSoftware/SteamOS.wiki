@@ -50,14 +50,14 @@ I also want to try and preserve vertical and horizontal space, so the following 
 ***
 
 ## Bluetooth Devices
-* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers)
-* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
+* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(Bluetooth))
+* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(Bluetooth))
 * Mice
 * Keyboards
 
 ## USB Devices
-* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers)
-* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
+* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(USB))
+* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(USB))
 * Mice
 * Keyboards
 
