@@ -1,3 +1,6 @@
+# SteamOS general information
+* [What even is SteamOS?](http://www.youtube.com/watch?v=vrEEKIinjvE)
+
 # Installation of SteamOS
 
 # Troubleshooting SteamOS
