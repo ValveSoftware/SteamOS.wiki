@@ -2,6 +2,8 @@
 
 While this wiki is a nice resource for those looking at utilizing SteamOS, please do note that official documentation at the [SteamOS main landing page](store.steampowered.com/steamos) and [official pinned-forum posts](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) should be referenced in addition to what you see here. It is the aim of wiki contributors here to ensure the information is as close as possible to what is stated officially.
 
+There is now also an effort to establish a [hardware wiki](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki) to help others with compatible and known hardware configurations.
+
 ## System Requirements
 ***
 The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
