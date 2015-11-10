@@ -16,6 +16,8 @@ This page will serve to provide community help with identifying compatible hardw
 
 # Resources for hardware and driver reference
 * [Linux-Drivers](http://www.linux-drivers.org/)
+* [Identifying drivers from the Linux kernel [advanced]](http://www.cyberciti.biz/faq/howto-display-list-of-modules-or-device-drivers-in-the-linux-kernel/)
+* [Assessing your system](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started#assessing-your-system-for-compatibility)
 
 # Adding hardware to this page
 
