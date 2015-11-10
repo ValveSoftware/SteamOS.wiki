@@ -20,6 +20,7 @@
 
 - [Troubleshooting and How-To](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting-and-How-To)
 - [Steam for Linux Guides](https://steamcommunity.com/app/221410/guides/)
+- [Videos and Tutorials](https://github.com/ValveSoftware/SteamOS/wiki/Videos-and-tutorials)
 
 ### Valve Resources
 
