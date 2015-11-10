@@ -60,6 +60,7 @@ I also want to try and preserve horizontal space, so the following shorthand is 
 * Intel
 
 ## Motherboards
+* [Gigabyte](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Gigabye-Motherboards)
 
 ## Networking hardware
 
