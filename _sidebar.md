@@ -18,8 +18,7 @@
 
 ### Documentation Portal
 
-- [How-To and Documentation](https://github.com/ValveSoftware/SteamOS/wiki/How-To-and-Documentation)
-- [Troubleshooting](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting)
+- [Troubleshooting and How-To](https://github.com/ValveSoftware/SteamOS/wiki/How-To-and-Documentation)
 - [Steam for Linux Guides](https://steamcommunity.com/app/221410/guides/)
 
 ### Valve Resources
