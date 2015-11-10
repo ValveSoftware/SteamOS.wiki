@@ -2,7 +2,7 @@
 Some helpful guidelines for reporting bugs/suggestions/various topics.
 
 # Helpful Hints
-If your hardware does not work correctly, please do create an [issues ticket](https://github.com/ValveSoftware/SteamOS/issues) with detailed system information, including, but not limited to:
+If your hardware does not work correctly, you are experiencing bugs, or are experiencing a problem, please do create an issues ticket with detailed system information, including, but not limited to:
 * A [GitHub Gist](https://gist.github.com/) with the output of `lscpi -v` (See the [How-To](https://github.com/ValveSoftware/SteamOS/wiki/How-To) pages for enabling the Linux desktop)
 * Basic system information
   * Steam version information for Settings > System in SteamOS)
