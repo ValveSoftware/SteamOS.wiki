@@ -62,7 +62,7 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(USB))
 * [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(USB))
 * Mice
-* Keyboards
+* [Keyboards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Keyboards-(USB))
 
 ## GPUs
 * Nvidia 
