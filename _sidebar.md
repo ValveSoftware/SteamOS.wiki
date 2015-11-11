@@ -21,7 +21,7 @@
 - [Guides and Tutorials](https://github.com/ValveSoftware/SteamOS/wiki/Guides-and-Tutorials)
 - [Troubleshooting](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting)
 - [Steam for Linux Guides](https://steamcommunity.com/app/221410/guides/)
-- [General Videos](https://github.com/ValveSoftware/SteamOS/wiki/Videos)
+- [Videos and Media](https://github.com/ValveSoftware/SteamOS/wiki/Videos-and-Media)
 
 ### Valve Resources
 
