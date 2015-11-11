@@ -6,4 +6,4 @@
 
 |   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
 |-----------|------------------|-----------------|---------|-----------|-------------|
-| Rapoo E9080 | Unknown |Unknown | [Link](http://www.newegg.com/Product/Product.aspx?Item=9SIA6J32N07039) | Unknown| unknown |
+| Rapoo E9080 (wirelesss) | Unknown |Unknown | [Link](http://www.newegg.com/Product/Product.aspx?Item=9SIA6J32N07039) | Unknown| unknown |
