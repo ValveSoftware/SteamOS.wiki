@@ -20,3 +20,4 @@ Please refrain from adding Bluetooth devices here. Instead, please use the [rele
 |XBox 360 controller (wireless)|2.0u1:2.49|yes|[link](https://github.com/ValveSoftware/SteamOS/wiki/Microsoft-Xbox-360-Controllers)|20151110|full|
 |Sony Dualshock 3 (wired)|2.0u1:2.49|yes|[link]([https://github.com/ValveSoftware/steamos_kernel/blob/1046cf2298d8ebd6a25a80bcb69cd641d2dd8313/drivers/input/joystick/xpad.c)|20151110|partial|
 |Logitech F310 wired gamepad|unknown|unknown|link|unknown|unknown|
+|XEOX Pro wireless gamepad|unknown|unknown|[link](http://www.speedlink.com/?pid=25492)|unknown|unknown|
