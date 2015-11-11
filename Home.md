@@ -13,7 +13,10 @@ Valve stated has added support for movies, television, and music functionality t
 <p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: What is SteamOS (Click to play)</p>
 
-<p align=center> Also see: <a href="https://www.youtube.com/watch?v=PXrkHbxvumY"> Picking the Right Steam Machine </a></p>
+# Picking the right Steam Machine
+
+<p align=center><a href=""https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine? - The Linux Gamer" width=100% /></a></p>
+<p align=center>Video: Picking the Right Steam Machine (Click to play)</p>
 
 # About this wiki
 
