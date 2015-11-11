@@ -64,7 +64,7 @@ Create the superscript link:
 
 Linking it in the "References section"
 ```
-1. <a name="cite1">This is my comment / [hyperlink](https://www.google.com)</a>
+1. <a name="cite1">My comment / [hyperlink](https://www.google.com)</a>
 ```
 
 # Flagging hardware "out of date"
