@@ -42,3 +42,4 @@ The manual for this device can be found [here](https://github.com/ProfessorKaos6
 # Limitations
 * You cannot control this devices from a remote machine (using ethernet, et. all)
 * You cannot control this device using OBS studio, unless you use a DVI cable from your host PC to the device, which will not work for SteamOS BPM, as it cannot be remote controlled in such a way.
+* Some portable USB hardrives (2.5 inch mechanical) may not work with this device, due to extra power being needed vs. a USB stick.
