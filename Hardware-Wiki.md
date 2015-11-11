@@ -1,5 +1,5 @@
 # Table of contents
-* [Important: Please read](#important:-please-read)
+* [Important: Please read](#important-please-read)
 * [About](#about)
 * [Resources for hardware and driver reference](#resources-for-hardware-and-driver-reference)
 * [Adding hardware to this page](#adding-hardware-to-this-page)
