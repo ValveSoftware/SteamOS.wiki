@@ -37,9 +37,9 @@ _General categories_, such as keyboards, and controllers, should be added as a _
 **Note:**  
 Please _do not_ confuse compatibility with SteamOS with the compatibility in-game. If you wish to make notes about in-game issues, create a wiki page (as noted above in the first paragraph) for the device. 
 
-|   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | Compat. Lvl |
-|-----------|------------------|----------------------|---------|-----------|------------|
-| Device | text |text | [Link](http://google.com) | text| text |
+|   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
+|-----------|------------------|-----------------|---------|-----------|-------------|
+| Device    | text             | yes/no        | [Link](http://google.com) | text| text |
 
 # Flagging hardware "out of date"
 If you run across hardware that no longer works, or is "out of date" in its information, please place two tildas around the Compat. Lvl, such as "~~Partial~~ (old)".
