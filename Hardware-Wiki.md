@@ -15,6 +15,7 @@ This page will serve to provide community help with identifying compatible hardw
 * Steps to reproduce your issue
 
 # Resources for hardware and driver reference
+* [Debian GNU/Linux HCL check](http://kmuto.jp/debian/hcl/)
 * [Linux-Drivers](http://www.linux-drivers.org/)
 * [Identifying drivers from the Linux kernel [advanced]](http://www.cyberciti.biz/faq/howto-display-list-of-modules-or-device-drivers-in-the-linux-kernel/)
 * [Assessing your system](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started#assessing-your-system-for-compatibility)
