@@ -39,7 +39,20 @@ Please _do not_ confuse compatibility with SteamOS with the compatibility in-gam
 
 |   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
 |-----------|------------------|-----------------|---------|-----------|-------------|
-| Device    | text             | yes/no        | [Link](http://google.com) | text| text |
+| Device   | text     | yes/no    | [Link](http://google.com) | text| text[<sup>1</sup>](#cite1)| |
+
+## Adding footnotes/citations
+If you wish to add a footnote/citation (useful for quick notes when a wiki page is not needed), use this code to add the note/link. I ask that you add it to the available "References" section at the bottom of the page, or create it, if it does not exist.
+
+Create the superscript link:
+```
+[<sup>1</sup>](#cite1)
+```
+
+Linking it in the "References section"
+```
+1. <a name="cite1">This is my comment / [hyperlink](https://www.google.com)</a>
+```
 
 # Flagging hardware "out of date"
 If you run across hardware that no longer works, or is "out of date" in its information, please place two tildas around the Compat. Lvl, such as "~~Partial~~ (old)".
