@@ -1,5 +1,6 @@
 # Table of contents
-* Coming soon!
+* [About](#About)
+* [Resources for hardware and driver reference](#Resources-for-hardware-and-driver-reference)
 
 # Important: Please read
 
