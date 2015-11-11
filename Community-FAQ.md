@@ -1,3 +1,8 @@
+# How do I know what Steam Machine is for me?
+
+<p align=center><a href=""https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/KfD3B3J.png" title="Picking the Right Steam Machine? - The Linux Gamer" width="600" height="320" /></a></p>
+<p align=center>Video: Picking the Right Steam Machine (Click to play)</p>
+
 # Help! My game has frozen and the Guide button does not show the overlay to exit!
 
 If an application has frozen, you may need to find and kill it via another tty line (CTRL+ALT+F#), where # is another numerical digit besides 7 (the line steamcompmgr runs under). Look for a line that reads:
