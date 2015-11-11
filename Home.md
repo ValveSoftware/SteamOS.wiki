@@ -27,7 +27,7 @@ ProfessorKaos64
 
 # Alternate community versions of SteamOS
 
-On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](stephensonsrocket.horse/) and [VaporOS](http://vaporos.net/doku.php). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
+On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](http://stephensonsrocket.horse) and [VaporOS](http://vaporos.net/). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
 
 Regards,  
 ProfessorKaos64
