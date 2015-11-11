@@ -17,6 +17,7 @@ List of useful How-To information and help for SteamOS
 # Recording gameplay
 * [Remote capture over SSH](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 
-# Videos
-* Installing SteamOS
-* Troubleshooting in-home streaming
+# Video Tutorials
+* [Installing SteamOS (Automatic installation)](https://www.youtube.com/watch?v=wZq-bHw9UoQ&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3819838423)
+* [Installing SteamOS (Expert installation and dual-boot)](https://www.youtube.com/watch?v=3MjkfMs-4T4&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_2633990059)
+* [Linux software RAID and volume management (Stephenson's Rocket)](https://www.youtube.com/watch?v=Das9XV5KZ6M&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3665595181)
