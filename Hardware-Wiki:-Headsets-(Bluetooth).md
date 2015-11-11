@@ -3,5 +3,5 @@
 # Popular hardware known to work
 
 # Full list of devices
-|   Device  |     OS ver.      |    Client ver.       |  link   | Tested on | Compat Lvl |
-|-----------|------------------|----------------------|---------|-----------|------------|
+|   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
+|-----------|------------------|-----------------|---------|-----------|-------------|
