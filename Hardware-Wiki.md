@@ -1,6 +1,18 @@
 # Table of contents
+* [Important: Please read](#important:-please-read)
 * [About](#about)
 * [Resources for hardware and driver reference](#resources-for-hardware-and-driver-reference)
+* [Adding hardware to this page](#adding-hardware-to-this-page)
+  * [Understanding the table structure](#understanding-the-table-structure)
+  * [Adding footnotes/citations](#adding-footnotescitations)
+  * [Shorthand legend](#shorthand-legend)
+* [Hardware list](#hardware-list)
+  * [Bluetooth Devices](#bluetooth-devices)
+  * [USB Devices](#usb-devices)
+  * [GPUs](#gpus)
+  * [Motherboards](#motherboards)
+  * [Networking hardware](#networking-hardware)
+  * [Capture devices](#capture-devices)
 
 # Important: Please read
 
