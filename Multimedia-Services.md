@@ -3,12 +3,13 @@ This page serves as a legend to inform users which services work on SteamOS. Ser
 
 # Services compatibility list
 
-## Accessible via browser
+## SteamOS browser
 |   Service  |  Works?  |  OS ver.   |   Client Version  |  DRM?  |   Tested on |
 |------------|----------|------------|-------------------|--------|-------------|
 |Amazon Instant|Yes|2.0u1:2.49|1447189674|Yes|20151111|
 |Hulu|No[<sup>1</sup>](#cite1)|2.0u1:2.49|1447189674|Yes|20151111|
 |Netflix|Yes|2.0u1:2.49|1447189674|Yes|20151111|
+|Twitch|No[<sup>2</sup>](#cite1)|2.0u1:2.49|1447189674|Yes|20151111|
 |Youtube|Yes|2.0u1:2.49|1447189674|Yes|20151111|
 
 ## Accessible via application
@@ -18,3 +19,4 @@ This page serves as a legend to inform users which services work on SteamOS. Ser
 
 # References
 1. <a name="cite1">Steam BPM browser will not scroll around the page</a>
+2. <a name="cite2">Pages are browsable, and chat works. Video does not work.</a>
