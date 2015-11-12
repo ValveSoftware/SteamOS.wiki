@@ -1,7 +1,7 @@
 ## You will need
 
-PC running Windows OSX
-USB drive with at least 1 GB of free storage
+* PC running OSX
+* USB drive with at least 1 GB of free storage
 
 ## Using the standard installation (zip archive)
 
