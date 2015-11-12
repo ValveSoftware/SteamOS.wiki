@@ -1,4 +1,4 @@
-* About(#about)
+* [About](#about)
 * Steam Browser issues
 * Steam Controller issues
 * Steam Link issues
