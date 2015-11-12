@@ -18,5 +18,5 @@ This page serves as a legend to inform users which services work on SteamOS. Ser
 |Kodi|15.2|Youtube, Plex|20151111|
 
 # References
-1. <a name="cite1">Steam BPM browser will not scroll around the page</a>
+1. <a name="cite1">Steam BPM browser will not scroll around the page. [Requires flash](http://www.hulu.com/help/articles/166380)</a>
 2. <a name="cite2">Pages are browsable, and chat works. Video does not work.</a>
