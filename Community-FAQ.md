@@ -3,7 +3,7 @@
 * [How do I know what Steam Machine is for me?](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ#how-do-i-know-what-steam-machine-is-for-me)
 * [Help! My game has frozen and the Guide button does not show the overlay to exit!](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ#help-my-game-has-frozen-and-the-guide-button-does-not-show-the-overlay-to-exit)
 * [What SteamOS is and What it is not](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ#what-steamos-is-and-what-it-is-not)
-* [What services with DRM work in the Steam Browser](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ#what-services-with-drm-work-in-the-steam-browser)
+* [What services with DRM work in the Steam Browser?](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ#what-services-with-drm-work-in-the-steam-browser)
 * [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](https://github.com/ValveSoftware/SteamOS/wiki/Community-FAQ#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
 
 # How do I know what Steam Machine is for me?
