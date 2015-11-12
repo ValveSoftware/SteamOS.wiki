@@ -34,10 +34,11 @@
 ### Community
 
 - [Steam Universe](http://steamcommunity.com/groups/steamuniverse/discussions/1/)
-- [/r/steamos](http://reddit.com/r/steamos)
-- [/r/linux_gaming](http://reddit.com/r/linux_gaming)
 - [/r/steam](http://reddit.com/r/steam)
-- [/r/steamcontroller wiki](https://www.reddit.com/r/SteamController/wiki/index)
+- [/r/steamos](http://reddit.com/r/steamos)
+- [/r/steamcontroller](https://www.reddit.com/r/SteamController/wiki/index)
+- [/r/Steam_Link](https://www.reddit.com/r/Steam_Link/)
+- [/r/linux_gaming](http://reddit.com/r/linux_gaming)
 - [Distrowatch](http://distrowatch.com/steamos)
 - [VaporOS](http://vaporos.net/)
 - [Stephenson's Rocket](https://github.com/ValveSoftware/SteamOS/wiki/stephensonsrocket.horse/)
