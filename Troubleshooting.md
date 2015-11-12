@@ -1,5 +1,14 @@
+* About(#about)
+* Steam Browser issues
+* Steam Controller issues
+* Steam Link issues
 * [In-game issues](#in-game-issues)
   * [Help! My game has frozen and the Guide button does not show the overlay to exit!](#help-my-game-has-frozen-and-the-guide-button-does-not-show-the-overlay-to-exit)
+* Installation issues
+
+# About
+This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
+) community discussions (please note the subsections there) before checking this page.
 
 # In-Game issues
 
