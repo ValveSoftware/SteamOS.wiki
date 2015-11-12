@@ -12,9 +12,9 @@ This page serves as a legend to inform users which services work on SteamOS. Ser
 |Youtube|Yes|2.0u1:2.49|1447189674|Yes|20151111|
 
 ## Accessible via application
-|   Application  |       Services that work?       |  Tested on |
-|----------------|---------------------------------|------------|
-|Kodi|Youtube, Plex|20151111|
+|   Application  |   Version  |     Services that work?       |  Tested on |
+|----------------|------------|---------------------|------------|
+|Kodi|15.2|Youtube, Plex|20151111|
 
 # References
 1. <a name="cite1">Steam BPM browser will not scroll around the page</a>
