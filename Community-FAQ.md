@@ -34,11 +34,8 @@ sudo pkill steam
 
 Please reference this [Reddit post](https://www.reddit.com/r/pcmasterrace/comments/2yfx1l/psa_what_steamos_is_and_is_not/). It contains some well written points about SteamOS.
 
-# What services with DRM work in the Steam Browser
-
-These services were last checked: 2015111 in the Steam beta client:
-* Netflix (yes)
-* Hulu (no)
+# What multimedia services work in the Steam Browser?
+Please the [Multimedia services](Multimedia-Services) wiki page.
 
 # WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!
 [ProfessorKaos](https://github.com/ProfessorKaos64) made a [video](https://www.youtube.com/watch?v=yrF3vgTzO6k) detailing some of the common complaints and what he feels about them. Keep in mind this is merely my opinion from usage, since the Steam Controller was released to preorder purchasers.
