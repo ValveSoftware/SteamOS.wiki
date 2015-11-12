@@ -3,7 +3,7 @@
 * [How do I know what Steam Machine is for me?](#how-do-i-know-what-steam-machine-is-for-me)
 * [Help! My game has frozen and the Guide button does not show the overlay to exit!](#help-my-game-has-frozen-and-the-guide-button-does-not-show-the-overlay-to-exit)
 * [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
-* [What services with DRM work in the Steam Browser?](#what-services-with-drm-work-in-the-steam-browser)
+* [What services with DRM work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
 * [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
 * [Can I install SteamOS on the same drive as my Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
 
