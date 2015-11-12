@@ -4,7 +4,7 @@ This page serves as a legend to inform users which services work on SteamOS. Ser
 # Services compatibility list
 
 ## SteamOS browser
-|   Service  |  Works?  |  OS ver.   |   Client Version  |  DRM?  |   Tested on |
+|   Service  |  Works?  |  OS ver.   |   Client ver.  |  DRM?  |   Tested on |
 |------------|----------|------------|-------------------|--------|-------------|
 |Amazon Instant|Yes|2.0u1:2.49|1447189674|Yes|20151111|
 |Hulu|No[<sup>1</sup>](#cite1)|2.0u1:2.49|1447189674|Yes|20151111|
