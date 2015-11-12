@@ -14,6 +14,7 @@ List of useful How-To information and help for SteamOS
 * [[Valve] How-To page for SteamOS](https://support.steampowered.com/kb_cat.php?id=102)
 * [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
 * [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
+* [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 
 # Recording gameplay
 * [Remote capture over SSH](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
