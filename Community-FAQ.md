@@ -3,7 +3,7 @@
 * [About](#about)
 * [SteamOS](#steamos)
   * [Can I install SteamOS on the same drive as my Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
-  * [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster
+  * [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   * [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   * [What services with DRM work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
 * [Steam Controller](#steam-controller)
