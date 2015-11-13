@@ -13,7 +13,7 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 #####System Requirements
 * Intel or AMD 64-bit capable processor
 * 4 GB (or more) RAM
-* 500 GB or larger hard disk
+* 40 GB or larger hard disk
 * NVIDIA (GeForce GTX 400 or newer), Intel, or AMD graphics card (Radeon HD 5000 or newer)
 * USB port for installation
 * UEFI boot support (BIOS legacy support is available)
@@ -24,7 +24,7 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 While the Steam Link will use an ARM processor, the DIY-approach SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
 
 #####Hard drives
-For standard installation, a 500 GB hard drive is required to copy the pre-made Clonezilla image. However, the custom installer, and ISO image of SteamOS will allow you to specify smaller hard drives. You can specify as low as a 40 GB hard drive, however this will severely limit what you can install, and can impact the update process significantly for future upgrades.
+You can specify as low as a 40 GB hard drive, of which less than 10 GB will be made available as space for games. There should be no impact to the ability to update/upgrade SteamOS with a drive this small, but such a small drive may limit your options for modern games, which can be over 50 GB each.
 
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
