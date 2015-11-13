@@ -105,6 +105,7 @@ I also want to try and preserve vertical and horizontal space, so the following 
 ## Motherboards
 * [Gigabyte](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Gigabye-Motherboards)
 * [MSI](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-MSI-Motherboards)
+
 ## Networking hardware
 * [Mini-PCI cards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Mini-PCI-Network-Cards)
 * USB adapters
