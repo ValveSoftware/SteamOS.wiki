@@ -8,12 +8,12 @@
   * [Shorthand legend](#shorthand-legend)
 * [Hardware list](#hardware-list)
   * [Bluetooth Devices](#bluetooth-devices)
-  * [USB Devices](#usb-devices)
   * [CPUs](#cpus)
   * [GPUs](#gpus)
   * [Motherboards](#motherboards)
   * [Networking hardware](#networking-hardware)
-  * [Capture devices](#capture-devices)
+  * [USB Devices](#usb-devices)
+  * [Various Peripherals](#various-peripherals)
 
 # Important: Please read
 
@@ -93,12 +93,6 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * Mice
 * Keyboards
 
-## USB Devices
-* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(USB))
-* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(USB))
-* Mice
-* [Keyboards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Keyboards-(USB))
-
 ## CPUs
 * [AMD](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-AMD-CPU)
 * Intel
@@ -115,5 +109,11 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * [Mini-PCI cards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Mini-PCI-Network-Cards)
 * USB adapters
 
+## USB Devices
+* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(USB))
+* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(USB))
+* Mice
+* [Keyboards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Keyboards-(USB))
+
 ## Various peripherals
-* [Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Capture-devices)
+* [Video Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Video-Capture-devices)
