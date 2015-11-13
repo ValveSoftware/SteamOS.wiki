@@ -17,7 +17,7 @@ List of useful How-To information and help for SteamOS
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 
 # External games
-Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games]."
+Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games)."
 
 # Video Tutorials
 * [Installing SteamOS (Automatic installation)](https://www.youtube.com/watch?v=wZq-bHw9UoQ&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3819838423)
