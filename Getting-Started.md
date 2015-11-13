@@ -14,7 +14,7 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 * Intel or AMD 64-bit capable processor
 * 4 GB (or more) RAM
 * 500 GB or larger hard disk
-* NVIDIA (post-Fermi graphics cards), Intel, or AMD graphics card (Radeon HD 5000 or newer)
+* NVIDIA (GeForce GTX 400 or newer), Intel, or AMD graphics card (Radeon HD 5000 or newer)
 * USB port for installation
 * UEFI boot support (BIOS legacy support is available)
 
