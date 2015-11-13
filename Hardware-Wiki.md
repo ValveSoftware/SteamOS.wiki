@@ -40,7 +40,7 @@ Please use the below table structure at the top of the page when adding hardware
 
 _If a particular hardware does not work_, you can flag it "out of date," (seen below) and check who made the change previously in the revisions link the top of any wiki page. Hardware that does not work should always be reported, in full, to the [issues](https://github.com/ValveSoftware/SteamOS/issues) page, with information noted in the above about section. Please try to include a change message at the bottom of the screen when adding new hardware, such as "Added Gigabyte GA-Z97N-WIFI."
 
-There is **always** a need to catalogue setups/hardware, so if you have a working combination, feel free to send it [/u/ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64) with the following:
+There is **always** a need to catalogue setups/hardware, so if you have a working combination, feel free to send it to ProfessorKaos64, via the [contact form]() at Libregeek. Use the subject header / regarding selection "SteamOS wiki" Please include the following:
 
 * Motherboard
 * CPU
