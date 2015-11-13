@@ -9,6 +9,7 @@
 * [Hardware list](#hardware-list)
   * [Bluetooth Devices](#bluetooth-devices)
   * [USB Devices](#usb-devices)
+  * [CPUs](#cpus)
   * [GPUs](#gpus)
   * [Motherboards](#motherboards)
   * [Networking hardware](#networking-hardware)
@@ -89,6 +90,10 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(USB))
 * Mice
 * [Keyboards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Keyboards-(USB))
+
+## CPUs
+* [AMD](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-AMD-CPU)
+* Intel
 
 ## GPUs
 * Nvidia 
