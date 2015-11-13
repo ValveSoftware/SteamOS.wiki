@@ -50,7 +50,7 @@ There is **always** a need to catalogue setups/hardware, so if you have a workin
 
 ## Understanding the table structure
 
-_General categories_, such as keyboards, and controllers, should be added as a _separate wiki page_ (if they do not already exist) to avoid creating a TL:DR mess. Please try to name the page "Hardware Wiki: NAME". The _Compat. Lvl_ stands for "Compatibility level," and should follow:
+_General categories_, such as keyboards, and controllers, should be added as a _separate wiki page_ (if they do not already exist) to avoid creating a TL:DR mess. The table below is merely an _example_ of one. Most pages have tables already, so please try to use them as they are. Name new wiki pages in the format of "Hardware Wiki: NAME". The _Compat. Lvl_ stands for "Compatibility level," and should follow:
 
 * None (not common, but can be included to signal "avoid buying."
 * Partial (basic functions work needed for use in SteamOS)
