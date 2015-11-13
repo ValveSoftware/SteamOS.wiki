@@ -92,7 +92,7 @@ I also want to try and preserve vertical and horizontal space, so the following 
 
 ## GPUs
 * Nvidia 
-* AMD
+* [AMD](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-AMD-GPU)
 * Intel
 
 ## Motherboards
