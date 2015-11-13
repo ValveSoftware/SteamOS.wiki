@@ -19,7 +19,7 @@ List of community submitted, discovered, and unofficial information around Steam
 
 ## Can I install Steam OS on the same drive as My Windows OS without formatting it?
 
-Yes this can be done under the SteamOS expert installation option. As DirectHex notes:
+Yes this can be done under the SteamOS expert installation option. As @directhex notes:
 
 >First, check whether your PC boots using UEFI or BIOS - you need to make sure you install SteamOS using the same method. Hold Start & press R, type "msinfo32" and hit enter. Look at the row "BIOS Mode".
 
