@@ -17,8 +17,7 @@ List of useful How-To information and help for SteamOS
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 
 # External games
-[How-to: Minecraft With The Steam Controller On Linux Desktop And SteamOS](https://www.gamingonlinux.com/articles/howto-minecraft-with-the-steam-controller-on-linux-desktop-and-steamos.6213)
-* [Remote capture over SSH](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
+Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games]."
 
 # Video Tutorials
 * [Installing SteamOS (Automatic installation)](https://www.youtube.com/watch?v=wZq-bHw9UoQ&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3819838423)
