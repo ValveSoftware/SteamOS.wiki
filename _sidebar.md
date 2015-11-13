@@ -41,5 +41,5 @@
 - [/r/linux_gaming](http://reddit.com/r/linux_gaming)
 - [Distrowatch](http://distrowatch.com/steamos)
 - [VaporOS](http://vaporos.net/)
-- [Stephenson's Rocket](https://github.com/ValveSoftware/SteamOS/wiki/stephensonsrocket.horse/)
+- [Stephenson's Rocket](http://stephensonsrocket.horse/)
 - [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools)
