@@ -40,6 +40,14 @@ Please use the below table structure at the top of the page when adding hardware
 
 _If a particular hardware does not work_, you can flag it "out of date," (seen below) and check who made the change previously in the revisions link the top of any wiki page. Hardware that does not work should always be reported, in full, to the [issues](https://github.com/ValveSoftware/SteamOS/issues) page, with information noted in the above about section. Please try to include a change message at the bottom of the screen when adding new hardware, such as "Added Gigabyte GA-Z97N-WIFI."
 
+There is **always** a need to catalogue setups/hardware, so if you have a working combination, feel free to send it [/u/ProfessorKaos64](https://www.reddit.com/user/ProfessorKaos64) with the following:
+
+* Motherboard
+* CPU
+* HDD
+* GPU
+* RAM
+
 ## Understanding the table structure
 
 _General categories_, such as keyboards, and controllers, should be added as a _separate wiki page_ (if they do not already exist) to avoid creating a TL:DR mess. Please try to name the page "Hardware Wiki: NAME". The _Compat. Lvl_ stands for "Compatibility level," and should follow:
