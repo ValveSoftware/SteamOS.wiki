@@ -104,9 +104,9 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * Intel
 
 ## GPUs
-* Nvidia 
 * [AMD](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-AMD-GPU)
 * Intel
+* [Nvidia](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Nvidia-GPU)
 
 ## Motherboards
 * [Gigabyte](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Gigabye-Motherboards)
