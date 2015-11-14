@@ -21,7 +21,7 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 ## Assessing your system for compatibility
 ***
 #####CPU
-While the Steam Link will use an ARM processor, the DIY-approach SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
+While the Steam Link will use an ARM processor, the DIY-approach with the SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
 
 #####Hard drives
 You can specify as low as a 40 GB hard drive, of which less than 10 GB will be made available as space for games. There should be no impact to the ability to update/upgrade SteamOS with a drive this small, but such a small drive may limit your options for modern games, which can be over 50 GB each.
