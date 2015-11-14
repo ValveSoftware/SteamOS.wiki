@@ -1,4 +1,5 @@
-- [Table of Contents](#table-of-contents)
+# Table of Contents
+
 - [About](#about)
 - [SteamOS](#steamos)
   - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
