@@ -22,7 +22,7 @@ List of community submitted, discovered, and unofficial information around Steam
 
 Yes this can be done under the SteamOS expert installation option. As @directhex notes:
 
->First, check whether your PC boots using UEFI or BIOS - you need to make sure you install SteamOS using the same method. Hold Start & press R, type "msinfo32" and hit enter. Look at the row "BIOS Mode".
+>First, check whether your PC boots using UEFI or BIOS - you need to make sure you install SteamOS using the same method. [In Windows] Hold Start & press R, type "msinfo32" and hit enter. Look at the row "BIOS Mode".
 
 >You'll need to prepare your install media. If you want to use a USB stick and have UEFI, then download the .zip from repo.steampowered.com/download and extract it onto a clean FAT32-formatted USB stick. If you want to use optical media, or BIOS, download the .iso. The .iso is also a valid USB disk image, so you can use a tool like Rufus or Win32 Disk Imager to copy it onto a USB stick. When booting optical media, on a UEFI system, you might see the CD drive listed twice, e.g. "SATA Lite-on" and "UEFI Life-on". Pick the one that corresponds to step 1 above.
 
