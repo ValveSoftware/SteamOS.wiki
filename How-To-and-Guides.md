@@ -9,6 +9,7 @@ List of useful How-To information and help for SteamOS
 * [[Valve] Steam Link Documentation](https://support.steampowered.com/kb_cat.php?id=108)
 * [Steam Link wiki page](https://github.com/ValveSoftware/SteamOS/wiki/Steam-Link)
 * [[Valve] Steam Controller documentation](https://support.steampowered.com/kb_cat.php?id=107)
+* [[Giant Bomb] Steam Controller testing, tips, and tricks](http://www.giantbomb.com/pc/3045-94/forums/steam-controller-game-testing-tips-and-tricks-1784895/)
 
 # Software
 * [[Valve] How-To page for SteamOS](https://support.steampowered.com/kb_cat.php?id=102)
