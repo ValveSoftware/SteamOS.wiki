@@ -54,8 +54,8 @@ This legacy installer is provided by Valve, and is designed to support BIOS mach
 ##### Alternative Installers  
 * [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
 Community SteamOS (respin) installer for non-Uefi systems, EFI, USB, DVD-compatible, Vbox Support, dual-boot, custom partition, Etc. 
-* [VaporOS (Alchemist only)](https://github.com/sharkwouter/steamos-installer)  
-Community (respin) providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is based on Stephenson's Rocket/Ye Olde. 
+* [VaporOS](https://github.com/sharkwouter/steamos-installer)  
+A community respin providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is based on Stephenson's Rocket/Ye Olde. 
 * [VaporOS-mod (Alchemist only)](https://github.com/sharkwouter/vaporos-mod)  
 Community (respin), based off of Stephenson's Rocket, providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is built as an "add on modification" to Stephenson's Rocket.
 
