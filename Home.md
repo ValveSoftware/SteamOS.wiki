@@ -24,15 +24,11 @@ Valve stated has added support for movies, television, and music functionality t
 
 Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. Most primary resources are located in the table of contents sidebar to your right. While the Steam for Linux community page has a guides section, [Steam Universe](https://steamcommunity.com/groups/steamuniverse) does not.
 
-Regards,
-ProfessorKaos64
 
 # Alternate community versions of SteamOS
 
-On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](http://stephensonsrocket.horse) and [VaporOS](http://vaporos.net/). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
+On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](http://stephensonsrocket.horse) and [VaporOS](http://vaporos.net/). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes may make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
 
-Regards,  
-ProfessorKaos64
 
 # Ready to begin?
 Head on over to the [Getting Started](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started) wiki page. There you will find some good information on installing SteamOS. Be also sure to check out the link on the right side, including several How-To's, the hardware wiki, and FAQ pages. 
