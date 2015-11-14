@@ -48,7 +48,7 @@ Please the [Multimedia services](Multimedia-Services) wiki page.
 The best way to "get to know" the Steam Controller, is to dive into the configuration menu in-game, or in the Steam settings menu. Here, each area and function is detailed in full on what it does. Aside from this, you can reference the main [Steam Controller](http://store.steampowered.com/universe/controller/) page and [support page](https://support.steampowered.com/kb_article.php?ref=2754-YPKV-8614). Join the dicussion and more, over at the main [landing page](http://steamcommunity.com/app/353370#scrollTop=116).
 
 ## WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!
-[ProfessorKaos](https://github.com/ProfessorKaos64) made a [video](https://www.youtube.com/watch?v=yrF3vgTzO6k) detailing some of the common complaints and what he feels about them. Keep in mind this is merely my opinion from usage, since the Steam Controller was released to preorder purchasers.
+[ProfessorKaos](https://github.com/ProfessorKaos64) made a [video](https://www.youtube.com/watch?v=yrF3vgTzO6k) detailing some of the common complaints and what he feels about them. Keep in mind this is merely his opinion from usage, since the Steam Controller was released to preorder purchasers.
 
 Additionally, a comment on that video by [8BitCerberus](https://www.youtube.com/user/8BitCerberus) sums things up well:
 
