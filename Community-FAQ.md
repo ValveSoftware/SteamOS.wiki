@@ -1,17 +1,16 @@
-# Table of Contents
-
-* [About](#about)
-* [SteamOS](#steamos)
-  * [Can I install SteamOS on the same drive as my Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
-  * [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
-  * [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
-  * [What services with DRM work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
-* [Steam Controller](#steam-controller)
-  * [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)
-  * [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
-* [Steam Link](#steam-link)
-* [Steam Machines](#steam-machines)
-  * [How do I know what Steam Machine is for me?](#how-do-i-know-what-steam-machine-is-for-me)
+- [Table of Contents](#table-of-contents)
+- [About](#about)
+- [SteamOS](#steamos)
+  - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
+  - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
+  - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
+  - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
+- [Steam Controller](#steam-controller)
+  - [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)
+  - [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
+- [Steam Link](#steam-link)
+- [Steam Machines](#steam-machines)
+  - [How do I know what Steam Machine is for me?](#how-do-i-know-what-steam-machine-is-for-me)
 
 # About
 List of community submitted, discovered, and unofficial information around SteamOS, and Steam hardware.
