@@ -32,8 +32,12 @@ Go to stephensonsrocket.horse, watch the video tutorials, it covers the whole th
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
 If you still have trouble with this, make sure you correct your locales:
 ```
-sudo dpkg-reconfigure -plow locales. 
+sudo dpkg-reconfigure -plow locales
 ```
+Choose _only_ the locale you wish to generate, such as `en_US.UTF-8` for English. On the next screen, select your generated locale that you placed the `*` asterisk next to. Reboot your installation with:
+```
+sudo reboot
+````
 
 ## What SteamOS is and What it is not
 
