@@ -52,12 +52,11 @@ Contains links to both the standard installer (500GB disk required), and the cus
 This legacy installer is provided by Valve, and is designed to support BIOS machines. Contains dual-boot support and is DVD/USB drive compatible for installation media
 
 ##### Alternative Installers  
-* [Stephenson's Rocket](http://directhex.github.io/steamos-installer/)  
-Community SteamOS (respin) installer for non-Uefi systems, EFI, USB, DVD-compatible, Vbox Support, dual-boot, custom partition, Etc. 
-* [VaporOS](https://github.com/sharkwouter/steamos-installer)  
+* [Stephenson's Rocket](http://stephensonsrocket.horse/)  
+From the creator of Ye Olde SteamOSe comes this community SteamOS (respin) installer for non-Uefi systems, EFI, USB, DVD-compatible, Vbox Support, dual-boot, custom partition, Etc. 
+* [VaporOS](http://vaporos.net/)  
 A community respin providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is based on Stephenson's Rocket/Ye Olde. 
-* [VaporOS-mod (Alchemist only)](https://github.com/sharkwouter/vaporos-mod)  
-Community (respin), based off of Stephenson's Rocket, providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is built as an "add on modification" to Stephenson's Rocket.
+
 
 ## Creating a USB key
 ***
