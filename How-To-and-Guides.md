@@ -1,7 +1,7 @@
 # About
 List of useful How-To information and help for SteamOS
 
-# Operating System
+# Operating System specific
 * [[Valve] Enabling the Linux desktop](https://support.steampowered.com/kb_article.php?s=a2a5aa0d55f606402a38c14aecf13316&ref=2799-WOGK-1165)
 
 # Hardware
@@ -20,7 +20,11 @@ List of useful How-To information and help for SteamOS
 # External games
 Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games)."
 
+# General videos
+* [Building a gaming computer [Austin Evans]](https://www.youtube.com/watch?v=XsyxM_j3Y4U)
+
 # Video Tutorials
 * [Installing SteamOS (Automatic installation)](https://www.youtube.com/watch?v=wZq-bHw9UoQ&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3819838423)
 * [Installing SteamOS (Expert installation and dual-boot)](https://www.youtube.com/watch?v=3MjkfMs-4T4&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_2633990059)
+* [How To Install SteamOS: Wendell Installs and Troubleshoots [Tek Syndicate]](https://www.youtube.com/watch?v=qctohpVGLSI)
 * [Linux software RAID and volume management (Stephenson's Rocket)](https://www.youtube.com/watch?v=Das9XV5KZ6M&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3665595181)
