@@ -17,7 +17,7 @@ Valve stated has added support for movies, television, and music functionality t
 
 # Picking the right Steam Machine
 
-<p align=center><a href=""https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine? - The Linux Gamer" width="600" height="320" /></a></p>
+<p align=center><a href="https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: Picking the Right Steam Machine (Click to play)</p>
 
 # About this wiki
