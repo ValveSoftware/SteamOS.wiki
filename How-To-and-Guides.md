@@ -16,7 +16,6 @@ List of useful How-To information and help for SteamOS
 * [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
 * [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
-
 # External games
 Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games)."
 
@@ -28,3 +27,4 @@ Due to the likely sheer number of entries here, there is dedicated section for t
 * [Installing SteamOS (Expert installation and dual-boot)](https://www.youtube.com/watch?v=3MjkfMs-4T4&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_2633990059)
 * [How To Install SteamOS: Wendell Installs and Troubleshoots [Tek Syndicate]](https://www.youtube.com/watch?v=qctohpVGLSI)
 * [Linux software RAID and volume management (Stephenson's Rocket)](https://www.youtube.com/watch?v=Das9XV5KZ6M&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3665595181)
+* [How To Install SteamOS 2.0 Brewmaster](https://youtu.be/7TZYteXcB_8)
