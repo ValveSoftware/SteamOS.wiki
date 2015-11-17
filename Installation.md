@@ -12,5 +12,7 @@
 * [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VirtualBox) - VirtualBox installation
 
 # Video / Youtube Guides
-* [How To Install SteamOS: Wendell Installs and Troubleshoots](https://www.youtube.com/watch?v=qctohpVGLSI) (Tek Syndicate)
-* [How To install SteamOS 2.0 and overview](https://www.youtube.com/watch?v=XhRSurL2RhY) (Riba Linux)
+* [Installing SteamOS (Automatic installation)](https://www.youtube.com/watch?v=wZq-bHw9UoQ&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_3819838423)
+* [Installing SteamOS (Expert installation and dual-boot)](https://www.youtube.com/watch?v=3MjkfMs-4T4&feature=iv&src_vid=5Cy8RUKMXyI&annotation_id=annotation_2633990059)
+* [How To Install SteamOS: Wendell Installs and Troubleshoots [Tek Syndicate]](https://www.youtube.com/watch?v=qctohpVGLSI)
+* [How To Install SteamOS 2.0 Brewmaster](https://youtu.be/7TZYteXcB_8)
