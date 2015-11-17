@@ -15,6 +15,7 @@
   - [How do I know what Steam Machine is for me?](#how-do-i-know-what-steam-machine-is-for-me)
 
 # About
+***
 List of community submitted, discovered, and unofficial information around SteamOS, and Steam hardware.
 
 # SteamOS
