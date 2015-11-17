@@ -18,6 +18,7 @@
 List of community submitted, discovered, and unofficial information around SteamOS, and Steam hardware.
 
 # SteamOS
+***
 
 ## Can I install Steam OS on the same drive as My Windows OS without formatting it?
 
@@ -61,6 +62,7 @@ Furthermore, Pierre-Loup (Of Valve) notes:
 > You definitely cannot upgrade from 1.0 to 2.0; when 3.0 comes out (in a long time) it might make more sense for an upgrade path to exist as machines will have shipped with 2.0. However 1.0 was phased out before the first machines shipped, so working on an upgrade path didn't make sense.
 
 # Steam Controller
+***
 
 ## How do I know what all the buttons and functions do?
 The best way to "get to know" the Steam Controller, is to dive into the configuration menu in-game, or in the Steam settings menu. Here, each area and function is detailed in full on what it does. Aside from this, you can reference the main [Steam Controller](http://store.steampowered.com/universe/controller/) page and [support page](https://support.steampowered.com/kb_article.php?ref=2754-YPKV-8614). Join the dicussion and more, over at the main [landing page](http://steamcommunity.com/app/353370#scrollTop=116).
@@ -75,8 +77,10 @@ Additionally, a comment on that video by [8BitCerberus](https://www.youtube.com/
 >It's something I noticed immediately with the prototype, how natural and comfortable it felt to hold it, even for extended gaming sessions. And that's carried over to the final build, even if the handles are slightly narrower. With my Xbox 360 and Sixaxis/Dualshock 3 I have to take breaks every few hours because my hands get crampy, and don't even get me started on older NES/SNES controllers... how on earth did we make it past our youth without crippling ourselves with those unergonomic beasts?
 
 # Steam Link
+***
 
 # Steam Machines
+***
 
 ## How do I know what Steam Machine is for me?
 
