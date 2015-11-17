@@ -6,6 +6,7 @@
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
+  - [Are upgrades from SteamOS 1.0 (Alchemist) to SteamOS 2.0 (Brewmaster) supported?](#are-upgrades-from-steamos-10-alchemist-to-steamos-20-brewmaster-supported)
 - [Steam Controller](#steam-controller)
   - [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)
   - [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
@@ -45,6 +46,17 @@ Please reference this [Reddit post](https://www.reddit.com/r/pcmasterrace/commen
 
 ## What multimedia services work in the Steam Browser?
 Please the [Multimedia services](Multimedia-Services) wiki page.
+
+## Are upgrades from SteamOS 1.0 (Alchemist) to SteamOS 2.0 (Brewmaster) supported?
+
+As DirectHex notes:
+>There are two key issues:
+* Apt will not remove old packages, and add new packages, to reflect the state of packages that are install-time. SO you might have a different set of packages to someone who installed 100% from Brewmaster media. Key example: SysV will not be replaced by systemd, even though systemd is the correct init system for Brewmaster
+
+> * All configuration and system tweaks that are part of the "post_login" and "post_install" scripts will be as they were after your Alchemist install, not updated for Brewmaster, as they're on the install DVD but not part of apt
+
+Furthermore, Pierre-Loup (Of Valve) notes:
+> You definitely cannot upgrade from 1.0 to 2.0; when 3.0 comes out (in a long time) it might make more sense for an upgrade path to exist as machines will have shipped with 2.0. However 1.0 was phased out before the first machines shipped, so working on an upgrade path didn't make sense.
 
 # Steam Controller
 
