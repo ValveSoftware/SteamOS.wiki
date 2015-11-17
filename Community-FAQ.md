@@ -6,7 +6,7 @@
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
-  - [Are upgrades from SteamOS 1.0 (Alchemist) to SteamOS 2.0 (Brewmaster) supported?](#are-upgrades-from-steamos-10-alchemist-to-steamos-20-brewmaster-supported)
+  - [Upgrade support](#upgrade-support)
 - [Steam Controller](#steam-controller)
   - [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)
   - [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
@@ -47,7 +47,9 @@ Please reference this [Reddit post](https://www.reddit.com/r/pcmasterrace/commen
 ## What multimedia services work in the Steam Browser?
 Please the [Multimedia services](Multimedia-Services) wiki page.
 
-## Are upgrades from SteamOS 1.0 (Alchemist) to SteamOS 2.0 (Brewmaster) supported?
+## Upgrade Support
+
+**Are upgrades from SteamOS 1.0 (Alchemist) to SteamOS 2.0 (Brewmaster) supported?**
 
 As DirectHex notes:
 >There are two key issues:
