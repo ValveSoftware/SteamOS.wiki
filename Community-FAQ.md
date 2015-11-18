@@ -2,6 +2,7 @@
 
 - [About](#about)
 - [SteamOS](#steamos)
+  - [Ambient noise is still playing when I watch browser videos like Youtube!](#ambient-noise-is-still-playing-when-i-watch-browser-videos-like-youtube)
   - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
@@ -21,8 +22,10 @@ List of community submitted, discovered, and unofficial information around Steam
 # SteamOS
 ***
 
-## Can I install Steam OS on the same drive as My Windows OS without formatting it?
+## Ambient noise is still playing when I watch browser videos like Youtube!
+Most videos do not clue in the BPM ambient noise to cease to play. What typically solves this is making the video full screen. Hopefully this is fixed in the future.
 
+## Can I install Steam OS on the same drive as My Windows OS without formatting it?
 Yes this can be done under the SteamOS expert installation option. As @directhex notes:
 
 >First, check whether your PC boots using UEFI or BIOS - you need to make sure you install SteamOS using the same method. [In Windows] Hold Start & press R, type "msinfo32" and hit enter. Look at the row "BIOS Mode".
