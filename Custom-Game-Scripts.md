@@ -2,7 +2,7 @@
 This page details various ways to work with scripts around Steam games under SteamOS.
 
 ## Launching a program or script before the game launches
-In this example, i'll be showing you how to launch antimicro _before_ the game starts, and then exit when the game is no longer running. Please keep in mind this _*may not work*_ for every use-case. Typically, there must be some kind of command to act as a "wrapper," before launching the game. Reference [issue 186](https://github.com/Ryochan7/antimicro/issues/186) from the Antimicro GitHub page.
+In this example, i'll be showing you how to launch antimicro _before_ the game starts, and then exit when the game is no longer running. Please keep in mind this _**may not work**_ for every use-case. Typically, there must be some kind of command to act as a "wrapper," before launching the game. Reference [issue 186](https://github.com/Ryochan7/antimicro/issues/186) from the Antimicro GitHub page.
 
 Making your bash script:
 ```
