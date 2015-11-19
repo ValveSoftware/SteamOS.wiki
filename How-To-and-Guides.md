@@ -16,6 +16,7 @@ List of useful How-To information and help for SteamOS
 * [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
 * [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
+* [How can I launch a script before a game?](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Game-Scripts)
 
 # External games
 Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games)."
