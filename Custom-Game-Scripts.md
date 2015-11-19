@@ -32,5 +32,5 @@ wait
 
 In the launch options for the game, try something like this:
 ```
-Syntax '<game launch options> & antimicro-nonsteam <profile name> <game executable> ;'
+Syntax '<game launch options> & antimicro-nonsteam <profile name> <game executable> ;
 ```
