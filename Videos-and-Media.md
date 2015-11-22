@@ -5,8 +5,7 @@ This page contains _non-How-To_ videos and demos for SteamOS and related items. 
 * [What even is SteamOS?](http://www.youtube.com/watch?v=vrEEKIinjvE)
 * [Picking the Right Steam Machine](https://www.youtube.com/watch?v=PXrkHbxvumY)
 
-# Reviews
-* Alienware Steam Machine
+# Valve Hardware Reviews
 * Steam Controller
 * Steam Link
   * [Steam Linux Review (bunnyhop)](https://www.youtube.com/watch?v=RTjY2CyLTV4)
