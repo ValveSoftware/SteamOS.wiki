@@ -1,5 +1,5 @@
 # About
-This page contains _non-How-To_ videos and demos for SteamOS and related items. For videos around how-yo's and troubleshooting, please see the [Troubleshooting and How-To](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting-and-How-To) portal page.
+This page contains _non-How-To_ Multimedia (text, videos, audio) for SteamOS and related items. For videos around how-yo's and troubleshooting, please see the [Troubleshooting and How-To](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting-and-How-To) portal page.
 
 # SteamOS general information
 * <align=left><img src="http://www.wairakeichch.school.nz/Datastore/Pages/CLASS_211/Docs/Documents/Video-Icon.jpg" title="home" width="17" height="17" /><span><a href="https://www.youtube.com/watch?v=PXrkHbxvumY"> Picking the Right Steam Machine</a></span>
