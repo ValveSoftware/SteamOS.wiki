@@ -19,7 +19,7 @@ Also it needs to be an appropriate .desktop file. Please take special note of th
 * Exec does not support relative paths, only full paths or commands in $PATH.
 * The Exec= line cannot have spaces
 * _Cannot_ have a configuration line of `NoDisplay=true`
-* _Cannot_ have a configuration line of Categories=Settings
+* _Cannot_ have a configuration line of `Categories=Settings`
 * _Requires_ the configuration file to have `Type=Applications`
 
 
