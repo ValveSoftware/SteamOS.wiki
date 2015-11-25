@@ -16,7 +16,7 @@ On SteamOS, the "Add Library Shortcut" function should discover .desktop files i
 
 Also it needs to be an appropriate .desktop file. Please take special note of the below:
 
-* Exec does not support relative paths, only full paths or commands in $PATH.
+* Exec does not support relative paths, only absolute/full paths or commands in $PATH.
 * The Exec= line cannot have spaces
 * _Cannot_ have a configuration line of `NoDisplay=true`
 * _Cannot_ have a configuration line of `Categories=Settings`
