@@ -23,7 +23,7 @@ Also it needs to be an appropriate .desktop file. Please take special note of th
 * _Requires_ the configuration file to have `Type=Applications`
 
 
-# Example
+# Examples
 
 ```
 [Desktop Entry]
