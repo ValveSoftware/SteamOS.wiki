@@ -39,6 +39,19 @@ Categories=Game
 Actions=Fullscreen;Standalone;
 ```
 
+As another example, here is the "Return to Steam" desktop-mode shortcut:
+```
+[Desktop Entry]
+Name=Return to Steam
+Comment=Exit desktop mode
+Exec=/usr/bin/returntosteam.sh
+Icon=steam
+Terminal=false
+Type=Application
+Categories=Network;FileTransfer;Game;
+MimeType=x-scheme-handler/steam;
+```
+
 # How-To List
 * [How-to: Minecraft With The Steam Controller On Linux Desktop And SteamOS](https://www.gamingonlinux.com/articles/howto-minecraft-with-the-steam-controller-on-linux-desktop-and-steamos.6213)
 
