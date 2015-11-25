@@ -7,7 +7,7 @@ This page contains useful information for running non-Steam games on SteamOS. Pl
 
 # Creating desktop files
 
-On SteamOS, it should discover .desktop files in these directories
+On SteamOS, the "Add Library Shortcut" function should discover .desktop files in these directories:
 ```
 /home/steam/.local/share/applications
 /usr/share/applications
