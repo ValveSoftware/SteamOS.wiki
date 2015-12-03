@@ -36,7 +36,8 @@ Yes this can be done under the SteamOS expert installation option. As @directhex
 Go to stephensonsrocket.horse, watch the video tutorials, it covers the whole thing.
 
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
-If you still have trouble with this, make sure you correct your locales:
+If you still have trouble with this, make sure you correct your locales. You can perform the "fix" in UXTerm. You'll  find this under /usr/share/applications. Browse to this with the file folder browser, starting with "computer" for / (root). You could also switch to a different TTY line if you know how to.
+
 ```
 sudo dpkg-reconfigure -plow locales
 ```
