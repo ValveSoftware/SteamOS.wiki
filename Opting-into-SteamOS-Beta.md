@@ -1,0 +1,13 @@
+# Warning!
+There is _no easy way_ to opt out of the beta, you will need to either restore your system partition or wait for "brewmaster" to catch up to the brewmaster_beta! Once this has happened (which is hard to tell, unless you track changes closely), you will be once again on the "stable" OS update channel. Of the two options, restoring your system would be the easiest route, but will wipe out custom programs you have installed. For more information about performing a system restore, please see the [tutorial page](https://github.com/ValveSoftware/SteamOS/wiki/How-to-restore-my-system).
+
+# About
+This page details how to opt into the beta channel of the SteamOS operating system. Please _do not_ confusing "SteamOS beta" with the Steam _client_ beta (available in Settings > System)
+
+# How to enable the OS beta
+
+SteamOS currently has two different repositories, the most current being "brewmaster" and "brewmaster_beta". "brewmaster_beta" is a testing release where fixes and features will gradually accumulate on a daily or weekly basis. When the beta stabilizes, those fixes will be promoted to the "brewmaster" repository. This process is similar to the existing steam/steam_beta process. Important security updates or critical bugfixes may get pushed directly to "brewmaster" if needed. We are just starting to evaluate what the best process is and the release cadence might vary in the future.
+
+If you want to opt your machine into alchemist_beta, you can run this command from a terminal session on the desktop: "sudo apt-get install steamos-beta-repo" Now when SteamOS checks for updates, you will get the newer packages from the brewmaster_beta repository.
+
+Some people have noticed that the installed versions of some SteamOS packages are newer than the packages in the brewmaster repository. The reason for this is some installers may be built from the "brewmaster_beta" repository in order to get everyone the latest fixes. 
