@@ -2,9 +2,9 @@
 List of useful How-To information and help for SteamOS
 
 # Main documentation pages from Valve
+* [Steam Controller documentation](https://support.steampowered.com/kb_cat.php?id=107)
 * [Steam Link documentation](https://support.steampowered.com/kb_cat.php?id=108)
 * [SteamOS documentation](https://support.steampowered.com/kb_cat.php?id=102)
-* [Steam Controller documentation](https://support.steampowered.com/kb_cat.php?id=107)
 
 # Hardware
 * [Steam Link wiki page](https://github.com/ValveSoftware/SteamOS/wiki/Steam-Link)
