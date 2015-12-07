@@ -11,3 +11,6 @@ SteamOS currently has two different repositories, the most current being "brewma
 If you want to opt your machine into alchemist_beta, you can run this command from a terminal session on the desktop: "sudo apt-get install steamos-beta-repo" Now when SteamOS checks for updates, you will get the newer packages from the brewmaster_beta repository.
 
 Some people have noticed that the installed versions of some SteamOS packages are newer than the packages in the brewmaster repository. The reason for this is some installers may be built from the "brewmaster_beta" repository in order to get everyone the latest fixes. 
+
+# Original source
+The original page this content is based off of, can be found [here](https://github.com/ValveSoftware/SteamOS/wiki/Opting-into-SteamOS-Beta)
