@@ -118,3 +118,6 @@ I also want to try and preserve vertical and horizontal space, so the following 
 
 ## Various peripherals
 * [Video Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Video-Capture-devices)
+
+## Wireless peripherals
+* [Media Remotes](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Media-Remotes-(wireless))
