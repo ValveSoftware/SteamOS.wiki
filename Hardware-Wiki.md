@@ -113,7 +113,7 @@ I also want to try and preserve vertical and horizontal space, so the following 
 
 ## Media remotes
 * [Media Remotes (wireless)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Media-Remotes-(wireless))
-* Media Remotes (Infrared)
+* [Media Remotes (infrared)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Media-Remotes-(infrared))
 
 ## Motherboards
 * [Gigabyte](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Gigabye-Motherboards)
