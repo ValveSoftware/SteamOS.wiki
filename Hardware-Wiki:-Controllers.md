@@ -7,6 +7,13 @@
 
 # Full list of Controllers
 
+## Bluetooth
+|   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
+|-----------|------------------|-----------------|---------|-----------|-------------|
+|Sony DS3|2.0u1:2.49|no|[Link](https://github.com/falkTX/qtsixa)|20151109|Partial[<sup>1</sup>](#cite1)|
+|Sony DS4|2.0u1:2.49|no|[Link](https://github.com/falkTX/qtsixa)|20151109|Full[<sup>2</sup>](#cite2)|
+
+## Wired
 SteamOS has drivers for different gamepads out of the box. You usually don't need to do anything special other than plugging it in, and then configuring the gamepad in Steam's setting.
 
 Note:  
@@ -19,6 +26,11 @@ Please refrain from adding Bluetooth devices here. Instead, please use the [rele
 |Steam Controller|unknown|unknown|[link](https://github.com/ValveSoftware/SteamOS/wiki/Valve-Steam-Controllers)|unknown|full|
 |XBox One controller (wired)|unknown|unknown|[link](https://github.com/ValveSoftware/SteamOS/wiki/Microsoft-Xbox-One-Controllers)|unknown|unknown|
 |Xbox 360 controller (wired)|2.0u1:2.49|yes|[link](https://github.com/ValveSoftware/SteamOS/wiki/Microsoft-Xbox-360-Controllers)|2015110|full|
+
+## Wireless
+
+|   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
+|-----------|------------------|-----------------|---------|-----------|-------------|
 |XBox 360 controller (wireless)|2.0u1:2.49|yes|[link](https://github.com/ValveSoftware/SteamOS/wiki/Microsoft-Xbox-360-Controllers)|20151110|full|
 |XEOX Pro wireless gamepad|unknown|unknown|[link](http://www.speedlink.com/?pid=25492)|unknown|unknown|
 
