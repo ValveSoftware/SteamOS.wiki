@@ -87,11 +87,10 @@ I also want to try and preserve vertical and horizontal space, so the following 
 # Hardware List
 ***
 
-## Bluetooth Devices
-* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(Bluetooth))
-* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(Bluetooth))
-* Mice
-* Keyboards
+## Controllers
+* [Controllers (wireless)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(Bluetooth))
+* [Controllers (wired)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(Wired))
+* [Controllers (wireless)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(Wireless))
 
 ## CPUs
 * [AMD](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-AMD-CPU)
@@ -102,6 +101,20 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * Intel
 * [Nvidia](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Nvidia-GPU)
 
+## Headsets
+* [Headsets (bluetooth)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
+* Headsets (Wired)
+* Headsets (Wireless)
+
+## Keyboards
+* [Keyboards (USB)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Keyboards-(USB))
+
+## Mice
+
+## Media remotes
+* [Media Remotes (wireless)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Media-Remotes-(wireless))
+* Media Remotes (Infrared)
+
 ## Motherboards
 * [Gigabyte](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Gigabye-Motherboards)
 * [MSI](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-MSI-Motherboards)
@@ -110,14 +123,5 @@ I also want to try and preserve vertical and horizontal space, so the following 
 * [Mini-PCI cards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Mini-PCI-Network-Cards)
 * USB adapters
 
-## USB Devices
-* [Controllers](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(USB))
-* [Headsets](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(USB))
-* Mice
-* [Keyboards](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Keyboards-(USB))
-
 ## Various peripherals
 * [Video Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Video-Capture-devices)
-
-## Wireless peripherals
-* [Media Remotes](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Media-Remotes-(wireless))
