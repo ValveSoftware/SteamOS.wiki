@@ -1,5 +1,8 @@
 [Back to parent page](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki)
 
+# About
+SteamOS has drivers for different gamepads out of the box. You usually don't need to do anything special other than plugging it in, and then configuring the gamepad in Steam's setting.
+
 # Popular hardware known to work
 
 |   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
@@ -14,10 +17,6 @@
 |Sony DS4|2.0u1:2.49|no|[Link](https://github.com/falkTX/qtsixa)|20151109|Full[<sup>2</sup>](#cite2)|
 
 ## Wired
-SteamOS has drivers for different gamepads out of the box. You usually don't need to do anything special other than plugging it in, and then configuring the gamepad in Steam's setting.
-
-Note:  
-Please refrain from adding Bluetooth devices here. Instead, please use the [relevant wiki](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Controllers-(Bluetooth)) section for those devices.
 
 |   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
 |-----------|------------------|-----------------|---------|-----------|-------------|
