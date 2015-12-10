@@ -3,19 +3,19 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Notice](#notice)
-- [System Requirements](#system-requirements)
-      - [System Requirements](#system-requirements-1)
+  - [System Requirements](#system-requirements)
+  - [List of System Requirements](#list-of-system-requirements)
 - [Assessing your system for compatibility](#assessing-your-system-for-compatibility)
-      - [CPU](#cpu)
-      - [Hard drives](#hard-drives)
-      - [Graphics cards](#graphics-cards)
+  - [CPU](#cpu)
+  - [Hard drives](#hard-drives)
+  - [Graphics cards](#graphics-cards)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
-      - [Official sources and releases](#official-sources-and-releases)
-      - [Alternative Installers](#alternative-installers)
+  - [Official sources and releases](#official-sources-and-releases)
+  - [Alternative Installers](#alternative-installers)
 - [Creating a USB key](#creating-a-usb-key)
 - [Installation](#installation)
-  - [References](#references)
+    - [References](#references)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
