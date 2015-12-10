@@ -1,3 +1,30 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Table of contents](#table-of-contents)
+- [Important: Please read](#important-please-read)
+- [About](#about)
+- [Resources for hardware and driver reference](#resources-for-hardware-and-driver-reference)
+- [Adding hardware to this page](#adding-hardware-to-this-page)
+  - [Understanding the table structure](#understanding-the-table-structure)
+  - [Adding footnotes/citations](#adding-footnotescitations)
+- [Flagging hardware "out of date"](#flagging-hardware-out-of-date)
+  - [Shorthand legend](#shorthand-legend)
+- [Hardware List](#hardware-list)
+  - [Controllers](#controllers)
+  - [CPUs](#cpus)
+  - [GPUs](#gpus)
+  - [Headsets](#headsets)
+  - [Keyboards](#keyboards)
+  - [Mice](#mice)
+  - [Media remotes](#media-remotes)
+  - [Motherboards](#motherboards)
+  - [Networking hardware](#networking-hardware)
+  - [Various peripherals](#various-peripherals)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Table of contents
 * [Important: Please read](#important-please-read)
 * [About](#about)

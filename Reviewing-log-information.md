@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Where to find crash logs and other output](#where-to-find-crash-logs-and-other-output)
+  - [Steam Client logs](#steam-client-logs)
+  - [Upgrade logs](#upgrade-logs)
+- [How else can I review what is going on?](#how-else-can-i-review-what-is-going-on)
+- [What should I do with these logs?](#what-should-i-do-with-these-logs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Where to find crash logs and other output
 Logs In many cases, reviewing the logs under `/tmp/dumps/` can help. You will see crash logs and typically a "steam_stdout.txt" log which will contain useful information. 
 
