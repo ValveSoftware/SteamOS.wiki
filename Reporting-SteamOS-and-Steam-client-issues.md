@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Overview](#overview)
+- [Helpful Hints](#helpful-hints)
+- [Reviewing log information](#reviewing-log-information)
+- [Where to report / suggest items](#where-to-report--suggest-items)
+- [SteamOS Bugs](#steamos-bugs)
+- [Steam for Linux issues](#steam-for-linux-issues)
+- [Suggestions / Ideas/ Comments](#suggestions--ideas-comments)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Overview
 Some helpful guidelines for reporting bugs/suggestions/various topics.
 
