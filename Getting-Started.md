@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Notice](#notice)
+- [System Requirements](#system-requirements)
+      - [System Requirements](#system-requirements-1)
+- [Assessing your system for compatibility](#assessing-your-system-for-compatibility)
+      - [CPU](#cpu)
+      - [Hard drives](#hard-drives)
+      - [Graphics cards](#graphics-cards)
+- [Before we begin](#before-we-begin)
+- [Obtaining SteamOS](#obtaining-steamos)
+      - [Official sources and releases](#official-sources-and-releases)
+      - [Alternative Installers](#alternative-installers)
+- [Creating a USB key](#creating-a-usb-key)
+- [Installation](#installation)
+  - [References](#references)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Notice
 
 While this wiki is a nice resource for those looking at utilizing SteamOS, please do note that official documentation at the [SteamOS main landing page](store.steampowered.com/steamos) and [official pinned-forum posts](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) should be referenced in addition to what you see here. It is the aim of wiki contributors here to ensure the information is as close as possible to what is stated officially.
