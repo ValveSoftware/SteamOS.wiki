@@ -25,23 +25,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Table of contents
-* [Important: Please read](#important-please-read)
-* [About](#about)
-* [Resources for hardware and driver reference](#resources-for-hardware-and-driver-reference)
-* [Adding hardware to this page](#adding-hardware-to-this-page)
-  * [Understanding the table structure](#understanding-the-table-structure)
-  * [Adding footnotes/citations](#adding-footnotescitations)
-  * [Shorthand legend](#shorthand-legend)
-* [Hardware list](#hardware-list)
-  * [Bluetooth Devices](#bluetooth-devices)
-  * [CPUs](#cpus)
-  * [GPUs](#gpus)
-  * [Motherboards](#motherboards)
-  * [Networking hardware](#networking-hardware)
-  * [USB Devices](#usb-devices)
-  * [Various Peripherals](#various-peripherals)
-
 # Important: Please read
 
 _Please_ try to first reference Valve's [Official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) and [SteamOS DIY](store.steampowered.com/steamos/buildyourown) pages before searching this page, reporting issues, or otherwise calling for help.
