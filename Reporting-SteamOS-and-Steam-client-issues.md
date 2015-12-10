@@ -10,6 +10,8 @@ If your hardware does not work correctly, you are experiencing bugs, or are expe
   * Output of `lsb_release -a`
 * Steps to reproduce your issue
 
+# Reviewing log information
+It is also helpful to provide, or at a minimum, review the log information for your issue. The wiki page [here](https://github.com/ValveSoftware/SteamOS/wiki/Reviewing-log-information) can offer some helpful hints on what may be going on with your system. Please review it carefully.
 # Where to report / suggest items
 * SteamOS bugs/issues
   * [SteamOS bug tracker](https://github.com/ValveSoftware/SteamOS/issues)
