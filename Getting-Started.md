@@ -19,7 +19,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Notice
+# Notice
 
 While this wiki is a nice resource for those looking at utilizing SteamOS, please do note that official documentation at the [SteamOS main landing page](store.steampowered.com/steamos) and [official pinned-forum posts](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) should be referenced in addition to what you see here. It is the aim of wiki contributors here to ensure the information is as close as possible to what is stated officially.
 
@@ -31,7 +31,7 @@ The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered
 
 Valve has placed standards in place for OEM's selling [Steam Machines](https://github.com/ValveSoftware/SteamOS/wiki/store.steampowered.com/universe/machine) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
 
-#####System Requirements
+##List of System Requirements 
 * Intel or AMD 64-bit capable processor
 * 4 GB (or more) RAM
 * 40 GB or larger hard disk
@@ -39,47 +39,47 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 * USB port for installation
 * UEFI boot support (BIOS legacy support is available)
 
-## Assessing your system for compatibility
+# Assessing your system for compatibility
 ***
-#####CPU
+##CPU
 While the Steam Link will use an ARM processor, the DIY-approach with the SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
 
-#####Hard drives
+##Hard drives
 You can specify as low as a 40 GB hard drive, of which less than 10 GB will be made available as space for games. There should be no impact to the ability to update/upgrade SteamOS with a drive this small, but such a small drive may limit your options for modern games, which can be over 50 GB each.
 
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
-#####Graphics cards
+##Graphics cards
 Experiences with older or non-supported GPUs may vary. It is best to compare the version package [here](http://distrowatch.com/steamos), under the official release (currently Brewmaster), to the details page of your manufacturers driver. Pages, such as Nvidia's drive release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
 
 Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems.
 
 Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor work well in SteamOS. While this may be indeed possible, it is far from ideal. This should be taken into consideration when deciding upon using SteamOS. For those utilizing older graphics cards, alternative community spins, such as Stephenson's Rocket, can provide such support for those older cards.
 
-## Before we begin
+# Before we begin
 ***
 
 * The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 500 GB image on a same-size hard drive.
 * The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a UEFI-compatible motherboard.
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
 
-## Obtaining SteamOS
+# Obtaining SteamOS
 ***
 
-##### Official sources and releases
+##Official sources and releases
 * [Standard ZIP archives](store.steampowered.com/steamos)  
 Contains links to both the standard installer (500GB disk required), and the custom installer (custom disk sizes allowed). Both installers here require an UEFI-enabled motherboard.
 * [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
 This legacy installer is provided by Valve, and is designed to support BIOS machines. Contains dual-boot support and is DVD/USB drive compatible for installation media
 
-##### Alternative Installers  
+## Alternative Installers  
 * [Stephenson's Rocket](http://stephensonsrocket.horse/)  
 From the creator of Ye Olde SteamOSe comes this community SteamOS (respin) installer for non-Uefi systems, EFI, USB, DVD-compatible, Vbox Support, dual-boot, custom partition, Etc. 
 * [VaporOS](http://vaporos.net/)  
 A community respin providing many improvements on official installers (custom and image) including trim support, amd driver fixes and installs many packages from steampowered repos including ssh, htop and many more.  The latest version now installs xbmc.  This respin is based on Stephenson's Rocket/Ye Olde. 
 
 
-## Creating a USB key
+# Creating a USB key
 ***
 There are many methods to create a USB key, some better than others. Below are what are generally considered good methods by the community at large.
 
@@ -87,7 +87,7 @@ There are many methods to create a USB key, some better than others. Below are w
 * [For OSX](https://github.com/ValveSoftware/SteamOS/wiki/Creating-USB-installation-media-in-OSX)
 * [For Linux](https://github.com/ValveSoftware/SteamOS/wiki/Creating-USB-installation-media-in-Linux)
 
-## Installation
+# Installation
 ***
 See the [SteamOS installation HUB page](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
 
