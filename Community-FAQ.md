@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [SteamOS](#steamos)
+  - [Ambient noise is still playing when I watch browser videos like Youtube!](#ambient-noise-is-still-playing-when-i-watch-browser-videos-like-youtube)
+  - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
+  - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
+  - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
+  - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
+  - [Upgrade Support](#upgrade-support)
+- [Steam Controller](#steam-controller)
+  - [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)
+  - [WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!](#why-is-this-controller-shaped-so-funny-and-feels-odd-to-hold-the-buttons-suck-i-dont-like-it)
+- [Steam Link](#steam-link)
+- [Steam Machines](#steam-machines)
+  - [How do I know what Steam Machine is for me?](#how-do-i-know-what-steam-machine-is-for-me)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 # About
 ***
