@@ -17,6 +17,6 @@ This page contains _non-How-To_ Multimedia (text, videos, audio) for SteamOS and
 * Syber Steam Machine
   * <align=left><img src="http://icons.iconarchive.com/icons/icons8/ios7/128/Files-Txt-icon.png" title="home" width="17" height="17" /><span><a href="http://www.trustedreviews.com/cyberpower-syber-steam-machine-i-review"> Syber Steam Machine (Trusted Reviews)</a></span>
 
-# Talks and Presentations
+# Talks, presentations, and white papers
 * <align=left><img src="http://www.wairakeichch.school.nz/Datastore/Pages/CLASS_211/Docs/Documents/Video-Icon.jpg" title="home" width="17" height="17" /><span><a href="https://youtu.be/KMenvg0PLxs"> NYLUG: Guy Lunardi: Building SteamOS</a></span>
 * <align=left><img src="http://www.wairakeichch.school.nz/Datastore/Pages/CLASS_211/Docs/Documents/Video-Icon.jpg" title="home" width="17" height="17" /><span><a href="https://www.youtube.com/watch?v=gWaG9hOvNn0"> SteamOS and Debian at DebConf (2014)</a></span>
