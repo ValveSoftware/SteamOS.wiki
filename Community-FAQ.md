@@ -33,7 +33,7 @@ Most videos do not clue in the BPM ambient noise to cease to play. What typicall
 
 ## AMD users known issues
 
-**Oh No! Something has gone wrong**  
+### Oh No! Something has gone wrong
 
 Known Issues * Initial splash screen is black on hybrid graphics (both NVIDIA and Intel graphics) systems * On the second boot of the installation process, AMD systems will display an "Oh No! Something has gone wrong" screen. Leave it alone and installation will continue normally. * Desktop mode on AMD systems does not work, you will just get an "Oh No! Something has gone wrong" screen.
 
