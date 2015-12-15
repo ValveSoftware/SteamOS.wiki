@@ -35,7 +35,7 @@ Most videos do not clue in the BPM ambient noise to cease to play. What typicall
 
 ### Oh No! Something has gone wrong
 
-Known Issues * Initial splash screen is black on hybrid graphics (both NVIDIA and Intel graphics) systems * On the second boot of the installation process, AMD systems will display an "Oh No! Something has gone wrong" screen. Leave it alone and installation will continue normally. * Desktop mode on AMD systems does not work, you will just get an "Oh No! Something has gone wrong" screen.
+AMD systems will display an "Oh No! Something has gone wrong" screen. Leave it alone and installation will continue normally. Desktop mode on AMD systems does not work, you will just get an "Oh No! Something has gone wrong" screen.
 
 ## Can I install Steam OS on the same drive as My Windows OS without formatting it?
 Yes this can be done under the SteamOS expert installation option. As @directhex notes:
@@ -57,6 +57,9 @@ Choose _only_ the locale you wish to generate, such as `en_US.UTF-8` for English
 ```
 sudo reboot
 ````
+
+## Hybrid graphics known issues
+The initial splash screen is black on hybrid graphics (both NVIDIA and Intel graphics) systems and the second boot of the installation process. Leave it alone and installation will continue normally
 
 ## What SteamOS is and What it is not
 
