@@ -17,6 +17,7 @@
 
 ### Documentation Portal
 
+- [Educational / White Papers](https://github.com/ValveSoftware/SteamOS/wiki/Educational-and-White-Papers)
 - [How-To and Guides](https://github.com/ValveSoftware/SteamOS/wiki/How-To-and-Guides)
 - [Steam for Linux Guides](https://steamcommunity.com/app/221410/guides/)
 - [Troubleshooting](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting)
