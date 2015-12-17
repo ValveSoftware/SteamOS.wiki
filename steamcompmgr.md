@@ -13,22 +13,22 @@ Steamcompmgr is based on the original X compositing manager, which is some "real
 
 Many games use Simple DirectMedia Layer (SDL), which creates two windows, one application window centered inside the other, full-screen window. Steamcompmgr digs the second window out from within the first and uses that directly.
 
-In order to fake mode switches, the LD_PRELOAD library hooks a bunch of X calls, which simply pretend that they worked. It also drops certain "fullscreen" input events so that steamcompmgr does not get confused. It uses the "zoom lock" in the XF86VidMode extension to prevent applications that somehow evade the LD_PRELOAD from causing mode switches." [<sup>1</sup>](#cite1)
+In order to fake mode switches, the LD_PRELOAD library hooks a bunch of X calls, which simply pretend that they worked. It also drops certain "fullscreen" input events so that steamcompmgr does not get confused. It uses the "zoom lock" in the XF86VidMode extension to prevent applications that somehow evade the LD_PRELOAD from causing mode switches." 
 
 The application output is scaled as needed in the compositor to make it fill the screen. The overlay is not scaled, however, so it will still be high-resolution even if the game itself has been scaled.
 
-The cursor may also need scaling. To do that, the X server cursor is hidden and the compositor fetches the cursor image from the server. It then paints a scaled version into the display. Cursor position scaling also has to be done. The position will get "warped" if it ever goes outside the display boundaries. In addition, applications are prevented from grabbing the cursor themselves.
+The cursor may also need scaling. To do that, the X server cursor is hidden and the compositor fetches the cursor image from the server. It then paints a scaled version into the display. Cursor position scaling also has to be done. The position will get "warped" if it ever goes outside the display boundaries. In addition, applications are prevented from grabbing the cursor themselves.[<sup>1</sup>](#cite1)
 
 # Display resolutions
-Community members seem to agree that steamcompmgr, running the Steam Client under BPM, renders at 1080p. While in desktop mode, due to the separate display manager. You also have to understand that desktop mode is running a different display manager / compositor (gnome-session on Mutter) than BPM/Steam Client's (steamos-session on steamcompmgr). 
+Community members agree that steamcompmgr, running the Steam Client under BPM, renders at 1080p. While in desktop mode, due to the separate display manager, you have to understand that you are then running a different display manager / compositor (gnome-session on Mutter) than BPM/Steam Client's (steamos-session on steamcompmgr). 
 
-Reddit user [/u/ChaosDent](https://www.reddit.com/r/SteamOS/comments/3x59e6/how_do_i_run_a_game_at_1440p_on_steamos/cy2ft85) notes:
+Reddit user [/u/ChaosDent](https://www.reddit.com/user/ChaosDent) notes:
 
 > The SteamOS compositor won't let games set the display mode. They do render at whatever resolution you tell them to and the compositor scales them to fit the screen. This is helpful when your target environment is TVs that may not support many display modes or may flicker badly when switching.
 
->According to this post on the steam forums, you can edit /usr/bin/steamos-session to add an xrandr command that sets your display mode. It won't change the target resolution of BPM from 1080p, but it will let games rendering at 1440p display at their full pixel resolution.
+>According to [this post](https://steamcommunity.com/groups/steamuniverse/discussions/1/558746089319493475) on the steam forums, you can edit /usr/bin/steamos-session to add an xrandr command that sets your display mode. It won't change the target resolution of BPM from 1080p, but it will let games rendering at 1440p display at their full pixel resolution.
 
->I tested this out on my 4k TV, and it works as described. I switched it back to the default though since I can only get 30 FPS out of 4k with my hardware, and it probably wouldn't be powerful enough to handle high performing games at 4k anyway.
+>I tested this out on my 4k TV, and it works as described. I switched it back to the default though since I can only get 30 FPS out of 4k with my hardware, and it probably wouldn't be powerful enough to handle high performing games at 4k anyway.[<sup>2</sup>](#cite2)
 
 # So, what's really up with my game resolution?
 LWN's [article](https://lwn.net/Articles/611969/) sums this up pretty well:
@@ -43,3 +43,4 @@ SteamOS BPM handles sizing via a "scaling" adjustment in the system settings > d
 
 # References
 1. <a name="cite1"></a>[X and SteamOS (LWN)](https://lwn.net/Articles/611969/)
+2. <a name="cite2"></a>[how do I run a game at 1440p on SteamOS ? (Reddit)](https://www.reddit.com/r/SteamOS/comments/3x59e6/how_do_i_run_a_game_at_1440p_on_steamos/)
