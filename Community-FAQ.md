@@ -58,6 +58,9 @@ Choose _only_ the locale you wish to generate, such as `en_US.UTF-8` for English
 sudo reboot
 ````
 
+## Display / Resolution issues around Desktop Mode, BPM, and games
+Please see the wiki article on [steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr), the dedicated compositor which handles the default session (steamos-session) on initial startup of your machine.
+
 ## Hybrid graphics known issues
 The initial splash screen is black on hybrid graphics (both NVIDIA and Intel graphics) systems and the second boot of the installation process. Leave it alone and installation will continue normally
 
