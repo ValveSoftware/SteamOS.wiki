@@ -23,7 +23,6 @@
 - [Troubleshooting](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting)
 - [Videos and Reviews](https://github.com/ValveSoftware/SteamOS/wiki/Videos-and-Reviews)
 
-
 ### Valve Resources
 
 - [SteamOS bugtracker](https://github.com/ValveSoftware/SteamOS/issues)
