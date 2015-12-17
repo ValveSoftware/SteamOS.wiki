@@ -24,7 +24,7 @@ List of useful How-To information and help for SteamOS
 # External games
 Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games)."
 
-# General videos
+# DIY Steam Machines
 * [Building a gaming computer [Austin Evans]](https://www.youtube.com/watch?v=XsyxM_j3Y4U)
 
 # Video Tutorials
