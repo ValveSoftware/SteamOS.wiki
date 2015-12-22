@@ -10,7 +10,7 @@ xrandr output OUTPUT --mode RESOLUTION
 
 Replace OUTPUT with your desired output, such as HDM1. Replace RESOLUTION with the desired range (e.g. 2560x1080). If you are unsure of your target output, type `xrandr` in a terminal window to find the name of the output.
 
-Restart and it shoudl start in the mode / resolution specified.
+Restart and it should start in the mode / resolution specified.
 
 # Issues tickets in progress regarding this matter
 
