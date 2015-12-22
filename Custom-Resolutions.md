@@ -32,6 +32,3 @@ The developer behind [VaporOS](http://vapor.net) found that this is because the 
 
 * [Issue 387](https://github.com/ValveSoftware/SteamOS/issues/387)  
 * [Issue 445](https://github.com/ValveSoftware/SteamOS/issues/445)
-
-# Video demonstrations
-* [daniel.mantione (steam community)](http://freepascal.org/~daniel/steamosrandr.mkv)
