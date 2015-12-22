@@ -28,6 +28,9 @@ The developer behind [VaporOS](http://vapor.net) found that this is because the 
   # First, some logging
 ```
 
+# Cleanup
+Reboot your SteamOS machine to complete the process
+
 # Issues tickets in progress regarding this matter
 
 * [Issue 387](https://github.com/ValveSoftware/SteamOS/issues/387)  
