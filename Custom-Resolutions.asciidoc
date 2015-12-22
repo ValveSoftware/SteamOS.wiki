@@ -13,8 +13,8 @@ Replace OUTPUT with your desired output, such as HDM1. Replace RESOLUTION with t
 Restart and it shoudl start in the mode / resolution specified.
 
 # Issues tickets in progress regarding this matter
-* [\#387](https://github.com/ValveSoftware/SteamOS/issues/387)
-* [\#445](https://github.com/ValveSoftware/SteamOS/issues/445)
+* [Issue 387](https://github.com/ValveSoftware/SteamOS/issues/387)
+* [Issue 445](https://github.com/ValveSoftware/SteamOS/issues/445)
 
 # Video demonstrations
 * [daniel.mantione (steam community)](http://freepascal.org/~daniel/steamosrandr.mkv)
