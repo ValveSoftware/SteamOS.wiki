@@ -2,7 +2,7 @@
 Valve, nor the author of this section is responsible for damage to your system! Modifying the resolution of Big Picture Mode (running on top of steamcompmgr) in SteamOS is an advanced action, and should _not_ be attempted by novice users. Proceed at your own risk.
 
 # Process
-You need to modify `/usr/bin/steamos-session`. After the "xset" lines, add a line reading:
+You need to modify `/usr/bin/steamos-session`. _Please backup this file first_. After the "xset" lines, add a line reading:
 
 ```
 xrandr output OUTPUT --mode RESOLUTION
