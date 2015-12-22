@@ -2,15 +2,31 @@
 Valve, nor the author of this section is responsible for damage to your system! Modifying the resolution of Big Picture Mode (running on top of steamcompmgr) in SteamOS is an advanced action, and should _not_ be attempted by novice users. Proceed at your own risk.
 
 # Process
-You need to modify `/usr/bin/steamos-session`. _Please backup this file first_. After the "xset" lines, add a line reading:
+Currently SteamOS only supports the 1920x1080 and 1280x720, but not 3840x2160 or 2560x1440. 
 
+The developer behind [VaporOS](http://vapor.net) found that this is because the script `/usr/bin/steamos/set_hd_mode.sh` found in the steamos-compositor package, which is used to set the resolution, doesn't consider those options. Making the following change to the script should make SteamOS able to use higher resolutions.
+
+**Old text**
 ```
-xrandr output OUTPUT --mode RESOLUTION
+      return 1
+  }
+
+! GOODMODES=("1920x1080" "1280x720")
+  GOODRATES=("60.0" "59.9") # CEA modes guarantee or one the other, but not both?
+
+  # First, some logging
 ```
 
-Replace OUTPUT with your desired output, such as HDM1. Replace RESOLUTION with the desired range (e.g. 2560x1080). If you are unsure of your target output, type `xrandr` in a terminal window to find the name of the output.
+**New text**
+```
+      return 1
+  }
 
-Restart and it should start in the mode / resolution specified.
+! GOODMODES=("3840x2160" "2560x1440" "1920x1080" "1280x720")
+  GOODRATES=("60.0" "59.9") # CEA modes guarantee or one the other, but not both?
+
+  # First, some logging
+```
 
 # Issues tickets in progress regarding this matter
 
