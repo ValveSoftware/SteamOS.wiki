@@ -6,6 +6,7 @@
 - [General SteamOS Issues](#general-steamos-issues)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
 - [Steam Issues](#steam-issues)
+  - [I cannot watch Netflix or Amazon web content](#I-cannot-watch-Netflix-or-Amazon-web-content)
   - [Steam Freezes](#steam-freezes)
   - [Steam Doesn't Launch](#steam-doesnt-launch)
 - [Game Issues](#game-issues)
@@ -23,6 +24,19 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find out how to do in the [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates) wiki page.
 
 # Steam Issues
+
+## I cannot watch Netflix or Amazon web content
+See issue [#417](https://github.com/ValveSoftware/SteamOS/issues/417) for some back story to this. For some users, Netflix reports "Whoops.." error and Netflix refuses to actually stream anything if they try to use it from the browser in SteamOS's normal BPM. 
+
+Those of you still affected could try clearing your browser cache:
+```
+cd /home/steam/.local/share/Steam/config/ # change into the directory containing htmlcache
+sudo tar cfvz htmlchache.tar.gz htmlcache # create backup
+sudo rm -rf htmlcache/* # remove all files
+sudo shutdown -r now # reboot system
+```
+
+[Pierre-Loup](https://github.com/Plagman) from Valve, suggested users go watch a community broadcast in Steam, then it should start working. This has worked for some users to resolve this issue.
 
 ## Steam Freezes
 
