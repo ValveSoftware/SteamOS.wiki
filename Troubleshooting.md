@@ -18,21 +18,23 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 ) community discussions (please note the subsections there) before checking this page.
 
 # General SteamOS Issues
-
+***
 ## SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display
 
 Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find out how to do in the [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates) wiki page.
 
 # Steam Issues
-
+***
 ## The Steam BPM browser fails to play web content correctly
 
 ### Netflix specific
+
 See issue [#417](https://github.com/ValveSoftware/SteamOS/issues/417) for some back story to this. For some users, Netflix reports "Whoops.." error and Netflix refuses to actually stream anything if they try to use it from the browser in SteamOS's normal BPM. 
 
 [Pierre-Loup](https://github.com/Plagman) from Valve, suggested users go watch a community broadcast in Steam, then it should start working. This has worked for some users to resolve this issue.
 
 ### Other general troubleshooting steps
+
 Those of you still affected could try clearing your browser cache:
 ```
 cd /home/steam/.local/share/Steam/config/ # change into the directory containing htmlcache
@@ -60,7 +62,7 @@ If Steam fails to start or you're stuck on the repairing SteamOS screen and it d
 To restore SteamOS you'll have to get into the boot menu by spamming either the start button on the Steam controller or the Esc button on your keyboard while your Steam Machine just after powering it on. Once in the boot menu select the "Restore System Partition" option. The restore process can take a while to finish depending on the speed of your disk, after it is complete the system will automatically reboot back into SteamOS. 
 
 # Game Issues
-
+***
 ## Game Freezes
 
 If an application has frozen, you can often still open the Steam Overlay by pressing the home/Steam/Xbox button on your controller. Alternatively, if this doesn't work, hold it for a couple of seconds to get asked if you want to close the game. 
