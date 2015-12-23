@@ -11,7 +11,7 @@ List of useful How-To information and help for SteamOS
 * [[Giant Bomb] Steam Controller testing, tips, and tricks](http://www.giantbomb.com/pc/3045-94/forums/steam-controller-game-testing-tips-and-tricks-1784895/)
 
 # Software
-* [Custom Resolutions](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions)
+* [Custom Resolutions And Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates)
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 * [How can I launch a script before a game?](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Game-Scripts)
 * [Opting into SteamOS-Beta](https://github.com/ValveSoftware/SteamOS/wiki/Opting-into-SteamOS-Beta)
