@@ -1,40 +1,30 @@
 * [About](#about)
-* Steam Browser issues
-* Steam Controller issues
-* Steam Link issues
-* [In-game issues](#in-game-issues)
-  * [Help! My game has frozen and the Guide button does not show the overlay to exit!](#help-my-game-has-frozen-and-the-guide-button-does-not-show-the-overlay-to-exit)
-* Installation issues
-* [Launch Issues](#launch-issues)
+* [Game Issues](#game-issues)
+  * [Game freezes](#game-freezes)
+  * [Game Doesn't Launch](#games-doesn't-launch)
 
 # About
 This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
 ) community discussions (please note the subsections there) before checking this page.
 
-# In-Game issues
+# Game Issues
 
-## Help! My game has frozen and the Guide button does not show the overlay to exit!
+## Game Freezes
 
-If an application has frozen, you may need to find and kill it via another tty line (CTRL+ALT+F#), where # is another numerical digit besides 7 (the line steamcompmgr runs under). Look for a line that reads:
-```
-steam     2614 10.2  1.8 320376 110888 ?       Sl   10:21   0:01 /home/steam/.local/share/Steam/steamapps/common/game/game-executable 
-```
+If an application has frozen, you can often still open the Steam Overlay by pressing the home/Steam/Xbox button on your controller. Alternatively, if this doesn't work, hold it for a couple of seconds to get asked if you want to close the game. 
 
-Kill the application from the example above (if the Steam guide button does not allow you to exit the game):
+If even that fails, you're have to manually kill the game. If you do not have a keyboard connected to your system the easiest way to do this if to press the power button on the system, wait for the system to fully shut down and turn it back on again.
 
-```
-sudo kill -9 2614
-```
-
-Alternatively, to "reboot" Steam / kill the steamos session, issue:
+If you do have a keyboard connected, you can press the key combination Ctrl+Alt+F4 to switch to a terminal. Log in with the username desktop, after which you can use the following command to force Steam to restart: 
 ```
 sudo pkill steam
 ```
+This will both kill the game and force Steam to restart.
 
-# Launch issues
+## Game Doesn't Launch
 Unfortunately there are currently games in SteamOS which do not launch. This can be because of various causes and can sometimes be hard to troubleshoot. Some games will give you a clear error message, while other don't seems to do anything. In most cases only the developer is able to fix this problem. Reporting the issue to the game's gamehub usually gets the attention of the developer.
 
-When you report this to a developer, you often will want to include a log of what the Steam client does when you try to launch the game. You can get this log by going into desktop mode, opening a terminal and starting the following command:
+When you report this to a developer, you will want to include any error messages you got and a log of what the Steam client does when you try to launch the game. You can get this log by going into desktop mode, opening a terminal and starting the following command:
 ```
 tail -f /tmp/dumps/steam_stdout.txt
 ```
