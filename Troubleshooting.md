@@ -16,7 +16,7 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 
 ## SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display
 
-Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find our how to do that here: https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates
+Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find out how to do that here: https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates
 
 # Steam Issues
 
