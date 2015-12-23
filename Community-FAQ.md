@@ -98,5 +98,5 @@ Additionally, a comment on that video by [8BitCerberus](https://www.youtube.com/
 
 ## How do I know what Steam Machine is for me?
 
-<p align=center><a href=""https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine? - The Linux Gamer" width=100% /></a></p>
+<p align=center><a href="https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine? - The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: Picking the Right Steam Machine (Click to play)</p>
