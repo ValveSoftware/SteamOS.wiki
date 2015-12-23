@@ -6,7 +6,7 @@
 - [General SteamOS Issues](#general-steamos-issues)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
 - [Steam Issues](#steam-issues)
-  - [I cannot watch Netflix or Amazon web content](#I-cannot-watch-Netflix-or-Amazon-web-content)
+  - [I cannot watch Netflix or Amazon web content](#i-cannot-watch-netflix-or-amazon-web-content)
   - [Steam Freezes](#steam-freezes)
   - [Steam Doesn't Launch](#steam-doesnt-launch)
 - [Game Issues](#game-issues)
