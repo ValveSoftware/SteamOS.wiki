@@ -8,7 +8,7 @@
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
   - [Steam Doesn't Launch](#steam-doesnt-launch)
-  - [The Steam BPM browser fails to play web content correctly](#i-cannot-watch-netflix-or-amazon-web-content)
+  - [The Steam BPM browser fails to play web content correctly](#the-steam-bpm-browser-fails-to-play-web-content-correctly)
 - [Game Issues](#game-issues)
   - [Game Freezes](#game-freezes)
   - [Game Doesn't Launch](#game-doesnt-launch)
