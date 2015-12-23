@@ -12,18 +12,6 @@
   - [Game Freezes](#game-freezes)
   - [Game Doesn't Launch](#game-doesnt-launch)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-* [About](#about)
-* [General SteamOS Issues](#general-steamos-issues)
-  * [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
-* [Steam Issues](#steam-issues)
-  * [Steam freezes](#steam-freezes)
-  * [Steam Doesn't Launch](#steam-doesnt-launch)
-* [Game Issues](#game-issues)
-  * [Game freezes](#game-freezes)
-  * [Game Doesn't Launch](#games-doesnt-launch)
-
 # About
 This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
 ) community discussions (please note the subsections there) before checking this page.
