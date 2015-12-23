@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [General SteamOS Issues](#general-steamos-issues)
+  - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
+- [Steam Issues](#steam-issues)
+  - [Steam Freezes](#steam-freezes)
+  - [Steam Doesn't Launch](#steam-doesnt-launch)
+- [Game Issues](#game-issues)
+  - [Game Freezes](#game-freezes)
+  - [Game Doesn't Launch](#game-doesnt-launch)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 * [About](#about)
 * [General SteamOS Issues](#general-steamos-issues)
   * [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)

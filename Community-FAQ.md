@@ -6,6 +6,8 @@
 - [SteamOS](#steamos)
   - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
+  - [Display / Resolution / Refresh rate issues around Desktop Mode, BPM, and games](#display--resolution--refresh-rate-issues-around-desktop-mode-bpm-and-games)
+  - [Hybrid graphics known issues](#hybrid-graphics-known-issues)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
   - [Upgrade Support](#upgrade-support)
