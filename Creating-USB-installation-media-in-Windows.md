@@ -3,14 +3,22 @@
 PC running Windows XP/Vista/7/8
 USB drive with at least 1 GB of free storage
 
-## Links to useful Windows graphical tools (ISO image capability)
+**EXPECT ALL DATA ON THE USB PENDRIVE TO BE LOST IN THE PROCESS OF MAKING IT BOOTABLE! MAKE SURE YOU HAVE A BACKUP!**
 
-* [HowToGeek How-To](http://www.howtogeek.com/127377/the-best-free-tools-for-creating-a-bootable-windows-or-linux-usb-drive/)
-* [Xboot](http://www.pendrivelinux.com/xboot-multiboot-iso-usb-creator/)
-* [WINUSB Maker](http://www.joshcellsoftwares.com/2011/10/winusb-maker-windows-setup-to-usb.html)
+## Using the ISO (recommended)
 
-## Using the standard installation (zip archive)
+First you'll need to download the latest ISO [here](http://repo.steampowered.com/download/brewmaster/).
 
-* Download the official SteamOS file from Valve's Web site
-* Right-click the drive, select format, and choose FAT32
-* After the download has finished, unzip and extract all of the files to the USB drive. Make sure they are on the root of the drive, meaning that they aren't stored in a folder
+You can use one of the following tools to flash the ISO to your USB pendrive:
+* [Rufus](http://rufus.akeo.ie/)
+* [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/)
+
+Alternatively, you could also burn the ISO to a DVD with the following tool:
+* [ImgBurn](http://www.imgburn.com/)
+
+## Using the zip archive (not recommended, doesn't work with small disks)
+
+First you'll need to download the latest zip archive [here](http://repo.steampowered.com/download/brewmaster/).
+* Open My Computer
+* Right-click the drive, select format, and choose FAT32.
+* After the download has finished, unzip and extract all of the files to the USB drive. Make sure they are on the root of the drive, meaning that they aren't stored in a folder.
