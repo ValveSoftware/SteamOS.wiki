@@ -1,11 +1,42 @@
 * [About](#about)
+* [General SteamOS Issues](#general-steamos-issues)
+  * [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
+* [Steam Issues](#steam-issues)
+  * [Steam freezes](#steam-freezes)
+  * [Steam Doesn't Launch](#steam-doesnt-launch)
 * [Game Issues](#game-issues)
   * [Game freezes](#game-freezes)
-  * [Game Doesn't Launch](#games-doesn't-launch)
+  * [Game Doesn't Launch](#games-doesnt-launch)
 
 # About
 This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
 ) community discussions (please note the subsections there) before checking this page.
+
+# General SteamOS Issues
+
+## SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display
+
+Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find our how to do that here: https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates
+
+# Steam Issues
+
+## Steam Freezes
+
+Usually when Steam freezes it will automatically restart itself after a couple of seconds. Otherwise holding the home/Steam/Xbox button for a couple of seconds might get Steam to respond again.
+
+If even that fails, you're have to manually kill the game. If you do not have a keyboard connected to your system the easiest way to do this if to press the power button on the system, wait for the system to fully shut down and turn it back on again.
+
+If you do have a keyboard connected, you can press the key combination Ctrl+Alt+F4 to switch to a terminal. Log in with the username desktop, after which you can use the following command to force Steam to restart: 
+```
+sudo pkill steam
+```
+This will force Steam to restart.
+
+## Steam Doesn't Launch
+
+If Steam fails to start or you're stuck on the repairing SteamOS screen and it doesn't fix anything, your best option might be to restore SteamOS from the backup which is made during installation. This will undo any modifications you have made to SteamOS itself, but it will preserve your installed games and your savegames.
+
+To restore SteamOS you'll have to get into the boot menu by spamming either the start button on the Steam controller or the Esc button on your keyboard while your Steam Machine just after powering it on. Once in the boot menu select the "Restore System Partition" option. The restore process can take a while to finish depending on the speed of your disk, after it is complete the system will automatically reboot back into SteamOS. 
 
 # Game Issues
 
