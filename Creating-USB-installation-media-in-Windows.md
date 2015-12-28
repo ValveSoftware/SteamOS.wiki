@@ -16,7 +16,7 @@ You can use one of the following tools to flash the ISO to your USB pendrive:
 Alternatively, you could also burn the ISO to a DVD with the following tool:
 * [ImgBurn](http://www.imgburn.com/)
 
-## Using the zip archive (not recommended, doesn't work with small disks)
+## Using the zip archive (not recommended, doesn't work with small disks and only supports UEFI)
 
 First you'll need to download the latest zip archive [here](http://repo.steampowered.com/download/brewmaster/).
 * Open My Computer
