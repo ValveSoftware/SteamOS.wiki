@@ -15,6 +15,7 @@ List of useful How-To information and help for SteamOS
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 * [How can I launch a script before a game?](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Game-Scripts)
 * [Opting into SteamOS-Beta](https://github.com/ValveSoftware/SteamOS/wiki/Opting-into-SteamOS-Beta)
+* [Setting the "desktop" and "steam" user passwords](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords)
 * [Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games/_edit)
 * [[Valve] Enabling the Linux desktop](https://support.steampowered.com/kb_article.php?s=a2a5aa0d55f606402a38c14aecf13316&ref=2799-WOGK-1165)
 * [[Valve] How-To page for SteamOS](https://support.steampowered.com/kb_cat.php?id=102)
