@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Warning!][#warning]
+- [Warning!](#warning)
 - [About](#about)
 - [Backup your files](#backup-your-files)
 - [Default Grub, in it's original state](#default-grub-in-its-original-state)
