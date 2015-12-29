@@ -12,10 +12,12 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # About
+***
 You can remove the time out from /etc/grub/default, and it will show for however long you like:
 
 
 # Backup your files
+***
 Please run the following to backup your grub configuration!
 ```
 sudo cp /etc/grub/default /etc/grub/default.bak
@@ -38,9 +40,9 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
 ```
 
 # How to
+***
 
 ## Allowing the grub menu to idle
-***
 In this example, you are removing the hidden timeout, and adjusting as necessary here. The two most basic lines to perform this are:
 
 ```
@@ -63,7 +65,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
 ```
 
 # Updating the Grub menu
-
+***
 Update grub with 
 ```
 sudo update-grub
