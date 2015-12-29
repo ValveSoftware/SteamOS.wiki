@@ -52,6 +52,7 @@ In this example, you are removing the hidden timeout, and adjusting as necessary
 ```
 GRUB_HIDDEN_TIMEOUT_QUIET=false
 GRUB_TIMEOUT=5
+#GRUB_HIDDEN_TIMEOUT=1
 ```
 
 Complete file:
@@ -64,7 +65,7 @@ GRUB_BACKGROUND=/usr/share/plymouth/themes/steamos/steamos_branded.png
 GRUB_DISABLE_LINUX_RECOVERY="true"
 GRUB_GFXMODE=auto
 GRUB_TIMEOUT=5
-GRUB_HIDDEN_TIMEOUT=1
+#GRUB_HIDDEN_TIMEOUT=1
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
 ```
 
