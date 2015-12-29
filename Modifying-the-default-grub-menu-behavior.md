@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Warning!][#warning]
 - [About](#about)
 - [Backup your files](#backup-your-files)
 - [Default Grub, in it's original state](#default-grub-in-its-original-state)
@@ -10,6 +11,9 @@
 - [Updating the Grub menu](#updating-the-grub-menu)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Warning!
+Valve, nor the author of this section is responsible for damage to your system! Modifying the grub menu in SteamOS is an advanced action, and should _not_ be attempted by novice users. Proceed at your own risk.
 
 # About
 ***
