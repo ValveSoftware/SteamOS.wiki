@@ -71,4 +71,4 @@ Update grub with
 ```
 sudo update-grub
 sudo reboot
-``.
+```
