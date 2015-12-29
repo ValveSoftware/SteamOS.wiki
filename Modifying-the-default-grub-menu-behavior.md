@@ -3,12 +3,10 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
+- [Backup your files](#backup-your-files)
+- [Default Grub, in it's original state](#default-grub-in-its-original-state)
 - [Allowing the grub menu to idle](#allowing-the-grub-menu-to-idle)
-  - [Backup](#backup)
-  - [Modifying](#modifying)
-  - [Default Grub, in it's original state](#default-grub-in-its-original-state)
-  - [New configuration](#new-configuration)
-  - [Update Grub](#update-grub)
+- [Updating the Grub menu](#updating-the-grub-menu)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
