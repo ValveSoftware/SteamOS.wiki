@@ -5,7 +5,8 @@
 - [About](#about)
 - [Backup your files](#backup-your-files)
 - [Default Grub, in it's original state](#default-grub-in-its-original-state)
-- [Allowing the grub menu to idle](#allowing-the-grub-menu-to-idle)
+- [How-To](#how-to)
+  - [Allowing the grub menu to idle](#allowing-the-grub-menu-to-idle)
 - [Updating the Grub menu](#updating-the-grub-menu)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -36,7 +37,9 @@ GRUB_HIDDEN_TIMEOUT=1
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
 ```
 
-# Allowing the grub menu to idle
+# How to
+
+## Allowing the grub menu to idle
 ***
 In this example, you are removing the hidden timeout, and adjusting as necessary here. The two most basic lines to perform this are:
 
