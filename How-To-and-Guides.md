@@ -14,6 +14,7 @@ List of useful How-To information and help for SteamOS
 * [Custom Resolutions And Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates)
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 * [How can I launch a script before a game?](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Game-Scripts)
+* [Modifying the default grub menu behavior](https://github.com/ValveSoftware/SteamOS/wiki/Modifying-the-default-grub-menu-behavior)
 * [Opting into SteamOS-Beta](https://github.com/ValveSoftware/SteamOS/wiki/Opting-into-SteamOS-Beta)
 * [Setting the "desktop" and "steam" user passwords](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords)
 * [Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games/_edit)
