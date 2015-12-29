@@ -6,9 +6,9 @@
 - [Allowing the grub menu to idle](#allowing-the-grub-menu-to-idle)
   - [Backup](#backup)
   - [Modifying](#modifying)
-    - [Default Grub, in it's original state](#default-grub-in-its-original-state)
-    - [New configuration](#new-configuration)
-    - [Update Grub](#update-grub)
+  - [Default Grub, in it's original state](#default-grub-in-its-original-state)
+  - [New configuration](#new-configuration)
+  - [Update Grub](#update-grub)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
