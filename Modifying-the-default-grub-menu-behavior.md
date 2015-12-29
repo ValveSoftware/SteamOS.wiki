@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Allowing the grub menu to idle](#allowing-the-grub-menu-to-idle)
+  - [Backup](#backup)
+  - [Modifying](#modifying)
+    - [Default Grub, in it's original state](#default-grub-in-its-original-state)
+    - [New configuration](#new-configuration)
+    - [Update Grub](#update-grub)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 You can remove the time out from /etc/grub/default, and it will show for however long you like:
 
