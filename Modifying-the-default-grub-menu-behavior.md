@@ -15,6 +15,9 @@
 # Warning!
 Valve, nor the author of this section is responsible for damage to your system! Modifying the grub menu in SteamOS is an advanced action, and should _not_ be attempted by novice users. Proceed at your own risk.
 
+**Do not edit GRUB configurations directly!**  
+Any changes made directly to the GRUB configuration files will be overwritten when the file is regenerated, such as after a kernel update. Instead of editing these files directly, edit the templates that are used to generate them. See "Configuring GRUB v2" over on the [Debian Wiki](https://wiki.debian.org/Grub).
+
 # About
 ***
 You can remove the time out from /etc/grub/default, and it will show for however long you like:
