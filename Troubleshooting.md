@@ -80,6 +80,14 @@ Unfortunately there are currently games in SteamOS which do not launch. This can
 
 When you report this to a developer, you will want to include any error messages you got and a log of what the Steam client does when you try to launch the game. You can get this log by going into desktop mode, opening a terminal and starting the following command:
 ```
-tail -f /tmp/dumps/steam_stdout.txt
+tail -f /tmp/dumps/steam_stdout.txt | tee $HOME/log.txt
 ```
-After which you return to Steam, try to launch the game again, fail and go back to desktop mode. When in desktop mode again, press ctrl+c to stop following the Steam log. Copy everything currently displayed on terminal window into a discussion threat on the game's hub with the relevant info. You will want to use [code] blocks.
+After which you return to Steam, try to launch the game again, fail and go back to desktop mode. When in desktop mode again, press ctrl+c to stop following the Steam log. Paste the contents of log.txt to a paste site, such as [GitHub Gist](https://gist.github.com/), or [slexy](http://slexy.org/). You will want to add this to the discussion thread on the game's hub with your relevant info and reproducible steps. 
+
+If you choose to only paste a snippet on a forum, you will want to use [code] blocks on Steam Community forums, or the correct formatting the game forums use.
+
+```
+[code]
+blah blah blah
+[/code]
+```
