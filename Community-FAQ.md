@@ -8,6 +8,7 @@
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [Display / Resolution / Refresh rate issues around Desktop Mode, BPM, and games](#display--resolution--refresh-rate-issues-around-desktop-mode-bpm-and-games)
   - [Hybrid graphics known issues](#hybrid-graphics-known-issues)
+  - [I can't install [PACKAGE_NAME] after using Debian repositories!](#i-cant-install-package_name-after-using-debian-repositories)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
   - [Upgrade Support](#upgrade-support)
@@ -56,6 +57,22 @@ For modification (at your own risk) of the BPM/Steamcompmgr resolution (possibly
 
 ## Hybrid graphics known issues
 The initial splash screen is black on hybrid graphics (both NVIDIA and Intel graphics) systems and the second boot of the installation process. Leave it alone and installation will continue normally
+
+## I can't install [PACKAGE_NAME] after using Debian repositories!
+The same issue that often affects i386 packages needed for applications like PlayOnLinux and PCSX2 require that you remove the changelog files manually. Please backup the file if you wish to store it.
+
+The changelog usually lives at `/usr/share/doc/PACKAGE/changelog.Debian.gz`
+
+Since the time of writing, the [libselinux1:i386](https://github.com/ValveSoftware/SteamOS/issues/381) conflict has been resolved. and [libattr:i386](https://github.com/ValveSoftware/SteamOS/issues/363) have been resolved with Brewmaster beta 2.55 onward . Please note the Debian approach only works if both the amd64 and i386 packages are the exact same version.
+
+If you still experience this, legacy instructions for correcting this are below (example libattr1).
+
+```
+sudo rm -f /usr/share/doc/libattr1/changelog.Debian.gz
+sudo rm -f /usr/share/doc/libselinux1/changelog.Debian.gz
+sudo apt-get install -f
+sudo apt-get install PKGNAME
+```
 
 ## What SteamOS is and What it is not
 
