@@ -58,6 +58,7 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 
 # Before we begin
 ***
+There are two different versions of the .zip currently (as of 20160106) - one is a full disk image of an old version of SteamOS, which gets restored onto a 500GB disk via Clonezilla. Weights in at a few gig of download. It's how the original prototype machines were deployed. The second version of the .zip contains the latest SteamOS installer, in a UEFI & USB-only format. The .iso is built by the same script, but supports both UEFI and BIOS, USB and DVD. The .iso and installer .zip are both around 1 gig of download.
 
 * The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 500 GB image on a same-size hard drive.
 * The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a UEFI-compatible motherboard.
