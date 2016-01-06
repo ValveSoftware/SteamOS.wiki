@@ -58,20 +58,20 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 
 # Before we begin
 ***
-There are two different versions of the .zip currently (as of 20160106) - one is a full disk image of an old version of SteamOS, which gets restored onto a 500GB disk via Clonezilla. Weights in at a few gig of download. It's how the original prototype machines were deployed. The second version of the .zip contains the latest SteamOS installer, in a UEFI & USB-only format. The .iso is built by the same script, but supports both UEFI and BIOS, USB and DVD. The .iso and installer .zip are both around 1 gig of download.
 
-* The [official zip archive](store.steampowered.com/steamos) download uses clonezilla to lay down a 500 GB image on a same-size hard drive.
-* The custom installer will allow varying disk sizes through it's expert installation mode, however, it will still require a UEFI-compatible motherboard.
+* The [official zip archive](store.steampowered.com/steamos) will allow either an "Automatic" or "Expert" installation routine.
+* The .zip contains the latest SteamOS installer, in a UEFI & USB-only format. 
+* The "Expert" installation mode will allow varying disk sizes and dual-booting. However, it will still require a UEFI-compatible motherboard installed from a USB drive.
 * The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
+* The .iso image is built by the same script used for the .zip archive, but supports UEFI and BIOS, installed from either USB or DVD. 
+* The .iso and installer .zip are both around 1 gig of download.
 
 # Obtaining SteamOS
 ***
 
 ##Official sources and releases
 * [Standard ZIP archives](store.steampowered.com/steamos)  
-Contains links to both the standard installer (500GB disk required), and the custom installer (custom disk sizes allowed). Both installers here require an UEFI-enabled motherboard.
 * [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
-This legacy installer is provided by Valve, and is designed to support BIOS machines. Contains dual-boot support and is DVD/USB drive compatible for installation media
 
 ## Alternative Installers  
 * [Stephenson's Rocket](http://stephensonsrocket.horse/)  
