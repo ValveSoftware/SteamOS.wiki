@@ -22,7 +22,7 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 ***
 
 ## Debugging SteamOS upgrade issues
-If you still get a message in my inbox saying "Restart to update SteamOS" but no matter how many restarts there is, it doesn't seem update going on beyond your current version, you may have an underlying technical issue.
+If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue.
 
 **Review the output from these commands**  
 
