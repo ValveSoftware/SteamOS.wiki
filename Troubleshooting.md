@@ -4,7 +4,7 @@
 
 - [About](#about)
 - [General SteamOS Issues](#general-steamos-issues)
-  - [Debugging SteamOS upgrade issue](#debugging-steamos-upgrade-issues)
+  - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
