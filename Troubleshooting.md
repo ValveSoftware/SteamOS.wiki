@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [General SteamOS Issues](#general-steamos-issues)
+  - [Debugging SteamOS upgrade issue](#debugging-steamos-upgrade-issues)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
@@ -19,6 +20,32 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 
 # General SteamOS Issues
 ***
+
+## Debugging SteamOS upgrade issues
+If you still get a message in my inbox saying "Restart to update SteamOS" but no matter how many restarts there is, it doesn't seem update going on beyond your current version, you may have an underlying technical issue.
+
+**Review the output from these commands**  
+
+* `apt -s install`
+* `apt -s dist-upgrade`
+
+These commands will simulate some package upgrades.
+
+**Digging further down the rabbit hole**  
+
+`sudo unattended-upgrade -d` will debug the unattended upgrades in a terminal window. `sudo unattended-upgrade --dry-run` will simulate the upgrade process for safety. If you choose to do a dry run first, check the logs.
+
+Take note of these logs below:
+
+```
+desktop@steamos:~$ sudo ls /var/log/unattended-upgrades/
+unattended-upgrades-dpkg.log  unattended-upgrades-shutdown.log
+unattended-upgrades.log       unattended-upgrades-shutdown-output.log
+```
+
+The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log.
+
+
 ## SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display
 
 Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find out how to do in the [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates) wiki page.
