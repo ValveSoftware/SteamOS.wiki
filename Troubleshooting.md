@@ -43,8 +43,9 @@ unattended-upgrades-dpkg.log  unattended-upgrades-shutdown.log
 unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 ```
 
-The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log.
+The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. 
 
+For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
 
 ## SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display
 
