@@ -5,6 +5,7 @@
 - [About](#about)
 - [General SteamOS Issues](#general-steamos-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
+  - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
@@ -46,6 +47,17 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. 
 
 For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
+
+## Gnome-terminal does not launch on SteamOS Brewmaster!
+If you still have trouble with this, make sure you correct your locales. You can perform the "fix" in UXTerm. You'll  find this under /usr/share/applications. Browse to this with the file folder browser, starting with "computer" for / (root). You could also switch to a different TTY line if you know how to.
+
+```
+sudo dpkg-reconfigure -plow locales
+```
+Choose _only_ the locale you wish to generate, such as `en_US.UTF-8` for English. On the next screen, select your generated locale that you placed the `*` asterisk next to. Reboot your installation with:
+```
+sudo reboot
+````
 
 ## SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display
 
