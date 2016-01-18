@@ -5,7 +5,6 @@
 - [About](#about)
 - [SteamOS](#steamos)
   - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
-  - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [Display / Resolution / Refresh rate issues around Desktop Mode, BPM, and games](#display--resolution--refresh-rate-issues-around-desktop-mode-bpm-and-games)
   - [Hybrid graphics known issues](#hybrid-graphics-known-issues)
   - [I can't install [PACKAGE_NAME] after using Debian repositories!](#i-cant-install-package_name-after-using-debian-repositories)
@@ -38,17 +37,6 @@ Yes this can be done under the SteamOS expert installation option. As @directhex
 
 >You'll need to resize your Windows partition, to free up some space. You can't do this within the regular SteamOS installer (you'll have to use another tool). You can from my fork, Stephenson's Rocket.
 Go to stephensonsrocket.horse, watch the video tutorials, it covers the whole thing.
-
-## Gnome-terminal does not launch on SteamOS Brewmaster!
-If you still have trouble with this, make sure you correct your locales. You can perform the "fix" in UXTerm. You'll  find this under /usr/share/applications. Browse to this with the file folder browser, starting with "computer" for / (root). You could also switch to a different TTY line if you know how to.
-
-```
-sudo dpkg-reconfigure -plow locales
-```
-Choose _only_ the locale you wish to generate, such as `en_US.UTF-8` for English. On the next screen, select your generated locale that you placed the `*` asterisk next to. Reboot your installation with:
-```
-sudo reboot
-````
 
 ## Display / Resolution / Refresh rate issues around Desktop Mode, BPM, and games
 Please see the wiki article on [steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr), the dedicated compositor which handles the default session (steamos-session) on initial startup of your machine.
