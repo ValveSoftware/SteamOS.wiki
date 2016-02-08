@@ -113,7 +113,7 @@ I also want to try and preserve vertical and horizontal space, so the following 
 
 ## Headsets
 * [Headsets (bluetooth)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets)
-* Headsets (Wired)
+* [Headsets (Wired)](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki:-Headsets-(Wired))
 * Headsets (Wireless)
 
 ## Keyboards
