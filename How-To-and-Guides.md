@@ -8,7 +8,8 @@ List of useful How-To information and help for SteamOS
 
 # Hardware
 * [Steam Link wiki page](https://github.com/ValveSoftware/SteamOS/wiki/Steam-Link)
-* [[Giant Bomb] Steam Controller testing, tips, and tricks](http://www.giantbomb.com/pc/3045-94/forums/steam-controller-game-testing-tips-and-tricks-1784895/)
+* [Turning a Raspberry Pi 2 into a Steam streaming device (Nvidia Host GPU only)](http://lifehacker.com/turn-a-raspberry-pi-2-into-a-cheap-diy-steambox-for-in-1693120019)
+* [ Steam Controller testing, tips, and tricks (Giant Bomb)](http://www.giantbomb.com/pc/3045-94/forums/steam-controller-game-testing-tips-and-tricks-1784895/)
 
 # Software
 * [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session)
