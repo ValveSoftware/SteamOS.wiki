@@ -8,7 +8,7 @@ SteamOS has drivers for different headsets out of the box. You usually don't nee
 
 |   Device  |     OS ver.      |   Steam Link?   |  link   | Tested on | Compat. Lvl |
 |-----------|------------------|-----------------|---------|-----------|-------------|
-|Microsoft LifeChat LX-3000|SteamOS 2.0|unknown|link|VaporOS brewmaster |Full|
+|Microsoft LifeChat LX-3000|VaporOS brewmaster 2.0|unknown|link| 20160206 |Full|
 
 
 # Notes
