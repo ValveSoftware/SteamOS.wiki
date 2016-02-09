@@ -27,10 +27,10 @@ If you still get a message in your inbox saying "Restart to update SteamOS" but 
 
 **Review the output from these commands**  
 
-* `apt -s install`
-* `apt -s dist-upgrade`
+* `apt-get -s install`
+* `apt-get -s dist-upgrade`
 
-These commands will simulate some package upgrades.
+These commands will simulate (`-s`) upgrades.
 
 **Digging further down the rabbit hole**  
 
