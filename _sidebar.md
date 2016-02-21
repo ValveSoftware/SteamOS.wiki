@@ -1,5 +1,5 @@
 # Table of Contents
-<p align=center><a href="http://pipelight.net/cms/user-images/steamos-80x80.png"><img src="http://techgage.com/wp-content/uploads/2014/08/Steam-Logo.png" title="Home" width="50" height="50" /></p></a>
+<p align=center><a href="http://pipelight.net/cms/user-images/steamos-80x80.png"><img src="http://pipelight.net/cms/user-images/steamos-80x80.png" title="Home" width="50" height="50" /></p></a>
 ### SteamOS
 
 - [[Getting Started | Getting-Started]]
