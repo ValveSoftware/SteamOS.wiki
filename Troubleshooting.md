@@ -34,7 +34,7 @@ These commands will simulate (`-s`) upgrades.
 
 **Digging further down the rabbit hole**  
 
-`sudo unattended-upgrade -d` will debug the unattended upgrades in a terminal window. `sudo unattended-upgrade --dry-run` will simulate the upgrade process for safety. If you choose to do a dry run first, check the logs.
+`sudo unattended-upgrade -d` will run and debug the unattended upgrades in a terminal window. `sudo unattended-upgrade --dry-run` will simulate the upgrade process for safety. If you choose to do a dry run first, check the logs.
 
 Take note of these logs below:
 
