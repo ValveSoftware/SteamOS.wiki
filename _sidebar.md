@@ -1,5 +1,5 @@
 # Table of Contents
-<p align=center><a href="https://github.com/ValveSoftware/SteamOS/wiki"><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="Home" width="50" height="50" /></p></a>
+<p align=center><a href="https://github.com/ValveSoftware/SteamOS/wiki"><img src="http://techgage.com/wp-content/uploads/2014/08/Steam-Logo.png" title="Home" width="50" height="50" /></p></a>
 ### SteamOS
 
 - [[Getting Started | Getting-Started]]
