@@ -27,7 +27,7 @@ There is now also an effort to establish a [hardware wiki](https://github.com/Va
 
 ## System Requirements
 ***
-The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
+The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague and out of date, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
 Valve has placed standards in place for OEM's selling [Steam Machines](https://github.com/ValveSoftware/SteamOS/wiki/store.steampowered.com/universe/machine) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
 
@@ -41,20 +41,23 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 
 # Assessing your system for compatibility
 ***
-##CPU
+## CPU
 While the Steam Link will use an ARM processor, the DIY-approach with the SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
 
-##Hard drives
+## Hard drives
 You can specify as low as a 40 GB hard drive, of which less than 10 GB will be made available as space for games. There should be no impact to the ability to update/upgrade SteamOS with a drive this small, but such a small drive may limit your options for modern games, which can be over 50 GB each.
 
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
-##Graphics cards
+## Graphics cards
 Experiences with older or non-supported GPUs may vary. It is best to compare the version package [here](http://distrowatch.com/steamos), under the official release (currently Brewmaster), to the details page of your manufacturers driver. Pages, such as Nvidia's drive release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
 
 Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems.
 
 Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor work well in SteamOS. While this may be indeed possible, it is far from ideal. This should be taken into consideration when deciding upon using SteamOS. For those utilizing older graphics cards, alternative community spins, such as Stephenson's Rocket, can provide such support for those older cards.
+
+## Are you SteamOS Ready?
+Due to requirements always being vague, ProfessorKaos64 has started a project on [GitHub](https://github.com/ProfessorKaos64/steamos-ready) to try and offer some kind of analyzer or assessment for SteamOS on your machine. This involves learning some new tools, so please be patient with it's progress.
 
 # Before we begin
 ***
