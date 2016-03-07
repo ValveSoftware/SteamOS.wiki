@@ -51,7 +51,7 @@ In the realm of speed, an SSD drive will greatly help your gaming experience, bu
 
 ## GPU
 Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of your chipset manufacturers driver, to the details page of your manufacturer's driver. The list below is updated voluntarily,
-so it should not be the single source of truth.
+so it should not be the single source of truth. It may also be prudent to check the Wikipedia page on the [Vulkan API](https://en.wikipedia.org/wiki/Vulkan_(API)). This contains a comprehensive list of GPU's and other details.
 
 |Manufacturer | Driver        | Vulkan | Latest version | Release notes                                     |
 |-------------|---------------|--------|----------------|---------------------------------------------------|
