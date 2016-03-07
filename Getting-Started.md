@@ -57,7 +57,7 @@ so it should not be the single source of truth. It may also be prudent to check 
 |-------------|---------------|--------|----------------|---------------------------------------------------|
 | Nvidia | [nvidia-driver](http://repo.steampowered.com/steamos/pool/non-free/nvidia-graphics-drivers) | Yes | 355.00.29 |[link](https://developer.nvidia.com/vulkan-driver) | \
 | AMD | [fglrx-driver](http://repo.steampoweres.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
-| Intel | [mesa](http://repo.steampoweres.com/steamos/pool/main/m/mesa)  | ? | 10.6.3 |[link](http://www.mesa3d.org/) |
+| Intel | i965, i945, i915 via [mesa](http://repo.steampoweres.com/steamos/pool/main/m/mesa)<sup>[2](#cite2)</sup>  | ? | 10.6.3 |[link](http://www.mesa3d.org/) |
 
 \* _Updated 20160307_
 
@@ -106,3 +106,4 @@ See the [SteamOS installation HUB page](https://github.com/ValveSoftware/SteamOS
 ### References
 ***
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](http://store.steampowered.com/steamos/buildyourown)
+2. <a name="cite2"></a>[Mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics) also harbors most of the available free and open-source graphics device drivers, which is a bit misleading, since the actual device drivers are located in the kernel, and the user-space part consists of some compiler software.
