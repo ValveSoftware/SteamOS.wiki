@@ -27,17 +27,22 @@ There is now also an effort to establish a [hardware wiki](https://github.com/Va
 
 ## System Requirements
 ***
-The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague and out of date, but in general, they indicate the kind of hardware you would _generally_ want to have. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
+The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague and out of date, but in general, they indicate the kind of hardware you would _generally_ want to have. The sections following this , contain more detailed information. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
 Valve has placed standards in place for OEM's selling [Steam Machines](https://github.com/ValveSoftware/SteamOS/wiki/store.steampowered.com/universe/machine) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
 
 ##List of System Requirements 
-* Intel or AMD 64-bit capable processor
-* 4 GB (or more) RAM
-* 40 GB or larger hard disk
-* NVIDIA (GeForce GTX 400 or newer), Intel, or AMD graphics card (Radeon HD 5000 or newer)
-* USB port for installation
-* UEFI boot support (BIOS legacy support is available)
+
+|                |                                          |
+|----------------|------------------------------------------|
+|**Processor**   |Intel or AMD 64-bit capable processor     |
+|**Memory**      |4 GB (or more) RAM                        |
+|**Hard Drive**  |200 GB or larger hard disk                |
+|**Video Card**  |NVIDIA graphics card                      |
+|                |AMD graphics card (RADEON 8500 and later) |
+|                |Intel graphics                            |
+| **Additional** |USB Port for installation                 |
+|                |UEFI Firmware (recommended)               |
 
 # Assessing your system for compatibility
 ***
