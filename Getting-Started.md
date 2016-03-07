@@ -7,8 +7,8 @@
   - [List of System Requirements](#list-of-system-requirements)
 - [Assessing your system for compatibility](#assessing-your-system-for-compatibility)
   - [CPU](#cpu)
-  - [Hard drives](#hard-drives)
-  - [Graphics cards](#graphics-cards)
+  - [Disk Drive](#disk-drive)
+  - [GPU](#gpu)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
   - [Official sources and releases](#official-sources-and-releases)
@@ -44,12 +44,12 @@ Valve has placed standards in place for OEM's selling [Steam Machines](https://g
 ## CPU
 While the Steam Link will use an ARM processor, the DIY-approach with the SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
 
-## Hard drives
+## Disk Drive
 You can specify as low as a 40 GB hard drive, of which less than 10 GB will be made available as space for games. There should be no impact to the ability to update/upgrade SteamOS with a drive this small, but such a small drive may limit your options for modern games, which can be over 50 GB each.
 
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
-## Graphics cards
+## GPU
 Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of your chipset manufacturers driver, to the details page of your manufacturer's driver. The list below is updated voluntarily,
 so it should not be the single source of truth.
 
