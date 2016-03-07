@@ -57,7 +57,7 @@ so it should not be the single source of truth.
 |-------------|---------------|--------|----------------|---------------------------------------------------|
 | Nvidia | [nvidia-driver](http://repo.steampowered.com/steamos/pool/non-free/nvidia-graphics-drivers) | Yes | 355.00.29 |[link](https://developer.nvidia.com/vulkan-driver) | \
 | AMD | [fglrx-driver](http://repo.steampoweres.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
-| Intel | [mesa]((http://repo.steampoweres.com/steamos/pool/main/m/mesa)  | ? | 10.6.3 |[link](http://www.mesa3d.org/) |
+| Intel | [mesa](http://repo.steampoweres.com/steamos/pool/main/m/mesa)  | ? | 10.6.3 |[link](http://www.mesa3d.org/) |
 
 \* _Updated 20160307_
 
