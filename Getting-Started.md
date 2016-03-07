@@ -9,7 +9,6 @@
   - [CPU](#cpu)
   - [Hard drives](#hard-drives)
   - [Graphics cards](#graphics-cards)
-  - [Are you SteamOS Ready?](#are-you-steamos-ready)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
   - [Official sources and releases](#official-sources-and-releases)
@@ -51,14 +50,22 @@ You can specify as low as a 40 GB hard drive, of which less than 10 GB will be m
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
 ## Graphics cards
-Experiences with older or non-supported GPUs may vary. It is best to compare the version package [here](http://distrowatch.com/steamos), under the official release (currently Brewmaster), to the details page of your manufacturers driver. Pages, such as Nvidia's drive release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
+Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of your chipset manufacturers driver, to the details page of your manufacturer's driver. The list below is updated voluntarily,
+so it should not be the single source of truth.
+
+|Manufacturer | Driver        | Vulkan | Latest version | Release notes                                     |
+|-------------|---------------|--------|----------------|---------------------------------------------------|
+| Nvidia      | nvidia-driver | Yes    | 355.00.29      |[link](https://developer.nvidia.com/vulkan-driver) |
+| AMD         | fglrx-driver  | No     | 15.9           |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
+| Intel       | mesa          | ?      | 10.6.3         |[link](http://www.mesa3d.org/) |
+
+\* _Updated 20160307_
+
+[DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
 
 Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems.
 
 Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor work well in SteamOS. While this may be indeed possible, it is far from ideal. This should be taken into consideration when deciding upon using SteamOS. For those utilizing older graphics cards, alternative community spins, such as Stephenson's Rocket, can provide such support for those older cards.
-
-## Are you SteamOS Ready?
-Due to requirements always being vague, ProfessorKaos64 has started a project on [GitHub](https://github.com/ProfessorKaos64/steamos-ready) to try and offer some kind of analyzer or assessment for SteamOS on your machine. This involves learning some new tools, so please be patient with it's progress.
 
 # Before we begin
 ***
