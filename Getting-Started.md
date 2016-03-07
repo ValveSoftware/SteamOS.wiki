@@ -9,6 +9,7 @@
   - [CPU](#cpu)
   - [Hard drives](#hard-drives)
   - [Graphics cards](#graphics-cards)
+  - [## Are you SteamOS Ready?](#are-you-steamos-ready)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
   - [Official sources and releases](#official-sources-and-releases)
