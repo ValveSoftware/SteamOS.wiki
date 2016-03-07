@@ -106,4 +106,4 @@ See the [SteamOS installation HUB page](https://github.com/ValveSoftware/SteamOS
 ### References
 ***
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](http://store.steampowered.com/steamos/buildyourown)
-2. <a name="cite2"></a>[Mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics) also harbors most of the available free and open-source graphics device drivers, which is a bit misleading, since the actual device drivers are located in the kernel, and the user-space part consists of some compiler software.
+2. <a name="cite2"></a>[Mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics)) also harbors most of the available free and open-source graphics device drivers, which is a bit misleading, since the actual device drivers are located in the kernel, and the user-space part consists of some compiler software.
