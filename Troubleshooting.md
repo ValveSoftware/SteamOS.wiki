@@ -83,6 +83,8 @@ sudo rm -rf htmlcache/* # remove all files
 sudo shutdown -r now # reboot system
 ```
 
+If content, such as Netflix within the Steam client browser, still throws a "Whoops, something went wrong" error, try playing a Steam game broadcast. You can find these in the store, but there are easily viewable from the community section on the main screen.
+
 ## Steam Freezes
 
 Usually when Steam freezes it will automatically restart itself after a couple of seconds. Otherwise holding the home/Steam/Xbox button for a couple of seconds might get Steam to respond again.
