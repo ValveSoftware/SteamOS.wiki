@@ -71,7 +71,7 @@ Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x7
 
 See issue [#417](https://github.com/ValveSoftware/SteamOS/issues/417) for some back story to this. For some users, Netflix reports "Whoops.." error and Netflix refuses to actually stream anything if they try to use it from the browser in SteamOS's normal BPM. 
 
-[Pierre-Loup](https://github.com/Plagman) from Valve, suggested users go watch a community broadcast in Steam, then it should start working. This has worked for some users to resolve this issue.
+[Pierre-Loup](https://github.com/Plagman) from Valve, suggested users go watch a community broadcast in Steam, then it should start working. This has worked for some users to resolve this issue. You can find these in the store, but there are easily viewable from the community section on the main screen.
 
 ### Other general troubleshooting steps
 
@@ -83,7 +83,7 @@ sudo rm -rf htmlcache/* # remove all files
 sudo shutdown -r now # reboot system
 ```
 
-If content, such as Netflix within the Steam client browser, still throws a "Whoops, something went wrong" error, try playing a Steam game broadcast. You can find these in the store, but there are easily viewable from the community section on the main screen.
+If content, such as Netflix within the Steam client browser, **still** throws a "Whoops, something went wrong" error, try playing a Steam game broadcast again. This should populate the cache folder properly.
 
 ## Steam Freezes
 
