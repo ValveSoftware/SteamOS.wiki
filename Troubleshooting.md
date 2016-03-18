@@ -7,6 +7,7 @@
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
+  - [Switching to desktop mode leaves monitor/TV with no signal](#switching-to-desktop-mode-leaves-monitortv-with-no-signal)
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
   - [Steam Doesn't Launch](#steam-doesnt-launch)
