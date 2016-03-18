@@ -83,7 +83,7 @@ Exec=/usr/bin/steamos/set_hd_mode.sh
 X-GNOME-Autostart-enabled=true
 Name=sethdmode
 ````
-- Now press Ctrl+X to exit the text editor and pick Y to safe.
+- Now press Ctrl+X to exit the text editor and pick Y to save.
 - Press Ctrl+Alt+F7 to return to Steam.
 
 Now when you launch the desktop, it should work like expected.
