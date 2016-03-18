@@ -63,6 +63,30 @@ sudo reboot
 
 Currently(12/23/2015) SteamOS only supports the resolutions 1920x1080 and 1280x720 at a refresh rate of either 60 or 59 hz. Other resolutions and refresh rates are not supported by Valve and require modding SteamOS in ways which might break the automatic updater. You can find out how to do in the [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates) wiki page.
 
+## Switching to desktop mode leaves monitor/TV with no signal
+
+SteamOS runs a script which sets the resolution and refresh rate of your monitor, before starting Steam. This script does not run when the desktop mode is launched, allowing the desktop itself to pick a resolution.In some cases this will result in the TV/monitor giving no signal.
+
+If you want to return to Steam, you can hold the home button on your controller or press Ctrl+Alt+F7 on your keyboard.
+
+To make the desktop usable in this situation you'll have to take the following steps:
+- Press Ctrl+Alt+F4
+- Log in with the following username: `desktop`
+- Create the file we need with a text editor:
+`nano .config/autostart/set_hd_mode.desktop`
+- Add the following lines to the file:
+````
+[Desktop Entry]
+Type=Application
+Exec=/usr/bin/steamos/set_hd_mode.sh
+X-GNOME-Autostart-enabled=true
+Name=sethdmode
+````
+- Now press Ctrl+X to exit the text editor and pick Y to safe.
+- Press Ctrl+Alt+F7 to return to Steam.
+
+Now when you launch the desktop, it should work like expected.
+
 # Steam Issues
 ***
 ## The Steam BPM browser fails to play web content correctly
