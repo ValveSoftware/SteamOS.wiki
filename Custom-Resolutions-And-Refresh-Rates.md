@@ -66,7 +66,7 @@ To use the highest resolution found in this example, we'd have to add a resoluti
       return 1
   }
 
-  GOODMODES=("2560x1440" "3840x2160" "2560x1440" "1920x1080" "1280x720")
+  GOODMODES=("2560x1440" "1920x1080" "1280x720")
   GOODRATES=("60.0" "59.95" "59.9") # CEA modes guarantee or one the other, but not both?
 
   # First, some logging
