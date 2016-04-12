@@ -29,7 +29,7 @@ There is now also an effort to establish a [hardware wiki](https://github.com/Va
 ***
 The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague and out of date, but in general, they indicate the kind of hardware you would _generally_ want to have. The sections following this , contain more detailed information. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
-Valve has placed standards in place for OEM's selling [Steam Machines](https://github.com/ValveSoftware/SteamOS/wiki/store.steampowered.com/universe/machine) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
+Valve has placed standards in place for OEM's selling [Steam Machines](http://store.steampowered.com/hardware/#Machines) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
 
 ##List of System Requirements 
 
@@ -79,10 +79,10 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 # Before we begin
 ***
 
-* The [official zip archive](store.steampowered.com/steamos) will allow either an "Automatic" or "Expert" installation routine.
+* The [official zip archive](http://store.steampowered.com/steamos/buildyourown) will allow either an "Automatic" or "Expert" installation routine.
 * The .zip contains the latest SteamOS installer, in a UEFI & USB-only format. 
 * The "Expert" installation mode will allow varying disk sizes and dual-booting. However, it will still require a UEFI-compatible motherboard installed from a USB drive.
-* The alternative [SteamOSDVD ISO image](repo.steampowered.com/download/) will allow legacy BIOS installations.
+* The alternative [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/) will allow legacy BIOS installations.
 * The .iso image is built by the same script used for the .zip archive, but supports UEFI and BIOS, installed from either USB or DVD. 
 * The .iso and installer .zip are both around 1 gig of download.
 
@@ -90,7 +90,7 @@ Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor
 ***
 
 ##Official sources and releases
-* [Standard ZIP archives](store.steampowered.com/steamos)  
+* [Standard ZIP archives](http://store.steampowered.com/steamos/buildyourown)  
 * [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
 
 ## Alternative Installers  
