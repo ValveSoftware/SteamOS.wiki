@@ -1,23 +1,23 @@
 # Welcome to the SteamOS wiki! 
 
-<p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg" title="What is SteamOS? - The Linux Gamer" width=100%/></a></p>
+<p align=center><a href="https://youtu.be/vrEEKIinjvE"><img src="https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg" title="What is SteamOS? | The Linux Gamer" width=100%/></a></p>
 
 # About SteamOS
 
-[SteamOS](https://en.wikipedia.org/wiki/SteamOS) SteamOS is designed primarily for playing video games in the living room. Users will be able to stream games from their Windows, Mac or Linux computers to one running SteamOS, and it will incorporate the same family sharing and restrictions as Steam on the desktop. Valve claims that it has "achieved significant performance increases in graphics processing" through SteamOS. The operating system is open source, allowing users to build on or adapt the source code, though the actual Steam client is closed.
+[SteamOS](https://en.wikipedia.org/wiki/SteamOS) is designed primarily for playing video games in the living room. Users will be able to stream games from their Windows, Mac or Linux computers to one running SteamOS, and it will incorporate the same family sharing and restrictions as Steam on the desktop. Valve claims that it has "achieved significant performance increases in graphics processing" through SteamOS. The operating system is open source, allowing users to build on or adapt the source code, though the actual Steam client is closed.
 
-Since SteamOS is solely for playing games in the living room, it does not have many built-in functions beyond web browsing and playing games; for example, there is no file manager or image viewer installed by default. Users can, however, access the available GNOME desktop environment and perform tasks like installing other software. Though the OS does not, in its current form, support streaming services, Valve is in talks with streaming companies such as Spotify and Netflix to bring their features to SteamOS., However Steam does have full length films from indie movie makers available from their store. The OS natively supports Nvidia, Intel, and AMD graphics processors.
+Since SteamOS is solely for playing games in the living room, it does not have many built-in functions beyond web browsing and playing games; for example, there is no file manager or image viewer installed by default. Users can, however, access the available GNOME desktop environment and perform tasks like installing other software. Though the OS does not, in its current form, support streaming services, Valve is in talks with streaming companies such as Spotify and Netflix to bring their features to SteamOS. However Steam does have full length films from indie movie makers available from their store. The OS natively supports NVIDIA, Intel, and AMD graphics processors.
 
 Valve stated has added support for movies, television, and music functionality to SteamOS, however the video content is only from Steam's store which has a small amount of films, while music playback only supports local music collections. It should be noted that recently, Netflix, and other DRM protected content, now function in the latest beta client and beta OS revisions of SteamOS via the native built-in browser[<sup>1</sup>](#cite1).
 
-<img src="http://icons.iconarchive.com/icons/graphicloads/100-flat-2/256/information-icon.png" title="home" width="30" height="30" /> You can find out more about SteamOS, Steam hardware, and all other topics, over at the [Steam Universe](http://store.steampowered.com/universe/) portal page.
+<img src="http://icons.iconarchive.com/icons/graphicloads/100-flat-2/256/information-icon.png" title="home" width="30" height="30" /> You can find out more about SteamOS, Steam hardware, and all other topics, over at the [Steam Universe](http://store.steampowered.com/hardware/) portal page.
 
-<p align=center><a href="http://www.youtube.com/watch?v=vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? - The Linux Gamer" width="600" height="320" /></a></p>
-<p align=center>Video: What is SteamOS (Click to play)</p>
+<p align=center><a href="https://youtu.be/vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? | The Linux Gamer" width="600" height="320" /></a></p>
+<p align=center>Video: What is SteamOS? (Click to play)</p>
 
 # Picking the right Steam Machine
 
-<p align=center><a href="https://www.youtube.com/watch?v=PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine? - The Linux Gamer" width="600" height="320" /></a></p>
+<p align=center><a href="https://youtu.be/PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine | The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: Picking the Right Steam Machine (Click to play)</p>
 
 # About this wiki
@@ -27,7 +27,7 @@ Contributions and documentation are very welcome. This wiki is very much communi
 
 # Alternate community versions of SteamOS
 
-On the "Getting Started" wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](http://stephensonsrocket.horse) and [VaporOS](http://vaporos.net/). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes may make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
+On the [Getting Started](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started) wiki page, you will find information regarding community efforts to improve SteamOS and modify SteamOS. Two notable efforts are [Stephenson's Rocket](http://stephensonsrocket.horse) and [VaporOS](http://vaporos.net). These efforts are not officially tied to, or supported by Valve. However, changes and improvements from these efforts sometimes may make it into the official release. Efforts to also supplement SteamOS functions and software installations can also be found via GitHub projects such as [SteamOS-Tools](https://github.com/ProfessorKaos64/SteamOS-Tools). 
 
 
 # Ready to begin?
