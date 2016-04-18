@@ -3,6 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Warning!](#warning)
+- [Before we begin](#before-we-begin)
 - [Process](#process)
 - [Applying the changes](#applying-the-changes)
 - [Issues tickets in progress regarding this matter](#issues-tickets-in-progress-regarding-this-matter)
