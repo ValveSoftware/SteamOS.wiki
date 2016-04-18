@@ -60,6 +60,11 @@ DVI-D-0 disconnected (normal left inverted right x axis y axis)
 ```
 To use the highest resolution found in this example, we'd have to add a resolution and a refresh rate to /usr/bin/steamos/set_hd_mode.sh
 
+**Editing:**
+```
+nano /usr/bin/steamos/set_hd_mode.sh
+```
+
 **set_hd_mode.sh before editing**
 ```
       return 1
