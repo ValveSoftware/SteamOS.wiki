@@ -5,6 +5,7 @@
 - [About](#about)
 - [General SteamOS Issues](#general-steamos-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
+  - [The "Restart to update SteamOS" flag won't go away](#the-restart-to-update-steamos-flag-wont-go-away)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
   - [Switching to desktop mode leaves monitor/TV with no signal](#switching-to-desktop-mode-leaves-monitortv-with-no-signal)
@@ -24,6 +25,7 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 ***
 
 ## Debugging SteamOS upgrade issues
+
 If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue.
 
 **Review the output from these commands**  
@@ -31,7 +33,7 @@ If you still get a message in your inbox saying "Restart to update SteamOS" but 
 * `apt-get -s install`
 * `apt-get -s dist-upgrade`
 
-These commands will simulate (`-s`) upgrades.
+These commands will simulate (`-s`) upgrades. `--dry-run` can be used in place of `-s`.
 
 **Digging further down the rabbit hole**  
 
@@ -48,6 +50,18 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. 
 
 For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
+
+## The "Restart to update SteamOS" flag won't go away!
+
+This generally occurs after some of kind of disconnect between manually resolving upgrade issues, and what Steam is aware of. This flag is determined by this line of code in `/usr/bin/steamos-update`:
+
+```
+if [ -f /var/run/reboot-required ] && [ "`pidof -s steam`" != '' ] ; then
+```
+
+So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. 
+
+_This is a last resort and should only be done if you are ensure your system is fully up to date and has been restarted at least once or twice_
 
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
 If you still have trouble with this, make sure you correct your locales. You can perform the "fix" in UXTerm. You'll  find this under /usr/share/applications. Browse to this with the file folder browser, starting with "computer" for / (root). You could also switch to a different TTY line if you know how to.
