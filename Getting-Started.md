@@ -9,6 +9,7 @@
   - [CPU](#cpu)
   - [Disk Drive](#disk-drive)
   - [GPU](#gpu)
+  - [Dual GPU configruations](#dual-gpu-configurations)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
   - [Official sources and releases](#official-sources-and-releases)
@@ -74,7 +75,18 @@ so it should not be the single source of truth. It may also be prudent to check 
 
 Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems.
 
-Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not supported, nor work well in SteamOS. While this may be indeed possible, it is far from ideal. This should be taken into consideration when deciding upon using SteamOS. For those utilizing older graphics cards, alternative community spins, such as Stephenson's Rocket, can provide such support for those older cards.
+## Dual GPU configurations
+
+Dual-GPU configurations in laptops (e.g. Nvidia Optimus), are not officially supported, nor work well in SteamOS for most users. While this may be indeed possible, it is far from ideal. This should be taken into consideration when deciding upon using SteamOS. For those utilizing older graphics cards, alternative community spins, such as Stephenson's Rocket, can provide such support for those older cards.
+
+However, one of the SteamOS developers [noted](https://www.reddit.com/r/SteamOS/comments/1wd6e5/nvidia_optimus_and_steamos/cf0zhqk) this should indeed be possible:
+
+>If you want to configure Optimus from a standard SteamOS install, I think the minimal steps would be:
+
+1. Change /etc/init.d/build-dkms to never take the NVIDIA branch, by eg. changing the 'grep NVIDIA' to 'grep NVIDIO'
+2. After that you should have a working system running from Intel graphics
+3. Install bumblebee/primus as you would on a standard Debian install
+4. Inside of Steam Big Picture, change the launch options of the games you wish to offload to 'primusrun %command%'
 
 # Before we begin
 ***
