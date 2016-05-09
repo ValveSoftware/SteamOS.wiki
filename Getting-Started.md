@@ -83,10 +83,10 @@ However, one of the SteamOS developers [noted](https://www.reddit.com/r/SteamOS/
 
 >If you want to configure Optimus from a standard SteamOS install, I think the minimal steps would be:
 
-1. Change /etc/init.d/build-dkms to never take the NVIDIA branch, by eg. changing the 'grep NVIDIA' to 'grep NVIDIO'
-2. After that you should have a working system running from Intel graphics
-3. Install bumblebee/primus as you would on a standard Debian install
-4. Inside of Steam Big Picture, change the launch options of the games you wish to offload to 'primusrun %command%'
+>1. Change /etc/init.d/build-dkms to never take the NVIDIA branch, by eg. changing the 'grep NVIDIA' to 'grep NVIDIO'
+>2. After that you should have a working system running from Intel graphics
+>3. Install bumblebee/primus as you would on a standard Debian install
+>4. Inside of Steam Big Picture, change the launch options of the games you wish to offload to 'primusrun %command%'
 
 # Before we begin
 ***
