@@ -47,10 +47,10 @@ Example: "dragonslayerz-launch.sh"
 /usr/bin/dragonslayerz --u2 --kazoo --elephant-mode
 ```
 
-Mark the script executable. You may also want to move the script to a common [$PATH](http://www.linfo.org/path_env_var.html) location for ease of use (e.g. /usr/bin/).
+Mark the script executable. You may also want to move the script to a common [$PATH](http://www.linfo.org/path_env_var.html) location for ease of use (e.g. /usr/bin/). If you choose to use a common location that is owned by root (e.g. /usr/bin/), be sure to prepend `sudo` to the below command.
 
 ```
-sudo chmod +x dragonslayerz-launch.sh
+chmod +x dragonslayerz-launch.sh
 ```
 
 You would then replace the `Exec= ` line with `Exec=/path/to/dragzonslayerz-launch.sh"
