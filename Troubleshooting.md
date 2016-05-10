@@ -8,6 +8,7 @@
   - [The "Restart to update SteamOS" flag won't go away](#the-restart-to-update-steamos-flag-wont-go-away)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
+  - [The date/time is not right](the-date--time-is-not-right)
   - [Switching to desktop mode leaves monitor/TV with no signal](#switching-to-desktop-mode-leaves-monitortv-with-no-signal)
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
@@ -101,6 +102,16 @@ Name=sethdmode
 - Press Ctrl+Alt+F7 to return to Steam.
 
 Now when you launch the desktop, it should work like expected.
+
+## The date / time is not right
+
+For some users, the data/time is wrong for their chosen locale. That issue is documented on the bug tracker [here](https://github.com/ValveSoftware/SteamOS/issues/452). A simple workaround for now, is to [enable the Linux desktop](https://support.steampowered.com/kb_article.php?s=a2a5aa0d55f606402a38c14aecf13316&ref=2799-WOGK-1165), and enter the Settings control panel to [correct the date/time](https://help.gnome.org/users/gnome-help/stable/clock-set.html.en)
+
+1. Open the Activities overview and start typing Date & Time.
+2. Click on Date & Time to open the panel.
+3. If you have Automatic Date & Time set to ON, your date and time should update automatically if you have an internet connection. To update your date and time manually, set this to OFF.
+4. Click Date & Time, then adjust the time and date.
+You can change how the hour is displayed by selecting 24-hour or AM/PM for Time Format.
 
 # Steam Issues
 ***
