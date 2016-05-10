@@ -40,7 +40,7 @@ Also it needs to be an appropriate .desktop file. Please take special note of th
 
 If you must have multiple options to the `Exec= ` line, consider creating a bash script as a "launcher." 
 
-Example: "dragonslayerz.sh"
+Example: "dragonslayerz-launch.sh"
 
 ```
 #!/bin/bash
@@ -50,10 +50,10 @@ Example: "dragonslayerz.sh"
 Mark the script executable. You may also want to move the script to a common [$PATH](http://www.linfo.org/path_env_var.html) location for ease of use (e.g. /usr/bin/).
 
 ```
-sudo chmod +x /usr/bin/dragonslayerz.sh
+sudo chmod +x dragonslayerz-launch.sh
 ```
 
-You would then replace the `Exec= ` line with `Exec=/usr/bin/dragzonslayerz.sh"
+You would then replace the `Exec= ` line with `Exec=/path/to/dragzonslayerz-launch.sh"
 
 # Examples
 
