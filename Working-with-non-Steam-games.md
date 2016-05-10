@@ -47,10 +47,9 @@ Example: "dragonslayerz.sh"
 /usr/bin/dragonslayerz --u2 --kazoo --elephant-mode
 ```
 
-Move and mark the script executable for the system to be able to use it:
+Mark the script executable. You may also want to move the script to a common [$PATH](http://www.linfo.org/path_env_var.html) location for ease of use (e.g. /usr/bin/).
 
 ```
-sudo cp dragonslayerz.sh /usr/bin/
 sudo chmod +x /usr/bin/dragonslayerz.sh
 ```
 
