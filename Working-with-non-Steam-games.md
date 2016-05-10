@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [Creating desktop files](#creating-desktop-files)
+- [Workaround for games with several exec options](#workaround-for-games-with-several-exec-options)
 - [Examples](#examples)
 - [How-To List](#how-to-list)
 - [Reference issues tickets](#reference-issues-tickets)
@@ -35,6 +36,25 @@ Also it needs to be an appropriate .desktop file. Please take special note of th
 * _Cannot_ have a configuration line of `Categories=Settings`
 * _Requires_ the configuration file to have `Type=Applications`
 
+# Workaround for games with several exec options
+
+If you must have multiple options to the `Exec= ` line, consider creating a bash script as a "launcher." 
+
+Example: "dragonslayerz.sh"
+
+```
+#!/bin/bash
+/usr/bin/dragonslayerz --u2 --kazoo --elephant-mode
+```
+
+Move and mark the script executable for the system to be able to use it:
+
+```
+sudo cp dragonslayerz.sh /usr/bin/
+sudo chmod +x /usr/bin/dragonslayerz.sh
+```
+
+You would then replace the `Exec= ` line with `Exec=/usr/bin/dragzonslayerz.sh"
 
 # Examples
 
