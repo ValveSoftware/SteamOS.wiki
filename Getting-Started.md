@@ -70,7 +70,8 @@ so it should not be the single source of truth. It may also be prudent to check 
 | Intel | i965, i945, i915 via [mesa-diverted](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup>[2](#cite2)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
 
-\* _Updated 20160601_
+\* _Updated 20160601_  
+\* You may notice 'mesa-diverted' vs 'mesa'being listed above. Several [vendors](https://packages.debian.org/search?searchon=names&keywords=glx-alternative) provide access to GLX. "alternatives" are deployed to allow a switchable method to provide GLX extensions.
 
 [DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
