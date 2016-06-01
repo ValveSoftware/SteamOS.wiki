@@ -92,19 +92,21 @@ However, one of the SteamOS developers [noted](https://www.reddit.com/r/SteamOS/
 # Before we begin
 ***
 
-* The [official zip archive](http://store.steampowered.com/steamos/buildyourown) will allow either an "Automatic" or "Expert" installation routine.
+* The [man store page](http://store.steampowered.com/steamos/buildyourown) lists the official zip archives that will allow either an "Automatic" or "Expert" installation routine.
 * The .zip contains the latest SteamOS installer, in a UEFI & USB-only format. 
 * The "Expert" installation mode will allow varying disk sizes and dual-booting. However, it will still require a UEFI-compatible motherboard installed from a USB drive.
 * The alternative [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/) will allow legacy BIOS installations.
 * The .iso image is built by the same script used for the .zip archive, but supports UEFI and BIOS, installed from either USB or DVD. 
-* The .iso and installer .zip are both around 1 gig of download.
+* The .iso and installer .zip are both around ~1.6 GB each.
 
 # Obtaining SteamOS
 ***
 
 ##Official sources and releases
-* [Standard ZIP archives](http://store.steampowered.com/steamos/buildyourown)  
-* [SteamOSDVD ISO image](http://steamcommunity.com/groups/steamuniverse/discussions/1/648817378243644036/)  
+
+* [Main information page](http://store.steampowered.com/steamos/buildyourown)
+* [Standard ZIP archive (UEFI)](http://repo.steampowered.com/download/SteamOSInstaller.zip) 
+* [SteamOSDVD ISO image (BIOS legacy)](http://repo.steampowered.com/download/SteamOSDVD.iso)  
 
 ## Alternative Installers  
 * [Stephenson's Rocket](http://stephensonsrocket.horse/)  
