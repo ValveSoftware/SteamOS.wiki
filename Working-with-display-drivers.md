@@ -6,7 +6,7 @@ It is not advised to go about manually updating or replacing known drivers liste
 
 # Checking your currently loaded driver
 
-You can check this information from within Steam > Settings, or the below.
+You can check this information from within Steam > Settings, or the below. The current supported driver versions and what cards are supported, can be ascertained from [this](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started#gpu) wiki entry on the "Getting Started" page.
 
 Find driver in use:
 ```
@@ -34,11 +34,11 @@ Driver libraries are sourced from `/usr/lib/`, such as:
 * mesa-diverted
 * nvidia
 
-If you do not see your driver that you installed here, chances are it is not installed, properly installed, or otherwise available.
+If you do not see your driver installed here, chances are it is not installed, properly installed, or otherwise available.
 
 # Changing the targeted display driver
 
-There is a classic system V init script that handles graphics switching. This script is processed when your system starts its [boot process](http://www.tldp.org/LDP/intro-linux/html/sect_04_02.html) (specifically after the kernel is loaded). This is what updates SteamOS and cues the system in that you changed a physical GPU or updated to a newer card that may support a different driver (e.g. amdgpupro). The file that controls driver switching is:
+There is a classic system V init script that handles graphics switching. This script is processed when your system starts its [boot process](http://www.tldp.org/LDP/intro-linux/html/sect_04_02.html) (specifically after the kernel is loaded). This is what updates SteamOS and cues the system in that you changed a physical GPU or updated to a newer card that may support a different driver (e.g. amdgpu-pro). The file that controls driver switching is:
 ```
 /etc/init.d/update-graphics
 ```
