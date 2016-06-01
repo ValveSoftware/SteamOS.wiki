@@ -71,7 +71,7 @@ so it should not be the single source of truth. It may also be prudent to check 
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
 
 \* _Updated 20160601_  
-\* You may notice 'mesa-diverted' vs 'mesa'being listed above. Several [vendors](https://packages.debian.org/search?searchon=names&keywords=glx-alternative) provide access to GLX. "alternatives" are deployed to allow a switchable method to provide GLX extensions.
+\* mesa-diverted<sup>[3]</sup>(#cite3)
 
 [DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
@@ -131,3 +131,4 @@ See the [SteamOS installation HUB page](https://github.com/ValveSoftware/SteamOS
 ***
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](http://store.steampowered.com/steamos/buildyourown)
 2. <a name="cite2"></a>[Mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics)) also harbors most of the available free and open-source graphics device drivers, which is a bit misleading, since the actual device drivers are located in the kernel, and the user-space part consists of some compiler software.
+3. <a name="cite3"></a> [Mesa-diverted](https://en.wikipedia.org/wiki/GLX) You may notice 'mesa-diverted' vs 'mesa'being listed above. Several [vendors](https://packages.debian.org/search?searchon=names&keywords=glx-alternative) provide access to GLX. "alternatives" are deployed to allow a switchable method to provide GLX extensions. These extensions are used by the Mesa stack, inside the X server, to render OpenGL commands. This allows Mesa to remain a vendor-neutral implementation of the OpenGL specification.
