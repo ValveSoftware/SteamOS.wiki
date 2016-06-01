@@ -1,0 +1,44 @@
+# Warning
+
+This is an _advanced_ operating that should not be attempted by those not prepared to restore / re-install SteamOS, should something go wrong. You are expected to take a [proper backup](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167) before attempting these steps. 
+
+It is not advised to go about manually updating or replacing known drivers listed in the drivers section below.
+
+# Where drivers are sourced from
+
+Driver libraries are sourced from `/usr/lib/`, such as:
+
+* amdgpu-pro
+* fglrx
+* mesa
+* mesa-diverted
+* nvidia
+
+If you do not see your driver that you installed here, chances are it is not installed, properly installed, or otherwise available.
+
+# Changing the targeted display driver
+
+There is a classic system V init script that handles graphics switching. This script is processed when your system starts its [boot process](http://www.tldp.org/LDP/intro-linux/html/sect_04_02.html) (specifically after the kernel is loaded). This is what updates SteamOS and cues the system in that you changed a physical GPU or updated to a newer card that may support a different driver (e.g. amdgpupro). The file that controls driver switching is:
+```
+/etc/init.d/update-graphics
+```
+
+You will see here how drivers are processed, and how services are handled.
+
+The complete raw text of this file (as of 20160601) can be found in [this GitHub Gist](https://gist.github.com/ProfessorKaos64/cf7fa5e2cf510540e29760b79c167052).
+
+# Runing Mesa drivers instead of fglrx
+
+If you do not have a recent AMD GPU (e.g. "Bonaire" GPU), or wish to use the mesa drivers, you will need to comment either of these lines (depending on that fact). I highly suggest commenting out the line if you wish to change it later.
+
+```
+AMDGPU_PRO_SUPPORT_CARDS="Bonaire"
+  if [[ (-n $(echo $AMDGPU_PRO_SUPPORT_CARDS | grep $CARD)) && (-d /usr/lib/x86_64-linux-gnu/amdgpu-pro) ]]; then
+    alternative=x86_64-linux-gnu/amdgpu-pro
+  else
+    #alternative=fglrx
+    alternative=mesa-diverted
+  fi
+```
+
+It is more than likely you will have to reboot twice.
