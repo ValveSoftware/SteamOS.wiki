@@ -66,9 +66,9 @@ so it should not be the single source of truth. It may also be prudent to check 
 |Manufacturer | Driver        | Vulkan | Latest version | Release notes                                     |
 |-------------|---------------|--------|----------------|---------------------------------------------------|
 | AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
-| AMD | [fglrx-driver](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
-| Intel | i965, i945, i915 via [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup>[2](#cite2)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
-| Nvidia | [nvidia-driver](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
+| AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
+| Intel | i965, i945, i915 via [mesa/mesa-diverted](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup>[2](#cite2)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
+| Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
 
 \* _Updated 20160601_
 
