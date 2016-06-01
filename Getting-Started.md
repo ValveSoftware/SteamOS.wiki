@@ -65,13 +65,14 @@ so it should not be the single source of truth. It may also be prudent to check 
 
 |Manufacturer | Driver        | Vulkan | Latest version | Release notes                                     |
 |-------------|---------------|--------|----------------|---------------------------------------------------|
-| Nvidia | [nvidia-driver](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
+| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
 | AMD | [fglrx-driver](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
 | Intel | i965, i945, i915 via [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup>[2](#cite2)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
+| Nvidia | [nvidia-driver](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
 
-\* _Updated 20160307_
+\* _Updated 20160601_
 
-[DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve).
+[DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
 Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems.
 
