@@ -71,7 +71,7 @@ so it should not be the single source of truth. It may also be prudent to check 
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
 
 \* _Updated 20160601_  
-\* mesa-diverted<sup>[3]</sup>(#cite3)
+\* mesa-diverted<sup>[3](#cite3)</sup>
 
 [DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
