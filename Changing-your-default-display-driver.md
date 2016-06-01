@@ -4,6 +4,20 @@ This is an _advanced_ operating that should not be attempted by those not prepar
 
 It is not advised to go about manually updating or replacing known drivers listed in the drivers section below.
 
+# Checking your currently loaded driver
+
+You can check this information from withing Steam > Settings, or the below.
+
+Find driver in use:
+```
+lspci -v | grep -A 15 VGA
+```
+
+Check driver information:
+```
+cat /proc/driver/<YOUR_DRIVER>/version
+```
+
 # Where drivers are sourced from
 
 Driver libraries are sourced from `/usr/lib/`, such as:
