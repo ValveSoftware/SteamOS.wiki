@@ -12,6 +12,7 @@ List of useful How-To information and help for SteamOS
 * [ Steam Controller testing, tips, and tricks (Giant Bomb)](http://www.giantbomb.com/pc/3045-94/forums/steam-controller-game-testing-tips-and-tricks-1784895/)
 
 # Software
+* [Changing your default display driver](https://github.com/ValveSoftware/SteamOS/wiki/Changing-your-default-display-driver)
 * [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session)
 * [Custom Resolutions And Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates)
 * [Fixing SteamOS Desktop Font Scaling](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Fixing-SteamOS-Desktop-Font-Scaling)
