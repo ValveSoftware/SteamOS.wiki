@@ -28,7 +28,7 @@ There is now also an effort to establish a [hardware wiki](https://github.com/Va
 
 ## System Requirements
 ***
-The current system requirements[<sup>1</sup>](#cite1) page at store.steampowered.com/steamos are a bit vague and out of date, but in general, they indicate the kind of hardware you would _generally_ want to have. The sections following this , contain more detailed information. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
+The current system requirements page at store.steampowered.com/steamos are a bit vague and out of date,[<sup>\[1\]</sup>](#cite1) but in general, they indicate the kind of hardware you would _generally_ want to have. The sections following this , contain more detailed information. The next section will contain some helpful hints on trying to ensure you have the best experience possible with SteamOS. While there is an [official FAQ](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/) for SteamOS over at the [Steam Universe](http://steamcommunity.com/groups/steamuniverse/) community group, this wiki will try to help shed light on various other topics.
 
 Valve has placed standards in place for OEM's selling [Steam Machines](http://store.steampowered.com/hardware/#Machines) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
 
@@ -67,11 +67,8 @@ so it should not be the single source of truth. It may also be prudent to check 
 |-------------|---------------|--------|----------------|---------------------------------------------------|
 | AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
 | AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
-| Intel | i965, i945, i915 via [mesa-diverted](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup>[2](#cite2)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
+| Intel | [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup> [\[2\]](#cite2)</sup><sup>[\[3\]](#cite3)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
-
-\* _Updated 20160601_  
-\* mesa-diverted<sup>[3](#cite3)</sup>
 
 [DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
