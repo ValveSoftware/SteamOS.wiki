@@ -74,7 +74,9 @@ so it should not be the single source of truth. It may also be prudent to check 
 
 [DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
-Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Later in 2015, the Vulkan API specification is expected to be fully revealed. This may mean that the playing field, not just between AMD and Nvidia is leveled, but between Linux and competing operating systems.
+Please note that SteamOS uses proprietary graphics card drivers for the major card manufacturers. For AMD users, this means you are, by default, utilizing the Catalyst driver (fglrx), or the binary userland driver, amdgpu-pro. AMD performance is still comparatively low to that of Nvidia's GPU's. However, a good experience can still be had using AMD graphics cards. Due to the open nature of SteamOS, alternative drivers can be used at the user's discretion. Newer drivers, such as amdgpu-pro and the nvidia driver, employ Vulkan API compatibility. This may level the playing field, not just between AMD and Nvidia, but also but between Linux and competing operating systems. 
+
+For information on the Vulkan API, see the [Vulkan - the more you know](https://github.com/ValveSoftware/SteamOS/wiki/Vulkan---the-more-you-know) wiki page
 
 ## Dual GPU configurations
 
