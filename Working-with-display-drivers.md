@@ -1,12 +1,12 @@
 # Warning
 
-Most of the topics below topics for experience users that should not be attempted by those not prepared to restore / re-install SteamOS, should something go wrong. You are expected to take a [proper backup](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167) before attempting these steps. 
+Most of the topics below are for experience users that should not be attempted by those not prepared to restore / re-install SteamOS, should something go wrong. You are expected to take a [proper backup](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167) before attempting these steps. 
 
 It is not advised to go about manually updating or replacing known drivers listed in the drivers section below.
 
 # Checking your currently loaded driver
 
-You can check this information from withing Steam > Settings, or the below.
+You can check this information from within Steam > Settings, or the below.
 
 Find driver in use:
 ```
