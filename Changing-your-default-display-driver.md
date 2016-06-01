@@ -18,6 +18,13 @@ Check driver information:
 cat /proc/driver/<YOUR_DRIVER>/version
 ```
 
+Example:
+
+```
+cat /proc/driver/nvidia/version
+NVRM version: NVIDIA UNIX x86_64 Kernel Module 355.00.28 Mon Feb 22 22:32:46 PST 2016
+```
+
 # Where drivers are sourced from
 
 Driver libraries are sourced from `/usr/lib/`, such as:
