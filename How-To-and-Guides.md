@@ -12,7 +12,7 @@ List of useful How-To information and help for SteamOS
 * [ Steam Controller testing, tips, and tricks (Giant Bomb)](http://www.giantbomb.com/pc/3045-94/forums/steam-controller-game-testing-tips-and-tricks-1784895/)
 
 # Software
-* [Changing your default display driver](https://github.com/ValveSoftware/SteamOS/wiki/Changing-your-default-display-driver)
+
 * [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session)
 * [Custom Resolutions And Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates)
 * [Fixing SteamOS Desktop Font Scaling](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Fixing-SteamOS-Desktop-Font-Scaling)
@@ -27,6 +27,7 @@ List of useful How-To information and help for SteamOS
 * [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
 * [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
 * [Where can I find crash/output logs?](https://github.com/ValveSoftware/SteamOS/wiki/Reviewing-log-information)
+* [Working with display drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers)
 
 # External games
 Due to the likely sheer number of entries here, there is dedicated section for this under "[Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games)."
