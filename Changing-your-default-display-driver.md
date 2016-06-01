@@ -10,7 +10,6 @@ Driver libraries are sourced from `/usr/lib/`, such as:
 
 * amdgpu-pro
 * fglrx
-* mesa
 * mesa-diverted
 * nvidia
 
