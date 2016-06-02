@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Warning](#warning)
+- [Checking your currently loaded driver](#checking-your-currently-loaded-driver)
+- [Vendor-specific utilities](#vendor-specific-utilities)
+- [Where drivers are sourced from](#where-drivers-are-sourced-from)
+- [Changing the targeted display driver](#changing-the-targeted-display-driver)
+- [Runing Mesa drivers instead of fglrx](#runing-mesa-drivers-instead-of-fglrx)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Warning
 
 Most of the topics below are for experience users that should not be attempted by those not prepared to restore / re-install SteamOS, should something go wrong. You are expected to take a [proper backup](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167) before attempting these steps. 
