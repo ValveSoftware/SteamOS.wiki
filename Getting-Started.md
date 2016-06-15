@@ -63,12 +63,16 @@ In the realm of speed, an SSD drive will greatly help your gaming experience, bu
 Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of your chipset manufacturers driver, to the details page of your manufacturer's driver. The list below is updated voluntarily,
 so it should not be the single source of truth. It may also be prudent to check the Wikipedia page on the [Vulkan API](https://en.wikipedia.org/wiki/Vulkan_(API)). This contains a comprehensive list of GPU's and other details.
 
+Please be aware that your GPU must support at least OpenGL 2.0 for SteamOS. Steam needs at least OpenGL 2.0 to render properly so that makes the Intel hardware support GMA 3000 (Gen 4) to Broadwell (Gen 8). Skylake (Gen 9) needs a newer version of mesa than is shipped in SteamOS as of this writing (see below). You can reference a chart of Intel generations on [wikipedia](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units).
+
 |Manufacturer | Driver        | Vulkan | Latest version | Release notes                                     |
 |-------------|---------------|--------|----------------|---------------------------------------------------|
 | AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
 | AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
 | Intel | [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup> [\[2\]](#cite2)</sup><sup>[\[3\]](#cite3)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
+
+\* _More in-depth information can be found in the [Working with display drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers#checking-your-currently-loaded-driver) wiki page_.
 
 [DistroWatch's](http://distrowatch.com/steamos) listings are not always up to date. Pages, such as Nvidia's driver release notes, will list supported products. See alternative community spins for older GPU support (Not directly supported by Valve). The page also lists software that isn't part of the default installation (e.g. libreoffice).
 
