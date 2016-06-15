@@ -54,6 +54,8 @@ For further reading, please see [this entry](https://github.com/ProfessorKaos64/
 
 ## The "Restart to update SteamOS" flag won't go away!
 
+_Do not anything in this section if you have not carefully read through the previous "Debugging SteamOS upgrade issues" entry!_
+
 This generally occurs after some of kind of disconnect between manually resolving upgrade issues, and what Steam is aware of. This flag is determined by this line of code in `/usr/bin/steamos-update`:
 
 ```
