@@ -60,7 +60,7 @@ In the realm of speed, an SSD drive will greatly help your gaming experience, bu
 
 ## GPU
 
-Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of your chipset manufacturers driver, to the details page of your manufacturer's driver. The list below is updated voluntarily,
+Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of the chipset manufacturers driver available, to the details page of your manufacturer's driver. The list below is updated voluntarily,
 so it should not be the single source of truth. It may also be prudent to check the Wikipedia page on the [Vulkan API](https://en.wikipedia.org/wiki/Vulkan_(API)). This contains a comprehensive list of GPU's and other details.
 
 Please be aware that your GPU must support at least OpenGL 2.1 for SteamOS. Steam needs at least OpenGL 2.1 to render properly so that makes the Intel hardware support GMA 3000 (Gen 4) to Broadwell (Gen 8). Skylake (Gen 9) needs a newer version of mesa than is shipped in SteamOS as of this writing (see below). You can reference a chart of Intel generations on [wikipedia](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units).<sup> [\[4\]](#cite4)</sup> If your graphics card is not supported, SteamOS will attempt to use [mesa](http://www.mesa3d.org/) to provide [GLX](https://en.wikipedia.org/wiki/GLX) extensions.
