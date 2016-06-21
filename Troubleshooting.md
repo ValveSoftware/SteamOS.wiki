@@ -43,12 +43,15 @@ These commands will simulate (`-s`) upgrades. `--dry-run` can be used in place o
 Take note of these logs below:
 
 ```
-desktop@steamos:~$ sudo ls /var/log/unattended-upgrades/
+# /var/log/unattended-upgrades/
 unattended-upgrades-dpkg.log  unattended-upgrades-shutdown.log
 unattended-upgrades.log       unattended-upgrades-shutdown-output.log
+
+# Also check the contents of
+/run/unattended-upgrades/ready.json
 ```
 
-The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. 
+The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. `ready.json` will also show what may be causing the issue.
 
 For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
 
