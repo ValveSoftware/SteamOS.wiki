@@ -60,7 +60,7 @@ For further reading, please see [this entry](https://github.com/ProfessorKaos64/
 
 ## The "Restart to update SteamOS" flag won't go away!
 
-_Do not anything in this section if you have not carefully read through the previous "Debugging SteamOS upgrade issues" entry!_
+_Do not anything in this section if you have not carefully read through the previous "Debugging SteamOS upgrade issues" entry! This is a last resort and should only be done if you are ensure your system is fully up to date and has been restarted at least once or twice_. 
 
 This generally occurs after some of kind of disconnect between manually resolving upgrade issues, and what Steam is aware of. This flag is determined by this line of code in `/usr/bin/steamos-update`:
 
@@ -90,10 +90,9 @@ If a package sticks here, it is advised to:
 3. `sudo reboot`
 4. After reboot, install the package again, and check for SteamOS updates / Troubleshoot upgrade problems (above).
 
-So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. For more information, please the wiki page [update-notifications](https://github.com/ValveSoftware/SteamOS/wiki/Update-Notifications)
+So, if Steam is running and `/var/run/reboot-required` exists, a Steam UI flag is displayed. This should be gone after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. As noted above `ready.json` may hold some information important for debugging as well.
 
-_This is a last resort and should only be done if you are ensure your system is fully up to date and has been restarted at least once or twice_. 
-
+For more information, please the wiki page [update-notifications](https://github.com/ValveSoftware/SteamOS/wiki/Update-Notifications)
 
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
 
