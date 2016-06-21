@@ -6,13 +6,7 @@ Information regarding update notifications on SteamOS
 
 `update-notifier-common` wasbeen removed in Debian Jessie. `unattended-upgrades` now includes a simple script `/etc/kernel/postinst.d/unattended-upgrades` which touches the file. `reboot-notifier` is another small package which is compatible with the format of update-notifier-common. SteamOS makes use of `unattended-upgrades`.
 
-Contents of `/etc/kernel/postinst.d/unattended-upgrades`
-
-```
-if [ -d /var/run ]; then
- touch /var/run/reboot/required/
-fi
-```
+Most of this handling is dictated in [unattended-upgrade](https://github.com/Jimdo/unattended-upgrades/blob/master/unattended-upgrade) itself.
 
 # The "Restart to update SteamOS" flag won't go away!
 
