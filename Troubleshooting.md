@@ -70,6 +70,14 @@ _This is a last resort and should only be done if you are ensure your system is 
 
 If you want to see which packages triggered this, you can have a look at the contents of the `/var/run/reboot-required.pkgs` file. It's up to the application to remove those temporary files in `/var/run` upon receiving a stop signal (SIGHUP, SIGKILL, SIGABRT, etc).This is part of the [FHS standard](http://refspecs.linuxfoundation.org/FHS_2.3/fhs-2.3.html#VARRUNRUNTIMEVARIABLEDATA). Of course this is only a guideline rather than a requirement, and some poorly written apps don't even bother cleaning up their garbage, so to speak. `/var/run/reboot-required.pkgs` is managed by a program named update-notifier-common so the program authors hopefully are managing that file appropriately, if not, the reboot-required file will need removed.
 
+To see which packages this are on your system.
+```
+grep -l notify-reboot-required /var/lib/dpkg/info/*.postinst
+```
+
+If that is present, it means that the package maintainer thinks a reboot is required to complete the update.
+It usually doesn't mean you have to reboot immediately but you are likely still affected by the bug that caused the update until you reboot.
+
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
 
 If you still have trouble with this, make sure you correct your locales. You can perform the "fix" in UXTerm. You'll  find this under /usr/share/applications. Browse to this with the file folder browser, starting with "computer" for / (root). You could also switch to a different TTY line if you know how to.
