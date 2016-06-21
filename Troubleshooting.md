@@ -62,13 +62,10 @@ This generally occurs after some of kind of disconnect between manually resolvin
 if [ -f /var/run/reboot-required ] && [ "`pidof -s steam`" != '' ] ; then
 ```
 
-So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. 
+So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. For more information, please the wiki page [update-notifications](https://github.com/ValveSoftware/SteamOS/wiki/Update-Notifications)
 
 _This is a last resort and should only be done if you are ensure your system is fully up to date and has been restarted at least once or twice_. 
 
-**More information:**
-
-If you want to see which packages triggered this, you can have a look at the contents of the `/var/run/reboot-required.pkgs` file. It's up to the application to remove those temporary files in `/var/run` upon receiving a stop signal (SIGHUP, SIGKILL, SIGABRT, etc).This is part of the [FHS standard](http://refspecs.linuxfoundation.org/FHS_2.3/fhs-2.3.html#VARRUNRUNTIMEVARIABLEDATA). Of course this is only a guideline rather than a requirement, and some poorly written apps don't even bother cleaning up their garbage, so to speak. `/var/run/reboot-required.pkgs` is managed by a program named update-notifier-common so the program authors hopefully are managing that file appropriately, if not, the reboot-required file will need removed.
 
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
 
