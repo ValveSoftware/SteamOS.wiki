@@ -19,3 +19,7 @@ if [ -f /var/run/reboot-required ] && [ "`pidof -s steam`" != '' ] ; then
 ```
 
 So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot.
+
+# See also
+
+* [Unattended upgrades](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades)
