@@ -64,9 +64,10 @@ if [ -f /var/run/reboot-required ] && [ "`pidof -s steam`" != '' ] ; then
 
 So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. 
 
-_This is a last resort and should only be done if you are ensure your system is fully up to date and has been restarted at least once or twice_
+_This is a last resort and should only be done if you are ensure your system is fully up to date and has been restarted at least once or twice_. If you want to see which packages triggered this, you can have a look at the contents of the `/var/run/reboot-required.pkgs` file.
 
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
+
 If you still have trouble with this, make sure you correct your locales. You can perform the "fix" in UXTerm. You'll  find this under /usr/share/applications. Browse to this with the file folder browser, starting with "computer" for / (root). You could also switch to a different TTY line if you know how to.
 
 ```
