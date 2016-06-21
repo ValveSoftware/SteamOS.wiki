@@ -48,6 +48,8 @@ unattended-upgrades-dpkg.log  unattended-upgrades-shutdown.log
 unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 
 # Also check the contents of
+
+```
 /run/unattended-upgrades/ready.json
 ```
 
@@ -64,6 +66,28 @@ This generally occurs after some of kind of disconnect between manually resolvin
 ```
 if [ -f /var/run/reboot-required ] && [ "`pidof -s steam`" != '' ] ; then
 ```
+
+Also, check the contents of `/run/unattended-upgrades/ready.json`:
+
+```
+{
+  "autoremovals": [],
+  "blacklisted": [],
+  "kept_back": [],
+  "to_install": {},
+  "to_upgrade": {
+    "libxapian22": "1.2.19-1+deb8u1"
+  },
+  "whitelisted": []
+}
+```
+
+If a package sticks here, it is advised to:
+
+1. Remove the offending package, if removal is non-destructive to system packages (use your best judgement here).
+2. Run `sudo apt-get update`
+3. `sudo reboot`
+4. After reboot, install the package again, and check for SteamOS updates / Troubleshoot upgrade problems (above).
 
 So, if Steam is running and that file exists, a Steam UI flag is displayed. `/var/run/reboot-required` should be deleted after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. For more information, please the wiki page [update-notifications](https://github.com/ValveSoftware/SteamOS/wiki/Update-Notifications)
 
