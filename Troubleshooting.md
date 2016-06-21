@@ -46,6 +46,7 @@ Take note of these logs below:
 # /var/log/unattended-upgrades/
 unattended-upgrades-dpkg.log  unattended-upgrades-shutdown.log
 unattended-upgrades.log       unattended-upgrades-shutdown-output.log
+```
 
 # Also check the contents of
 
