@@ -7,7 +7,8 @@
 - [Vendor-specific utilities](#vendor-specific-utilities)
 - [Where drivers are sourced from](#where-drivers-are-sourced-from)
 - [Changing the targeted display driver](#changing-the-targeted-display-driver)
-- [Runing Mesa drivers instead of fglrx](#runing-mesa-drivers-instead-of-fglrx)
+- [Running Mesa drivers instead of fglrx](#runing-mesa-drivers-instead-of-fglrx)
+- [GPU Passthrough](#gpu-passthrough)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -69,7 +70,7 @@ You will see here how drivers are processed, and how services are handled.
 
 The complete raw text of this file (as of 20160601) can be found in [this GitHub Gist](https://gist.github.com/ProfessorKaos64/cf7fa5e2cf510540e29760b79c167052).
 
-# Runing Mesa drivers instead of fglrx
+# Running Mesa drivers instead of fglrx
 
 If you do not have a recent AMD GPU (e.g. "Bonaire" GPU), or wish to use the mesa drivers, you will need to comment either of these lines (depending on that fact). I highly suggest commenting out the line if you wish to change it later.
 
@@ -84,3 +85,16 @@ AMDGPU_PRO_SUPPORT_CARDS="Bonaire"
 ```
 
 It is more than likely you will have to reboot twice.
+
+# GPU Passthrough
+
+The following sections detail some helpful tips for working with GPU passthrough. Once verified, feel free to amend or add notes.
+
+## ESXi 6.0
+
+In order to make use of ESXi passthrough, you'll need to to disable graphics auto-switching in`/etc/init.d/update-graphics`, by renaming or altering what graphics driver is picked up (depending on what card you have/want to use). There is an ESXi variable for disabling built-in VMware SVGA adapter:
+
+* vSphere Client select VM with gpu passthrough enabled
+* Edit Settings --> Options Tab --> Drop down to 'General' under Advanced' --> select 'Configuration Parameters' --> Set 'svga.present' to 'FALSE'
+
+NOTE: Most of this information was derived from [this Reddit post](https://www.reddit.com/r/SteamOS/comments/4pwjuj/esxi_60_steamos_radeon_gpu_passthrough/).
