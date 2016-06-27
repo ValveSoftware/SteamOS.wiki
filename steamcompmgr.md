@@ -44,7 +44,9 @@ LWN's [article](https://lwn.net/Articles/611969/) sums this up pretty well:
 SteamOS BPM handles sizing via a "scaling" adjustment in the system settings > display area. Resolutions above 1080p seem to be downsized to 1080p @ 16:9 aspect. This means, 16:10 aspects may look strange.
 
 # Additional Media / Resources
+
 * [SteamOS and Debian at DebConf](https://www.youtube.com/watch?feature=player_detailpage&v=gWaG9hOvNn0)
+* [Available source code](http://repo.steamstatic.com/steamos/pool/main/s/steamos-compositor/)
 
 # References
 1. <a name="cite1"></a>[X and SteamOS (LWN)](https://lwn.net/Articles/611969/)
