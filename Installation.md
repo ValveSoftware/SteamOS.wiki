@@ -8,6 +8,7 @@
 
 # Wiki Guides
 * [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Standard-Installation) - Standard installation
+* [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Expert-Installation) - Expert installation (coming soon!)
 * [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VMware) - VMware installation
 * [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VirtualBox) - VirtualBox installation
 
