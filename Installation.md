@@ -7,7 +7,7 @@
 * [[SteamOS] Installation on VMware Workstation](http://steamcommunity.com/sharedfiles/filedetails/?id=419422190)
 
 # Wiki Guides
-* [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-Standard) - Standard installation
+* [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Standard-Installation) - Standard installation
 * [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VMware) - VMware installation
 * [GitHub Wiki documentation](https://github.com/ValveSoftware/SteamOS/wiki/Installation-VirtualBox) - VirtualBox installation
 
