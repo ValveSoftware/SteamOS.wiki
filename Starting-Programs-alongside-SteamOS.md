@@ -44,5 +44,5 @@ my_script.sh &
 steamcompmgr &
 ```
 
-Again, this is not guaranteed to work.
+Modify the line above `steamcompmgr &` to include your desired program. Again, this is not guaranteed to work.
 
