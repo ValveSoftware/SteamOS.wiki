@@ -184,6 +184,8 @@ If Steam fails to start or you're stuck on the repairing SteamOS screen and it d
 
 To restore SteamOS you'll have to get into the boot menu by spamming either the start button on the Steam controller or the Esc button on your keyboard just after powering it on. Once in the boot menu select the "Restore System Partition" option. The restore process can take a while to finish depending on the speed of your disk, after it is complete the system will automatically reboot back into SteamOS. 
 
+Also see: Restoring SteamOS over at the SteamOS [support page](https://support.steampowered.com/kb_cat.php?id=102)
+
 # Game Issues
 ***
 ## Game Freezes
