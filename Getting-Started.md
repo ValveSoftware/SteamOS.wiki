@@ -67,7 +67,7 @@ Please be aware that your GPU must support at least OpenGL 2.1 for SteamOS. Stea
 
 |Vendor       | Driver        | Vulkan | stable ver.    | beta ver.    |Release notes                     |
 |-------------|---------------|--------|----------------|--------------|----------------------------------|
-| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
+| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes |  | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
 | AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 | 15.9|[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
 | Intel | intel + [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup> [\[2\]](#cite2)</sup><sup>[\[3\]](#cite3)</sup>  | No | 10.6.3 |10.6.3 |[link](http://www.mesa3d.org/) |
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |367.27 |[link](https://developer.nvidia.com/vulkan-driver) | \
@@ -133,6 +133,6 @@ See the [SteamOS installation HUB page](https://github.com/ValveSoftware/SteamOS
 ### References
 ***
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](http://store.steampowered.com/steamos/buildyourown)
-2. <a name="cite2"></a>[Mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics)) also harbors most of the available free and open-source graphics device drivers, which is a bit misleading, since the actual device drivers are located in the kernel, and the user-space part consists of some compiler software.
+2. <a name="cite2"></a>[Mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics)) also harbors most of the available free and open-source graphics device drivers, which is a bit misleading, since the actual device drivers are located in the kernel, and the user-space part consists of some compiler software. The mesa library is comprised of several packages. Checking the installed version of `libgl1-mesa-glx` for your current version should suffice. Otherwise, install `mesa-utils` and run `glxinfo | grep -i opengl`.
 3. <a name="cite3"></a> [Mesa-diverted](https://en.wikipedia.org/wiki/GLX) You may notice 'mesa-diverted' vs 'mesa'being listed above. Several [vendors](https://packages.debian.org/search?searchon=names&keywords=glx-alternative) provide access to GLX. "alternatives" are deployed to allow a switchable method to provide GLX extensions. These extensions are used by the Mesa stack, inside the X server, to render OpenGL commands. This allows Mesa to remain a vendor-neutral implementation of the OpenGL specification.
 4. <a name="cite4"></a> See this [Steam for Linux issues ticket](https://github.com/ValveSoftware/steam-for-linux/issues/3445)
