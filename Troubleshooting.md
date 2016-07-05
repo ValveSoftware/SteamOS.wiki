@@ -27,14 +27,15 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 
 ## Debugging SteamOS upgrade issues
 
-If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue.
+If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue. The commands below are a core subset of what is going on when you check for OS updates in SteamOS. See [`/usr/bin/steamos-update`](https://gist.github.com/ProfessorKaos64/814f3f661f2c1022b416ed6925aad6cc) for more.
 
 **Review the output from these commands**  
 
 * `apt-get -s install`
+* `apt-get -s update`
 * `apt-get -s dist-upgrade`
 
-These commands will simulate (`-s`) upgrades. `--dry-run` can be used in place of `-s`.
+These commands will simulate (`-s`) upgrades. `--dry-run` can be used in place of `-s`. If you then feel comfortable, remove the `-s` option to process each command.
 
 **Digging further down the rabbit hole**  
 
