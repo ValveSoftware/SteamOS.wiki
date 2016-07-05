@@ -11,6 +11,7 @@
   - [I can't install [PACKAGE_NAME] after using Debian repositories!](#i-cant-install-package_name-after-using-debian-repositories)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
+  - [Where are my game save files](#where-are-my-game-save-files)
   - [Upgrade Support](#upgrade-support)
 - [Steam Controller](#steam-controller)
   - [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)
@@ -80,6 +81,34 @@ Please reference this [Reddit post](https://www.reddit.com/r/pcmasterrace/commen
 
 ## What multimedia services work in the Steam Browser?
 Please the [Multimedia services](Multimedia-Services) wiki page.
+
+## Where are my game save files?
+
+
+As for saves, some games store them in userdata:
+
+```
+ls /home/steam/.local/share/Steam/userdata/[USER_PROFILE_NUMBERS]/
+200510  214560  225140  250900  274190  323580  371420  550
+```
+
+Saves may also be found in the game directory itself:
+
+```
+ls /home/steam/.local/share/Steam/steamapps/common/Super\ Meat\ Boy
+amd64          Levels                  README-linux.txt  supermeatboy.png
+buttonmap.cfg  locdb.txt               resources         UserData
+gameaudio.dat  mariadb-mac-patch.diff  steam_appid.txt   x86
+gamedata.dat   README-licenses.txt     SuperMeatBoy
+```
+
+**Can I manually backup these saves?**
+
+Even as a desktop user, yoou have read access to the files, just not rw/rwx. You should be able to copy/backup saves, if you wish to.
+
+```
+-rwxr-xr-x  1 steam steam       565 Feb  6 13:12 SuperMeatBoy
+````
 
 ## Upgrade Support
 
