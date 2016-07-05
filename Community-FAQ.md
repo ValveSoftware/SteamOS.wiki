@@ -46,10 +46,13 @@ For modification (at your own risk) of the BPM/Steamcompmgr resolution (possibly
 
 ## How do I know what version of Steam/SteamOS I am on?
 
-You can check this by going to to Settings > System (Useful for reporting issues here). If you are unable to access SteamOS, due to any issue, you can boot into recovery mode and check the output of:
+You can check this by going to to Settings > System (Useful for reporting issues here). If you are unable to access SteamOS, due to any issue, you can boot into recovery mode and check the output of the below set of commands. Disregard `#` comment blocks.
 
 ```
+# Show general OS information
 lsb_release -a
+# Show specific SteamOS version information
+dpkg-query -W steamos-updatelevel
 ```
 
 ## Hybrid graphics known issues
