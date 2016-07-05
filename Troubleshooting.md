@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [General SteamOS Issues](#general-steamos-issues)
+  - [Common Installation Issues](#common-installation-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [The "Restart to update SteamOS" flag won't go away](#the-restart-to-update-steamos-flag-wont-go-away)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
@@ -24,6 +25,11 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 
 # General SteamOS Issues
 ***
+
+## Common Installation Issues
+
+* Message: "Failure trying to run: chroot /target dpkg --force-overwrite --force-confold --skip-same-version --install /var/cache/apt/archives/nvidia-legacy-check_$VERSION"
+* Translation: Your video card is either too old, or unsupported for the mentioned driver version. See "[Getting Started - GPU](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started#gpu)"
 
 ## Debugging SteamOS upgrade issues
 
