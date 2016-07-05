@@ -65,12 +65,12 @@ so it should not be the single source of truth. It may also be prudent to check 
 
 Please be aware that your GPU must support at least OpenGL 2.1 for SteamOS. Steam needs at least OpenGL 2.1 to render properly so that makes the Intel hardware support GMA 3000 (Gen 4) to Broadwell (Gen 8). Skylake (Gen 9) needs a newer version of mesa than is shipped in SteamOS as of this writing (see below). You can reference a chart of Intel generations on [wikipedia](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units).<sup> [\[4\]](#cite4)</sup> If your graphics card is not supported, SteamOS will attempt to use [mesa](http://www.mesa3d.org/) to provide [GLX](https://en.wikipedia.org/wiki/GLX) extensions.
 
-|Manufacturer | Driver        | Vulkan | Latest version | Release notes                                     |
-|-------------|---------------|--------|----------------|---------------------------------------------------|
-| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
-| AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
-| Intel | intel + [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup> [\[2\]](#cite2)</sup><sup>[\[3\]](#cite3)</sup>  | No | 10.6.3 |[link](http://www.mesa3d.org/) |
-| Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |[link](https://developer.nvidia.com/vulkan-driver) | \
+|Vendor       | Driver        | Vulkan | stable ver.    | beta ver.    |Release notes                     |
+|-------------|---------------|--------|----------------|--------------|----------------------------------|
+| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 | 16.30.1 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
+| AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 | 15.9|[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
+| Intel | intel + [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup> [\[2\]](#cite2)</sup><sup>[\[3\]](#cite3)</sup>  | No | 10.6.3 |10.6.3 |[link](http://www.mesa3d.org/) |
+| Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 355.00.28 |367.27 |[link](https://developer.nvidia.com/vulkan-driver) | \
 
 \* _More in-depth information can be found in the [Working with display drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers#checking-your-currently-loaded-driver) wiki page_.
 
