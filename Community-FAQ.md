@@ -6,6 +6,7 @@
 - [SteamOS](#steamos)
   - [Can I install Steam OS on the same drive as My Windows OS without formatting it?](#can-i-install-steam-os-on-the-same-drive-as-my-windows-os-without-formatting-it)
   - [Display / Resolution / Refresh rate issues around Desktop Mode, BPM, and games](#display--resolution--refresh-rate-issues-around-desktop-mode-bpm-and-games)
+  - [How do I know what version of Steam/SteamOS I am on?](#how-do-i-know-what-version-of-steamsteamos-i-am-on)
   - [Hybrid graphics known issues](#hybrid-graphics-known-issues)
   - [I can't install [PACKAGE_NAME] after using Debian repositories!](#i-cant-install-package_name-after-using-debian-repositories)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
@@ -42,6 +43,14 @@ Go to stephensonsrocket.horse, watch the video tutorials, it covers the whole th
 Please see the wiki article on [steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr), the dedicated compositor which handles the default session (steamos-session) on initial startup of your machine.
 
 For modification (at your own risk) of the BPM/Steamcompmgr resolution (possibly allowing resolutions above 1080p), please see the [Custom Resolutions And Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates) how-to page. Valve, nor the author of this section is responsible for damage to your system.
+
+## How do I know what version of Steam/SteamOS I am on?
+
+You can check this by going to to Settings > System (Useful for reporting issues here). If you are unable to access SteamOS, due to any issue, you can boot into recovery mode and check the output of:
+
+```
+lsb_release -a
+```
 
 ## Hybrid graphics known issues
 The initial splash screen is black on hybrid graphics (both NVIDIA and Intel graphics) systems and the second boot of the installation process. Leave it alone and installation will continue normally
