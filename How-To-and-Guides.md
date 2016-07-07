@@ -18,6 +18,7 @@ List of useful How-To information and help for SteamOS
 * [Fixing SteamOS Desktop Font Scaling](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Fixing-SteamOS-Desktop-Font-Scaling)
 * [How do I mount a Samba share to SteamOS?](https://github.com/ValveSoftware/SteamOS/wiki/Samba-Shares)
 * [How can I launch a script before a game?](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Game-Scripts)
+* [How to SSH into your SteamOS machine](https://github.com/ValveSoftware/SteamOS/wiki/How-to:-SSH-into-SteamOS)
 * [Modifying the default grub menu behavior](https://github.com/ValveSoftware/SteamOS/wiki/Modifying-the-default-grub-menu-behavior)
 * [Opting into SteamOS-Beta](https://github.com/ValveSoftware/SteamOS/wiki/Opting-into-SteamOS-Beta)
 * [Setting the "desktop" and "steam" user passwords](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords)
