@@ -47,6 +47,7 @@ SteamOS BPM handles sizing via a "scaling" adjustment in the system settings > d
 
 * [SteamOS and Debian at DebConf](https://www.youtube.com/watch?feature=player_detailpage&v=gWaG9hOvNn0)
 * [Available source code](http://repo.steamstatic.com/steamos/pool/main/s/steamos-compositor/)
+* [Compositing window managers](https://en.wikipedia.org/wiki/Compositing_window_manager)
 
 # References
 1. <a name="cite1"></a>[X and SteamOS (LWN)](https://lwn.net/Articles/611969/)
