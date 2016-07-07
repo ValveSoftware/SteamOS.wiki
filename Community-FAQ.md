@@ -92,7 +92,11 @@ ls /home/steam/.local/share/Steam/userdata/[USER_PROFILE_NUMBERS]/
 200510  214560  225140  250900  274190  323580  371420  550
 ```
 
-The numbers listed above (e.g. 200510) indicate the Steam APP ID. You can find these corresponding games on http://steamdb.info.
+The numbers listed above (e.g. 200510) indicate the Steam APP ID. You can find these corresponding games on http://steamdb.info. For instance:
+
+|-------|---------------|---------------------|----------------|
+|APPID	|APP TYPE	|NAME	              |LAST UPDATED    |
+|200510	|Game	        |XCOM: Enemy Unknown  |22 days ago     |
 
 Saves may also be found in the game directory itself:
 
