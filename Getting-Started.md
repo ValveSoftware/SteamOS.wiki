@@ -58,6 +58,10 @@ You can technically specify as low as a 40 GB hard drive (despite the 200 GB min
 
 In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
 
+**Regarding USB drives as install targets**:
+
+USB drives as install targets are _not supported_. The installer is hardcoded to ignore USB drives as install targets, This is to avoid situations where some motherboards might present USB drvices in the wrong order, causing the installer to try and install over itself (i.e. if the installer is sda, and it tries to install to sda as a target).
+
 ## GPU
 
 Experiences with older or non-supported GPUs may vary. It is best to compare the latest version of the chipset manufacturers driver available, to the details page of your manufacturer's driver. The list below is updated voluntarily,
