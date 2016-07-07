@@ -84,8 +84,7 @@ Please the [Multimedia services](Multimedia-Services) wiki page.
 
 ## Where are my game save files?
 
-
-As for saves, some games store them in userdata:
+As for saves, some games store them in userdata (as seen below). Be aware, game saves and data located in this manner are _not_ generally backed up. Therefore, if you format your SteamOS machine, or move them, the game will typically not show the save files you had in progress anymore. 
 
 ```
 ls /home/steam/.local/share/Steam/userdata/[USER_PROFILE_NUMBERS]/
@@ -107,6 +106,8 @@ buttonmap.cfg  locdb.txt               resources         UserData
 gameaudio.dat  mariadb-mac-patch.diff  steam_appid.txt   x86
 gamedata.dat   README-licenses.txt     SuperMeatBoy
 ```
+
+These types of save files are not always backed up. _Do not assume_ game saves are being automatically backed up, if Steam cloud service is enabled for a game. 
 
 **Can I manually backup these saves?**
 
