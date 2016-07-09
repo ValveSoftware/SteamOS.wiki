@@ -91,6 +91,7 @@ steamos-updatelevel:
  *** 1:2.70 0
         150 http://repo.steampowered.com/steamos/ brewmaster/main amd64 Packages
         100 /var/lib/dpkg/status
+```
 
 ## The "Restart to update SteamOS" flag won't go away!
 
