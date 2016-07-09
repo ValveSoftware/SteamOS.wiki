@@ -6,6 +6,7 @@
 - [General SteamOS Issues](#general-steamos-issues)
   - [Common Installation Issues](#common-installation-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
+  - [I saw an announcement for an OS update, why don't I have it?](#i-saw-an-announcement-for-an-os-update-why-dont-i-have-it)
   - [The "Restart to update SteamOS" flag won't go away](#the-restart-to-update-steamos-flag-wont-go-away)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
@@ -63,6 +64,33 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. `ready.json` will also show what may be causing the issue.
 
 For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
+
+## I saw an announcement for an OS update, why don't I have it?
+
+SteamOS update levels depend on 2 things roughly:
+
+1. If you have `steamos-beta-repo` installed or not (optional)
+2. The current version of `steamos-updatelvel`
+
+You can see that here:
+```
+desktop@steamos:~$ dpkg-query -W steamos-beta-repo
+steamos-beta-repo       2.0+bsos1
+```
+
+As you can see below, my update level should be 2.84, the upgrade just hasn't been done on the target machine yet. In this example, those not in the OS beta channel should still be at 2.70. There is a client beta opt-in and OS-beta opt in. Unless you have a good reason to be in the OS beta, it is suggested to be patient (or if you like being a tester of sorts, have at it).
+
+```
+desktop@steamos:~$ apt-cache policy steamos-updatelevel
+steamos-updatelevel:
+  Installed: 1:2.70
+  Candidate: 1:2.84
+  Version table:
+     1:2.84 0
+        500 http://repo.steampowered.com/steamos/ brewmaster_beta/main amd64 Packages
+ *** 1:2.70 0
+        150 http://repo.steampowered.com/steamos/ brewmaster/main amd64 Packages
+        100 /var/lib/dpkg/status
 
 ## The "Restart to update SteamOS" flag won't go away!
 
