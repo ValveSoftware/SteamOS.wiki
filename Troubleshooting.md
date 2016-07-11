@@ -172,7 +172,7 @@ Now when you launch the desktop, it should work like expected.
 
 ## The steamos-autorepair process
 
-A full explanation of the steamos-autorepair script can be found at the [SteamOS Auto-repair](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-Auto-repair) wiki page.
+A full explanation of the steamos-autorepair script can be found at the [SteamOS auto-repair process](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-auto-repair-process) wiki page.
 
 ## The date / time is not right
 
