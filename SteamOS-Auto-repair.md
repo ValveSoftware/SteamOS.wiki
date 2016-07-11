@@ -2,6 +2,8 @@
 
 If these system has too much trouble starting, or experiences abrupt shutdowns, this script will likely fire off upon starting your system. If the greeter (lightdm) or a service fails to start, this script is invoked. This script also will attempt to rebuild dkms modules (such as nvidia drivers). 
 
+Script output updated:  20160711
+
 # What triggers this
 
 The SteamOS recovery process involes 3 key files (that is known at the moment):
@@ -22,7 +24,7 @@ Type=oneshot
 
 ## /lib/systemd/system/lightdm.service.d/steamos-autorecover.conf
 
-This is what triggers the unit file
+This is what triggers the unit file. If the lightdm service fails, this unit will fail.
 
 ```
 [Unit]
