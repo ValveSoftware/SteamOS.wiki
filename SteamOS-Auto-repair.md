@@ -16,9 +16,18 @@ Script outputs updated:  20160711
 The SteamOS recovery process involes 3 key files (that is known at the moment):
 
 
+## /lib/systemd/system/lightdm.service.d/steamos-autorecover.conf
+
+This is what triggers the unit file. If the lightdm service fails, this conf file indicates to fail the `steamos-autorepair` service.
+
+```
+[Unit]
+OnFailure=steamos-autorepair.service
+```
+
 ## steamos-autorepair.service
 
-This is the static systemd unit file
+This is the static systemd unit file. After the above lightdm conf file fails this service, `/usr/bin/steamos-autorepair.sh` is initiated.
 
 ```
 [Unit]
@@ -29,18 +38,9 @@ ExecStart=/usr/bin/steamos-autorepair.sh
 Type=oneshot
 ```
 
-## /lib/systemd/system/lightdm.service.d/steamos-autorecover.conf
-
-This is what triggers the unit file. If the lightdm service fails, this unit will fail.
-
-```
-[Unit]
-OnFailure=steamos-autorepair.service
-```
-
 ## /usr/bin/steamos-autorepair
 
-This is the repair process itself
+This is the repair process itself.
 
 ```
 #!/bin/bash
