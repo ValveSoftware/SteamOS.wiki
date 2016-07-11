@@ -1,8 +1,15 @@
 # About 
 
-If these system has too much trouble starting, or experiences abrupt shutdowns, this script will likely fire off upon starting your system. If the greeter (lightdm) or a service fails to start, this script is invoked. This script also will attempt to rebuild dkms modules (such as nvidia drivers). 
+If these system has too much trouble starting, or experiences abrupt shutdowns, this script will likely fire off upon starting your system. If the greeter (lightdm) or a service fails to start, the `steamos-autorepair` script is invoked. 
 
-Script output updated:  20160711
+The main autorepair script attempts to:
+
+* Fix [dpkg](http://linux.die.net/man/1/dpkg) configurations that may be broken/unfinished
+* Fix unfinished/broken packages with `apt-get -f -y install`
+* Update [Plymouth](https://wiki.debian.org/plymouth) (Graphical GUI during boot)
+* rebuild dkms modules (such as nvidia drivers). 
+
+Script outputs updated:  20160711
 
 # What triggers this
 
