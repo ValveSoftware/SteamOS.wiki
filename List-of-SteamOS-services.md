@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About is a list of SteamOS services, as of 20160711.](#about-is-a-list-of-steamos-services-as-of-20160711)
+- [Services](#services)
+- [Unit files enabled or disabled](#unit-files-enabled-or-disabled)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About is a list of SteamOS services, as of 20160711.
 
 # Services
