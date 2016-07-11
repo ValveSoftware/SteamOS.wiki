@@ -11,6 +11,7 @@
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
   - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
   - [Switching to desktop mode leaves monitor/TV with no signal](#switching-to-desktop-mode-leaves-monitortv-with-no-signal)
+  - [The steamos-autorepair process](#the-steamos-autorepair-process)
   - [The date/time is not right](#the-date--time-is-not-right)
 - [Steam Issues](#steam-issues)
   - [Steam Freezes](#steam-freezes)
@@ -168,6 +169,10 @@ Name=sethdmode
 - Press Ctrl+Alt+F7 to return to Steam.
 
 Now when you launch the desktop, it should work like expected.
+
+## The steamos-autorepair process
+
+A full explanation of the steamos-autorepair script can be found at the [SteamOS Auto-repair](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-Auto-repair) wiki page.
 
 ## The date / time is not right
 
