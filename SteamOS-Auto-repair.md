@@ -4,12 +4,85 @@ If these system has too much trouble starting, or experiences abrupt shutdowns, 
 
 # What triggers this
 
+The SteamOS recovery process involes 3 key files (that is known at the moment):
+
+
+## steamos-autorepair.service
+
+This is the static systemd unit file
+
 ```
-steamos-autorepair.service                 static  
+[Unit]
+Description=SteamOS Autorepair
 
-/lib/systemd/system/lightdm/service.d/steamos-autorecover.conf
+[Service]
+ExecStart=/usr/bin/steamos-autorepair.sh
+Type=oneshot
 ```
 
-# The script itself
+## /lib/systemd/system/lightdm.service.d/steamos-autorecover.conf
 
-The current contents (as of 20160711), can be found in this [GitHub Gist](https://gist.github.com/ProfessorKaos64/4e53f81c82b69f5562eae510f65c85bc).
+This is what triggers the unit file
+
+```
+[Unit]
+OnFailure=steamos-autorepair.service
+```
+
+## /usr/bin/steamos-autorepair
+
+This is the repair process itself
+
+```
+#!/bin/bash
+
+# 10s is the time window where systemd stops trying to restart a service
+sleep 15
+
+# if lightdm is not running after 15s, it's not a random crash, but many
+# otherwise nothing to do, systemd will call us again if it crashes more
+if pidof -x lightdm > /dev/null
+then
+    exit 0
+fi
+
+# can't have this be a dependency of our unit or it'll trigger too early
+service plymouth-reboot start
+
+plymouth display-message --text="SteamOS is attempting to recover from a fatal error"
+plymouth system-update --progress=10
+dpkg --configure -a
+apt-get -f -y install
+plymouth system-update --progress=50
+
+#
+# force rebuild dkms modules
+#
+dkms_modules=`find /usr/src -maxdepth 2 -name dkms.conf`
+arr=($dkms_modules)
+let prog=50
+
+# compute how far to move the progress bar for each module
+let delta="50/${#arr[@]}"
+
+for i in $dkms_modules
+do
+  module_name=`grep ^PACKAGE_NAME $i | cut -d= -f2 | tr -d \"`
+  module_version=`grep ^PACKAGE_VERSION $i | cut -d= -f2 | tr -d \"`
+
+  dkms remove $module_name/$module_version --all
+  dkms build -m $module_name -v $module_version
+  dkms install -m $module_name -v $module_version
+  let prog="$prog + $delta"
+  plymouth system-update --progress=$prog
+done
+
+plymouth system-update --progress=100
+plymouth display-message --text="Recovery complete, restarting..."
+
+sleep 1
+
+reboot
+```
+
+
