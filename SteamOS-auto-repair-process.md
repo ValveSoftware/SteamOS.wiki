@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [What triggers this](#what-triggers-this)
+  - [/lib/systemd/system/lightdm.service.d/steamos-autorecover.conf](#libsystemdsystemlightdmservicedsteamos-autorecoverconf)
+  - [steamos-autorepair.service](#steamos-autorepairservice)
+  - [/usr/bin/steamos-autorepair](#usrbinsteamos-autorepair)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About 
 
 If thesystem has too much trouble starting, or experiences abrupt shutdowns, this script will likely fire off upon starting your system. Technically speaking, if the greeter (lightdm) or a service fails to start, the `steamos-autorepair` script is invoked via a systemd service. A list of services on SteamOS can be found [here](https://github.com/ValveSoftware/SteamOS/wiki/List-of-SteamOS-services).
