@@ -5,5 +5,3 @@ If these system has too much trouble starting, or experiences abrupt shutdowns, 
 # The script itself
 
 The current contents (as of 20160711), can be found in this [GitHub Gist](https://gist.github.com/ProfessorKaos64/4e53f81c82b69f5562eae510f65c85bc).
-
-It is possible to follow the output of this script from another TTY line (CTRL+ALT+F#), using `tail -f
