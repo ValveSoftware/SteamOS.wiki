@@ -62,7 +62,7 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 /run/unattended-upgrades/ready.json
 ```
 
-The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. `ready.json` will also show what may be causing the issue.
+The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. `ready.json` will also show what may be causing the issue. This file will show packages to install, upgrade, as well as those that are possibly being held back.
 
 For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
 
