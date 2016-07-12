@@ -12,7 +12,7 @@
 
 # About 
 
-If thesystem has too much trouble starting, or experiences abrupt shutdowns, this script will likely fire off upon starting your system. Technically speaking, if the greeter (lightdm) or a service fails to start, the `steamos-autorepair` script is invoked via a systemd service. A list of services on SteamOS can be found [here](https://github.com/ValveSoftware/SteamOS/wiki/List-of-SteamOS-services).
+If the system has too much trouble starting, or experiences abrupt shutdowns, this script will likely fire off upon starting your system. Technically speaking, if the greeter (lightdm) service fails to start, the `steamos-autorepair` script is invoked via a systemd service. A list of services on SteamOS can be found [here](https://github.com/ValveSoftware/SteamOS/wiki/List-of-SteamOS-services).
 
 The main autorepair script attempts to:
 
