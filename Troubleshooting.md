@@ -20,6 +20,8 @@
 - [Game Issues](#game-issues)
   - [Game Freezes](#game-freezes)
   - [Game Doesn't Launch](#game-doesnt-launch)
+- [Hardware Issues](#hardware-issues)
+  - [Closing laptop lid, causes SteamOS to suspend / sleep](closing-laptop-lid-causes-steamos-to-suspend--sleep)
 
 # About
 This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
@@ -256,3 +258,17 @@ If you choose to only paste a snippet on a forum, you will want to use [code] bl
 blah blah blah
 [/code]
 ```
+
+# Hardware Issues
+
+Below are some issues that folks may run into on their own hardware when using SteamOS.
+
+## Closing laptop lid, causes SteamOS to suspend / sleep
+
+Edit /etc/systemd/logind.conf and make sure you have the below set in the unit file:
+
+```
+HandleLidSwitch=ignore
+```
+
+Restart SteamOS to apply these changes.
