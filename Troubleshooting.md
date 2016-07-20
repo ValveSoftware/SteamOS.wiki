@@ -5,7 +5,7 @@
 - [About](#about)
 - [Owners of Steam Machines](#owners-of-steam-machines)
 - [What do do if you cannot start SteamOS](#what-to-do-if-you-cannot-start-steamos)
-- [Troubleshooting resources](#troubleshooting-resources]
+- [Troubleshooting resources](#troubleshooting-resources)
 - [General SteamOS Issues](#general-steamos-issues)
   - [Common Installation Issues](#common-installation-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
