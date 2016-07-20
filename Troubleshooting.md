@@ -40,6 +40,10 @@ If SteamOS fails to fully start, or enter the default Big Picture Mode home scre
 
 Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first available recovery mode listing near the top. Usually this is the 2nd option after that selection. After some time, the boot process will land you at a root prompt. Any commands you enter, should not have the `sudo` prefix. Please exercise caution.
 
+**Still stuck after reading through this wiki page?**
+
+If any of the below steps or logs proves too much, or the system is still unusable, you can also consider re-installing SteamOS. This should be considered a *last step*, unless you do not mind loosing any data. Not all games with Steam Cloud service store saves. You can retain the `/home` partition that stores user information by choosing the "Expert Install" of the [installation process](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
+
 # Troubleshooting resources
 
 * [Reviewing log information](https://github.com/ValveSoftware/SteamOS/wiki/Reviewing-log-information)
