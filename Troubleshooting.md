@@ -32,7 +32,7 @@ This page contains community-driven help for various SteamOS and Steam hardware 
 
 # Owners of Steam Machines
 
-Those who have purchased Steam Machines from the likes of Alienware, Syber, Zotact, and so on, don't forget you may still have a support agreement with them! It does not hurt, an it suggested you first try to reach out to your Vendor the machine was purchased from. Always seek officially sanctioned support if possible, before relying on community troubleshooting.
+Those who have purchased Steam Machines from the likes of Alienware, Syber, Zotac, and so on, don't forget you may still have a support agreement with them! It does not hurt, and it suggested, that you first try to reach out to your vendor the machine was purchased from. Always seek officially sanctioned support if possible, before relying on community troubleshooting.
 
 # What to do if you cannot start SteamOS
 
