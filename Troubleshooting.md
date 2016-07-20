@@ -3,6 +3,9 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
+- [Owners of Steam Machines](#owners-of-steam-machines)
+- [What do do if you cannot start SteamOS](#what-to-do-if-you-cannot-start-steamos)
+- [Troubleshooting resources](#troubleshooting-resources]
 - [General SteamOS Issues](#general-steamos-issues)
   - [Common Installation Issues](#common-installation-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
@@ -26,6 +29,21 @@
 # About
 This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
 ) community discussions (please note the subsections there) before checking this page.
+
+# Owners of Steam Machines
+
+Those who have purchased Steam Machines from the likes of Alienware, Syber, Zotact, and so on, don't forget you may still have a support agreement with them! It does not hurt, an it suggested you first try to reach out to your Vendor the machine was purchased from. Always seek officially sanctioned support if possible, before relying on community troubleshooting.
+
+# What to do if you cannot start SteamOS
+
+If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.
+
+Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first available recovery mode listing near the top. Usually this is the 2nd option after that selection. After some time, the boot process will land you at a root prompt. Any commands you enter, should not have the `sudo` prefix. Please exercise caution.
+
+# Troubleshooting resources
+
+* [Reviewing log information](https://github.com/ValveSoftware/SteamOS/wiki/Reviewing-log-information)
+* [Community-made diagnostic script](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/utilities/steamos-systeminfo-tool.sh)
 
 # General SteamOS Issues
 ***
