@@ -38,7 +38,16 @@ Those who have purchased Steam Machines from the likes of Alienware, Syber, Zota
 
 If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.
 
-Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first available recovery mode listing near the top. Usually this is the 2nd option after that selection. After some time, the boot process will land you at a root prompt. Any commands you enter, should not have the `sudo` prefix. Please exercise caution.
+Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first available recovery mode listing near the top. Usually this is the 2nd option after that selection. After some time, the boot process will land you at a root prompt. Any commands you enter, should not have the `sudo` prefix. Please exercise caution. 
+
+You will likely need a working network connection:
+
+```
+# List network devices
+ifconfig
+# Example, call DHCP to get an IP address on eth0 (wired connection)
+dhclient eth0
+```
 
 **Still stuck after reading through this wiki page?**
 
