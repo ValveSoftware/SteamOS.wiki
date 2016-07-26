@@ -56,7 +56,14 @@ While the Steam Link will use an ARM processor, the DIY-approach with the SteamO
 
 You can technically specify as low as a 40 GB hard drive (despite the 200 GB minimum noted above), of which less than 10 GB will be made available as space for games. There should be no impact to the ability to update/upgrade SteamOS with a drive this small, but such a small drive will limit your options for modern games, which can be over 50 GB each. For this reason alone, it is recommended to follow the 200 GB requirement.
 
-In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive.
+In the realm of speed, an SSD drive will greatly help your gaming experience, but is not required. SSHD (SSD hybrid drives) are another option that can give you a boost over a traditional fully-mechanical drive. 
+
+The default partitioning scheme is as follows:
+
+* 10 Gb - root
+* 10 Gb - partition for the backup partition of root
+* 10 Gb - swap
+* nn Gb - home, taking up the rest rest of your drive's available space
 
 **Regarding USB drives as install targets**:
 
