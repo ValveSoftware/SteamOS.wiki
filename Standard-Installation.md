@@ -15,3 +15,7 @@ This particular guide is meant only for the Automatic/Standard Installation
 4. Once SteamOS reboots, it will prepare your graphics drivers and enter desktop mode to update Steam
 5. At this point, if a network connection is present, Steam will update itself. If you do not have a connection to the internet, you will be prompted to configure one.
 6. After Steam updates, the system will restart into the typical SteamOS user experience (steamos-session).
+
+# Issues ?
+
+See: [Troubleshooting](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting)
