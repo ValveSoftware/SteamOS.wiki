@@ -36,6 +36,8 @@ Those who have purchased Steam Machines from the likes of Alienware, Syber, Zota
 
 # What to do if you cannot start SteamOS
 
+**Recovery Mode**
+
 If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.
 
 Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first available recovery mode listing near the top. Usually this is the 2nd option after that selection. After some time, the boot process will land you at a root prompt. Any commands you enter, should not have the `sudo` prefix. Please exercise caution. 
@@ -48,6 +50,10 @@ ifconfig
 # Example, call DHCP to get an IP address on eth0 (wired connection)
 dhclient eth0
 ```
+
+**Temporarily disabling Auto-login**
+
+Boot again into recovery mode. Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. Once you login to the desktop (preferably as user "steam"). Start 'steam' from a terminal window.
 
 **Still stuck after reading through this wiki page?**
 
