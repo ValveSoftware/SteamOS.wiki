@@ -8,7 +8,6 @@
 - [Examples](#examples)
 - [How-To List](#how-to-list)
 - [Reference issues tickets](#reference-issues-tickets)
-- [Issues](#issues)
 - [Troubleshooting](#troubleshooting)
  - [The game does not open](#the-game-does-not-open)
 
@@ -92,10 +91,6 @@ MimeType=x-scheme-handler/steam;
 # Reference issues tickets
 * [#424](https://github.com/ValveSoftware/SteamOS/issues/424)
 * [#148](https://github.com/ValveSoftware/SteamOS/issues/148)
-
-# Issues
-
-If you have a case where you are not seeing this behavior or you think this behavior needs to change, please open an  [issue](https://github.com/ValveSoftware/SteamOS/issues) ticket with all the details. (including the .desktop file)
 
 # Troubleshooting
 
