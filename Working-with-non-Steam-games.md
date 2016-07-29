@@ -9,6 +9,8 @@
 - [How-To List](#how-to-list)
 - [Reference issues tickets](#reference-issues-tickets)
 - [Issues](#issues)
+- [Troubleshooting](#troubleshoting)
+ - [The game does not open](#the-game-does-not-open)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -95,3 +97,11 @@ MimeType=x-scheme-handler/steam;
 
 If you have a case where you are not seeing this behavior or you think this behavior needs to change, please open an  [issue](https://github.com/ValveSoftware/SteamOS/issues) ticket with all the details. (including the .desktop file)
 
+# Troubleshooting
+
+## The game does not open
+
+In this case, if you are certain you have everything you need, and all dependencies installed, check the following:
+
+* Via SSH, or on another TTY (CTRL+ALT+F1, for instance), run `tail -f /tmp/dumps/steam_stdout.txt` before launching the game and review the output
+* Check the permissions on the files you are attempting to access
