@@ -53,7 +53,11 @@ dhclient eth0
 
 **Temporarily disabling Auto-login**
 
-Boot again into recovery mode. Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. Once you login to the desktop (preferably as user "steam"). Start 'steam' from a terminal window.
+Boot again into recovery mode. Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. 
+
+**Reset the Steam Client**
+
+Once you login to the desktop (preferably as user "steam"). Start 'steam' from a terminal window. If you login as user "desktop", you should be able to run `sudo -u steam steam` from a terminal window.
 
 **Still stuck after reading through this wiki page?**
 
