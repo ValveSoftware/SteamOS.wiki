@@ -111,7 +111,7 @@ These types of save files are not always backed up. _Do not assume_ game saves a
 
 **Can I manually backup these saves?**
 
-Even as a desktop user, yoou have read access to the files, just not rw/rwx. You should be able to copy/backup saves, if you wish to.
+Even as a desktop user, you have read access to the files, just not rw/rwx. You should be able to copy/backup saves, if you wish to.
 
 ```
 -rwxr-xr-x  1 steam steam       565 Feb  6 13:12 SuperMeatBoy
