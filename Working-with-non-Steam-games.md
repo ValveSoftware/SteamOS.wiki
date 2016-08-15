@@ -35,7 +35,7 @@ Also it needs to be an appropriate .desktop file. Please take special note of th
 * The Exec= line cannot have spaces
 * _Cannot_ have a configuration line of `NoDisplay=true`
 * _Cannot_ have a configuration line of `Categories=Settings`
-* _Requires_ the configuration file to have `Type=Applications`
+* _Requires_ the configuration file to have `Type=Application`
 
 # Workaround for games with several exec options
 
