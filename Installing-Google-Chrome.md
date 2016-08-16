@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Netflix / Google Chrome](#netflix--google-chrome)
+  - [Troubleshooting](#troubleshooting)
+  - [Accessing Chrome / Netflix / et. all from SteamOS BPM](#accessing-chrome--netflix--et-all-from-steamos-bpm)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Netflix / Google Chrome
 
 Now that Valve has added updated dependencies to the Alchemist repos all you need to get Netflix working is to install Google Chrome. Google Chrome now has all the dependencies and is allowed by Netflix to watch using HTML5. This will also allow you to watch a good number of protected content, such as Hulu. Amazon's video player is another matter. Your mileage may vary with that.

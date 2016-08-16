@@ -6,7 +6,7 @@
 - [About](#about)
 - [Backup your files](#backup-your-files)
 - [Default Grub, in it's original state](#default-grub-in-its-original-state)
-- [How-To](#how-to)
+- [How to](#how-to)
   - [Allowing the grub menu to idle](#allowing-the-grub-menu-to-idle)
 - [Updating the Grub menu](#updating-the-grub-menu)
 

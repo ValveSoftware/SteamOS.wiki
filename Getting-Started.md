@@ -9,7 +9,7 @@
   - [CPU](#cpu)
   - [Disk Drive](#disk-drive)
   - [GPU](#gpu)
-  - [Dual GPU configruations](#dual-gpu-configurations)
+  - [Dual GPU configurations](#dual-gpu-configurations)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
   - [Official sources and releases](#official-sources-and-releases)

@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [You will need](#you-will-need)
+- [Using the standard installation (zip archive)](#using-the-standard-installation-zip-archive)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## You will need
 
 * PC running OSX

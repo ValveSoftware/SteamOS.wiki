@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [How-To](#how-to)
+  - [How can I trick the Steam Linux client into thinking it's running on a 32-bit system?](#how-can-i-trick-the-steam-linux-client-into-thinking-its-running-on-a-32-bit-system)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 Community information regarding the Steam Link
 

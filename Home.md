@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Welcome to the SteamOS wiki!](#welcome-to-the-steamos-wiki)
+- [About SteamOS](#about-steamos)
+- [Picking the right Steam Machine](#picking-the-right-steam-machine)
+- [About this wiki](#about-this-wiki)
+- [Alternate community versions of SteamOS](#alternate-community-versions-of-steamos)
+- [Ready to begin?](#ready-to-begin)
+- [References](#references)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Welcome to the SteamOS wiki! 
 
 <p align=center><a href="https://youtu.be/vrEEKIinjvE"><img src="https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg" title="What is SteamOS? | The Linux Gamer" width=100%/></a></p>

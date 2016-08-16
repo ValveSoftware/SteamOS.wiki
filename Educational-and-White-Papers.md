@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [SteamOS](#steamos)
+- [Steam Hardware](#steam-hardware)
+- [GNU/Linux](#gnulinux)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # SteamOS
 
 * [List of SteamOS services](https://github.com/ValveSoftware/SteamOS/wiki/List-of-SteamOS-services)

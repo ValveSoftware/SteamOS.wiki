@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [steamos-session](#steamos-session)
+- [Starting a program alongside steamos-session](#starting-a-program-alongside-steamos-session)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 
 This section details how to attempt to start a program along side the normal user experience under steamcompmgr (the compositor) / SteamOS. When After the boot process, the session launches using the `/usr/bin/steamos-session` script, seen below.

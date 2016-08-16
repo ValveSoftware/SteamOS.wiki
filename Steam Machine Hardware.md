@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Hardware](#hardware)
+  - [Valve Steam Machine Information](#valve-steam-machine-information)
+  - [OEM Steam Machines](#oem-steam-machines)
+    - [Alienware Alpha](#alienware-alpha)
+  - [PC Components](#pc-components)
+    - [Motherboards](#motherboards)
+    - [Wireless and Ethernet Chipsets](#wireless-and-ethernet-chipsets)
+  - [Gamepads](#gamepads)
+    - [Works Out of the Box](#works-out-of-the-box)
+    - [Configuration Needed](#configuration-needed)
+  - [USB Headsets](#usb-headsets)
+  - [Cases](#cases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Hardware
 Known-working Hardware
 

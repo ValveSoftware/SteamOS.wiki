@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Manually Adding Software to Steam](#manually-adding-software-to-steam)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Manually Adding Software to Steam
 TODO: This isn't as easy as you'd think, here are the basic steps, more detail required:
 

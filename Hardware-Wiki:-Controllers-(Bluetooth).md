@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Full list of Controllers](#full-list-of-controllers)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [Back to parent page](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki)
 
 # Full list of Controllers

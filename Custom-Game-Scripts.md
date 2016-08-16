@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+  - [Launching a program or script before the game launches](#launching-a-program-or-script-before-the-game-launches)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 This page details various ways to work with scripts around Steam games under SteamOS.
 

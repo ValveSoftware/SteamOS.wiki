@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Services compatibility list](#services-compatibility-list)
+  - [SteamOS browser](#steamos-browser)
+  - [Accessible via application](#accessible-via-application)
+- [References](#references)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 This page serves as a legend to inform users which services work on SteamOS. Services are tested against the _SteamOS browser_ (not a desktop mode browser). If a native application is installable, it is noted.
 

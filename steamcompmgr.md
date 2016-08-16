@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Getting technical](#getting-technical)
+- [Display resolutions](#display-resolutions)
+- [So, what's really up with my game resolution?](#so-whats-really-up-with-my-game-resolution)
+- [Display sizing](#display-sizing)
+- [Additional Media / Resources](#additional-media--resources)
+- [References](#references)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 [steamcompmgr](https://lwn.net/Articles/611969/) is the dedicated SteamOS compositing and window manager for the default "steamos-session" Steam Machines / Steamboxes boot into. It talks to the X server, as does the Steam UI. It is the same compositor/session which handles launching your games. "Desktop mode," on the contrary, runs "gnome-session," the display session for the Gnome 3 environment, and is only conjuired upon exiting to the desktop. They are not one in the same. steamcompmgr runs as little as possible, keeping Steam, and by extension, the game itself, front and center.
 

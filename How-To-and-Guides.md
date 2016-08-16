@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Main documentation pages from Valve](#main-documentation-pages-from-valve)
+- [Hardware](#hardware)
+- [Software](#software)
+- [External games](#external-games)
+- [DIY Steam Machines](#diy-steam-machines)
+- [Video Tutorials](#video-tutorials)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 List of useful How-To information and help for SteamOS
 

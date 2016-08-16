@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [You will need](#you-will-need)
+- [Using the ISO (recommended)](#using-the-iso-recommended)
+- [Using the zip archive (not recommended, doesn't work with small disks and only supports UEFI)](#using-the-zip-archive-not-recommended-doesnt-work-with-small-disks-and-only-supports-uefi)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## You will need
 
 PC running Windows XP/Vista/7/8

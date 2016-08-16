@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Table of Contents](#table-of-contents)
+    - [SteamOS](#steamos)
+    - [Hardware](#hardware)
+    - [Documentation Portal](#documentation-portal)
+    - [Valve Resources](#valve-resources)
+    - [Community](#community)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Table of Contents
 <p align=center><a href="http://pipelight.net/cms/user-images/steamos-80x80.png"><img src="http://pipelight.net/cms/user-images/steamos-80x80.png" title="Home" width="50" height="50" /></p></a>
 ### SteamOS

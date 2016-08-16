@@ -9,7 +9,7 @@
 - [How-To List](#how-to-list)
 - [Reference issues tickets](#reference-issues-tickets)
 - [Troubleshooting](#troubleshooting)
- - [The game does not open](#the-game-does-not-open)
+  - [The game does not open](#the-game-does-not-open)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

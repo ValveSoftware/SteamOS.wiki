@@ -11,7 +11,7 @@
   - [I can't install [PACKAGE_NAME] after using Debian repositories!](#i-cant-install-package_name-after-using-debian-repositories)
   - [What SteamOS is and What it is not](#what-steamos-is-and-what-it-is-not)
   - [What multimedia services work in the Steam Browser?](#what-multimedia-services-work-in-the-steam-browser)
-  - [Where are my game save files](#where-are-my-game-save-files)
+  - [Where are my game save files?](#where-are-my-game-save-files)
   - [Upgrade Support](#upgrade-support)
 - [Steam Controller](#steam-controller)
   - [How do I know what all the buttons and functions do?](#how-do-i-know-what-all-the-buttons-and-functions-do)

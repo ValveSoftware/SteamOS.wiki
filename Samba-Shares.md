@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Required packages](#required-packages)
+- [Creating a username password file](#creating-a-username-password-file)
+- [Using Cifs](#using-cifs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 Mounting a samba share is immensely useful for adding files such as your music collection on another machine. This guide currently assumes you have a properly setup samba share on a remote machine, local LAN or remote.
 

@@ -7,8 +7,9 @@
 - [Vendor-specific utilities](#vendor-specific-utilities)
 - [Where drivers are sourced from](#where-drivers-are-sourced-from)
 - [Changing the targeted display driver](#changing-the-targeted-display-driver)
-- [Running Mesa drivers instead of fglrx](#runing-mesa-drivers-instead-of-fglrx)
+- [Running Mesa drivers instead of fglrx](#running-mesa-drivers-instead-of-fglrx)
 - [GPU Passthrough](#gpu-passthrough)
+  - [ESXi 6.0](#esxi-60)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

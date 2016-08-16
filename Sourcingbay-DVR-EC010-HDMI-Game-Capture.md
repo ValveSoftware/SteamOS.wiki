@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Using the device](#using-the-device)
+- [Manual](#manual)
+- [Specifications](#specifications)
+  - [General](#general)
+  - [Other Features](#other-features)
+  - [Packing List](#packing-list)
+- [Limitations](#limitations)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 The Sourcingbay DVR-EC010 HDMI Game Capture device is a cheap (roughly 60 USD) capture device that works in a simple way, capturing gameplay, BIOS, UEFI, et. all from an HDMI source.
 

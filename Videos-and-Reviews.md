@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [SteamOS general information](#steamos-general-information)
+- [Valve Hardware Reviews](#valve-hardware-reviews)
+- [Steam Machine reviews](#steam-machine-reviews)
+- [Talks, editorials, and white papers](#talks-editorials-and-white-papers)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 This page contains _non-How-To_ Multimedia (text, videos, audio) for SteamOS and related items. For videos around how-to's and troubleshooting, please see the [Troubleshooting and How-To](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting-and-How-To) portal page.
 

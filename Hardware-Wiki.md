@@ -2,7 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Table of contents](#table-of-contents)
 - [Important: Please read](#important-please-read)
 - [About](#about)
 - [Resources for hardware and driver reference](#resources-for-hardware-and-driver-reference)

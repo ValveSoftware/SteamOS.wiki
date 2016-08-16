@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Using unzip (main installers)](#using-unzip-main-installers)
+- [Using dd (ISO image installations)](#using-dd-iso-image-installations)
+- [Using the SteamOS-Mega-Downloader](#using-the-steamos-mega-downloader)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ###Using unzip (main installers)
 
 1. Locate you usb drive (e.g. /dev/sdX)

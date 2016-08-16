@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Boot directly into desktop](#boot-directly-into-desktop)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Boot directly into desktop
 
 The best way would probably be disabling autologin. In desktop open terminal by clicking the activities button in the top left corner and typing "Terminal". Note: remove `sudo` from any of the below commands if working from recovery mode as user `root`.
