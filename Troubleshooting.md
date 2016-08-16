@@ -36,7 +36,7 @@ Those who have purchased Steam Machines from the likes of Alienware, Syber, Zota
 
 # What to do if you cannot start SteamOS
 
-**Recovery Mode**
+## Recovery Mode
 
 If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.
 
@@ -51,27 +51,29 @@ ifconfig
 dhclient eth0
 ```
 
-**Temporarily disabling Auto-login**
+## Restoring missing files and/or update Steam
+
+At times, a bad update, or incorrectly applied Steam update can really bring things to a halt. Most recently (as of time of writing), the update did not go smoothly, and users were left without a key folder, `/home/steam/.local/share/Steam/tenfoot`. This folder is required to launch Big Picture Mode. So what do you do? You have 2 main options:
+
+### Run steam via a "fake X server" utility 
+
+The below command should allow Steam to update from the CLI / SSH. You will need the program xvfb, which is in the SteamOS repository. An example log of the below actions can be found [here](). After some time of pulling down files, you should get a "Continuing" message. SteamOS BPM should just automatically start. If it does not, wait 5 or so minutes and perform `sudo reboot`. If BPM starts by itself, let your system sit for 5-10 minutes. Chances are, `/usr/bin/steamos-autorepair.sh` will reboot when it has finished it's part.
+
+```
+sudo su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
+```
+
+### Temporarily disabling Auto-login and update Steam manually
 
 Boot again into recovery mode. Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. 
 
-**Reset the Steam Client**
+Once you login to the desktop (preferably as user "steam"). Start 'steam' from a terminal window. If you login as user "desktop", you should be able to run `sudo -u steam -c '/usr/bin/steam'` from a terminal window. 
 
-Once you login to the desktop (preferably as user "steam"). Start 'steam' from a terminal window. If you login as user "desktop", you should be able to run `sudo -u steam steam` from a terminal window. 
-
-**Restore missing files and/or update Steam**
-
-The below command should allow Steam to update from the CLI / SSH.
-
-```
-sudo su - steam -c 'DISPLAY=:0 /usr/bin/steam
-```
-
-**Still stuck after reading through this wiki page?**
+## Still stuck after reading through this wiki page?
 
 If any of the below steps or logs proves too much, or the system is still unusable, you can also consider re-installing SteamOS. This should be considered a *last step*, unless you do not mind loosing any data. Not all games with Steam Cloud service store game saves /configurations (though, most do). You can retain the `/home` partition that stores user information by choosing the "Expert Install" of the [installation process](https://github.com/ValveSoftware/SteamOS/wiki/Installation).
 
-# Troubleshooting resources
+## Troubleshooting resources
 
 * [Reviewing log information](https://github.com/ValveSoftware/SteamOS/wiki/Reviewing-log-information)
 * [Community-made diagnostic script](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/utilities/steamos-systeminfo-tool.sh)
