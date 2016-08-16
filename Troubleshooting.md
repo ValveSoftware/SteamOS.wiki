@@ -1,30 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [About](#about)
-- [Owners of Steam Machines](#owners-of-steam-machines)
-- [What do do if you cannot start SteamOS](#what-to-do-if-you-cannot-start-steamos)
-- [Troubleshooting resources](#troubleshooting-resources)
-- [General SteamOS Issues](#general-steamos-issues)
-  - [Common Installation Issues](#common-installation-issues)
-  - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
-  - [I saw an announcement for an OS update, why don't I have it?](#i-saw-an-announcement-for-an-os-update-why-dont-i-have-it)
-  - [The "Restart to update SteamOS" flag won't go away](#the-restart-to-update-steamos-flag-wont-go-away)
-  - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
-  - [SteamOS Doesn't Use The Best Resolution Or Refresh Rate For My Display](#steamos-doesnt-use-the-best-resolution-or-refresh-rate-for-my-display)
-  - [Switching to desktop mode leaves monitor/TV with no signal](#switching-to-desktop-mode-leaves-monitortv-with-no-signal)
-  - [The steamos-autorepair process](#the-steamos-autorepair-process)
-  - [The date/time is not right](#the-date--time-is-not-right)
-- [Steam Issues](#steam-issues)
-  - [Steam Freezes](#steam-freezes)
-  - [Steam Doesn't Launch](#steam-doesnt-launch)
-  - [The Steam BPM browser fails to play web content correctly](#the-steam-bpm-browser-fails-to-play-web-content-correctly)
-- [Game Issues](#game-issues)
-  - [Game Freezes](#game-freezes)
-  - [Game Doesn't Launch](#game-doesnt-launch)
-- [Hardware Issues](#hardware-issues)
-  - [Closing laptop lid, causes SteamOS to suspend / sleep](closing-laptop-lid-causes-steamos-to-suspend--sleep)
 
 # About
 This page contains community-driven help for various SteamOS and Steam hardware issues. For most issues, it is asked that you please first check the [Steam Universe](https://steamcommunity.com/groups/steamuniverse
