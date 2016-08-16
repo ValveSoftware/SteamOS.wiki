@@ -44,7 +44,7 @@ Those who have purchased Steam Machines from the likes of Alienware, Syber, Zota
 
 # What to do if you cannot start SteamOS
 
-## Restoring missing files and/or update Steam
+## Restoring missing files and/or updating Steam
 
 At times, a bad update, or incorrectly applied Steam update can really bring things to a halt. Most recently (as of time of writing), the update did not go smoothly, and users were left without a key folder, `/home/steam/.local/share/Steam/tenfoot`. This folder is required to launch Big Picture Mode. So what do you do? You have 2 main options:
 
@@ -57,7 +57,7 @@ The below command should allow Steam to update from the CLI / SSH. You will need
 su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
 ```
 
-**Temporarily disabling Auto-login and update Steam manually**
+**Temporarily disabling Auto-login and updating Steam manually**
 
 
 If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.
