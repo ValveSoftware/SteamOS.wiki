@@ -18,6 +18,7 @@ The below command should allow Steam to update from the CLI / SSH. You will need
 
 ```
 # Ensure we have a network connection first
+# This is REQUIRED
 ping www.google.com
 
 # Run fix
