@@ -44,22 +44,7 @@ Those who have purchased Steam Machines from the likes of Alienware, Syber, Zota
 
 # What to do if you cannot start SteamOS
 
-## Restoring missing files and/or updating Steam
-
-At times, a bad update, or incorrectly applied Steam update can really bring things to a halt. Most recently (as of time of writing), the update did not go smoothly, and users were left without a key folder, `/home/steam/.local/share/Steam/tenfoot`. This folder is required to launch Big Picture Mode. So what do you do? You have 2 main options:
-
-**Run steam via a "fake X server" utility**
-
-The below command should allow Steam to update from the CLI / SSH. You will need the program xvfb, which is in the SteamOS repository. An example log of the below actions can be found [here](http://sprunge.us/IXEU
-). After some time of pulling down files, you should get a "Continuing" message. SteamOS BPM should just automatically start. If it does not, wait 5 or so minutes and perform `sudo reboot`. If BPM starts by itself, let your system sit for 5-10 minutes. Chances are, `/usr/bin/steamos-autorepair.sh` will reboot when it has finished it's part.
-
-```
-apt-get install -y xvfb
-su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
-```
-
-**Temporarily disabling Auto-login and updating Steam manually**
-
+## Recovery mode
 
 If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.
 
@@ -73,6 +58,27 @@ ifconfig
 # Example, call DHCP to get an IP address on eth0 (wired connection)
 dhclient eth0
 ```
+
+## Restoring missing files and/or updating Steam
+
+At times, a bad update, or incorrectly applied Steam update can really bring things to a halt. Most recently (as of time of writing), the update did not go smoothly, and users were left without a key folder, `/home/steam/.local/share/Steam/tenfoot`. This folder is required to launch Big Picture Mode. So what do you do? You have 2 main options:
+
+**Run steam via a "fake X server" utility**
+
+The below command should allow Steam to update from the CLI / SSH. You will need the program xvfb, which is in the SteamOS repository. An example log of the below actions can be found [here](http://sprunge.us/IXEU
+). After some time of pulling down files, you should get a "Continuing" message. SteamOS BPM should just automatically start. If it does not, wait 5 or so minutes and perform `sudo reboot`. If BPM starts by itself, let your system sit for 5-10 minutes. Chances are, `/usr/bin/steamos-autorepair.sh` will reboot when it has finished it's part.
+
+
+```
+# Ensure we have a network connection first
+ping www.google.com
+
+# Run fix
+apt-get install -y xvfb
+su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
+```
+
+**Temporarily disabling Auto-login and updating Steam manually**
 
 Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. 
 
