@@ -12,9 +12,10 @@ At times, a bad update, or incorrectly applied Steam update can really bring thi
 
 **Run steam via a "fake X server" utility**
 
-The below command should allow Steam to update from the CLI / SSH. You will need the program xvfb, which is in the SteamOS repository. An example log of the below actions can be found [here](http://sprunge.us/IXEU
-). After some time of pulling down files, you should get a "Continuing" message. SteamOS BPM should just automatically start. If it does not, wait 5 or so minutes and perform `sudo reboot`. If BPM starts by itself, let your system sit for 5-10 minutes. Chances are, `/usr/bin/steamos-autorepair.sh` will reboot when it has finished it's part.
+The below command should allow Steam to update from Recovery Mode or via SSH. You will need the program xvfb, which is in the SteamOS repository. An example log of the below actions can be found [here](http://sprunge.us/IXEU
+). It is best to do this over SSH, but can be done in Recovery Mode, provided you have a working network connection.
 
+If you are doing this via SSH, after some time of pulling down files, you should get a "Continuing" message. SteamOS BPM should just automatically start. If it does not, wait 5 or so minutes and perform `sudo reboot`. If BPM starts by itself, let your system sit for 5-10 minutes. Chances are, `/usr/bin/steamos-autorepair.sh` will reboot when it has finished it's part.
 
 ```
 # Ensure we have a network connection first
