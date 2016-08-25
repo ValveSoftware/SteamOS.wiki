@@ -5,6 +5,7 @@
 - [About](#about)
 - [Owners of Steam Machines](#owners-of-steam-machines)
 - [What to do if you cannot start SteamOS](#what-to-do-if-you-cannot-start-steamos)
+  - [Recovery Mode](#recovery-mode)
   - [Restoring missing files and/or update Steam](#restoring-missing-files-andor-updating-steam)
   - [Still stuck after reading through this wiki page?](#still-stuck-after-reading-through-this-wiki-page)
   - [Troubleshooting resources](#troubleshooting-resources)
