@@ -8,7 +8,6 @@
 - [General SteamOS Issues](#general-steamos-issues)
   - [Common Installation Issues](#common-installation-issues)
   - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
-- [Also check the contents of](#also-check-the-contents-of)
   - [I saw an announcement for an OS update, why don't I have it?](#i-saw-an-announcement-for-an-os-update-why-dont-i-have-it)
   - [The "Restart to update SteamOS" flag won't go away!](#the-restart-to-update-steamos-flag-wont-go-away)
   - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
@@ -74,7 +73,7 @@ unattended-upgrades-dpkg.log  unattended-upgrades-shutdown.log
 unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 ```
 
-# Also check the contents of
+**Also check the contents of**
 
 ```
 /run/unattended-upgrades/ready.json
