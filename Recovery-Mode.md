@@ -4,6 +4,8 @@ If SteamOS fails to fully start, or enter the default Big Picture Mode home scre
 
 Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first available recovery mode listing near the top. Usually this is the 2nd option after that selection. After some time, the boot process will land you at a root prompt. NOTE: *Any commands you enter, should not have the `sudo` prefix*. Please exercise caution. 
 
+# Establishing a network connection
+
 You will likely need a working network connection. If you need to install `libiw30` and `wireless-tools`, you can get that from [the Debian repository](http://debian.cs.binghamton.edu/debian/pool/main/w/wireless-tools). Search for a amd64.deb suffix. Despite this, it is probably just easier to connect you machine to a wired network connection.
 
 ```
