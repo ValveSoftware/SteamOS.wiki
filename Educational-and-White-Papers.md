@@ -17,4 +17,6 @@
 
 # Steam Hardware
 
+* [Steam Controller (wiki page)](https://github.com/ValveSoftware/SteamOS/wiki/Steam-Controller)
+
 # GNU/Linux
