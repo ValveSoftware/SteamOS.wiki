@@ -5,3 +5,12 @@ This wiki page is a stub. Please consider expanding it.
 # Testing input
 
 You can use some tools available to you, such as `evtest` (See: [Arch Linux wiki](https://wiki.archlinux.org/index.php/Gamepad#Testing_Your_Configuration)) to monitor input events.
+
+# Determining device specfics
+
+You can run `lsusb -v` and find the section mentioning "Steam Controller". A dump of an example command is [here](https://gist.github.com/ProfessorKaos64/5d19bc61d93ea3a41192d483b13ee37b)
+
+```
+  idVendor           0x28de 
+  idProduct          0x1142 
+```
