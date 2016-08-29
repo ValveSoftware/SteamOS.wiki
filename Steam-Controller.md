@@ -14,3 +14,5 @@ You can run `lsusb -v` and find the section mentioning "Steam Controller". A dum
   idVendor           0x28de 
   idProduct          0x1142 
 ```
+
+You can use an [online hex to decimal](http://www.binaryhexconverter.com/hex-to-decimal-converter) calculator to get the expected value for controller configuration utilities.
