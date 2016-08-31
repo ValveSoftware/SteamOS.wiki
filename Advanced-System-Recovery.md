@@ -27,6 +27,13 @@ apt-get install -y xvfb
 su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
 ```
 
+If this does not work, you can reset the installed packages and force the update again:
+
+```
+rm -rf /home/steam/.local/share/Steam/packages/*
+su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
+```
+
 **Temporarily disabling Auto-login and updating Steam manually**
 
 Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. 
