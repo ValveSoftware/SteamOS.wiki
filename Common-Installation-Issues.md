@@ -18,9 +18,10 @@ This page details some common issues and pitfalls when installing SteamOS
 Try creating you USB install media again with the methods outlined in the [Getting Started](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started) wiki page. Aside from this you can do the following when the failure occurs:
 
 1. Answer no to both prompts to enter the location
-2. From the list, choose "execute a shell"
-3. Mount your usb drive with `sudo mount /dev/sdX /cdrom`, where X is the letter of your USB drive
-4. Type `exit` and try the detection again
+2. From the list, choose "execute a shell"\
+3. List your devices with `blkid`
+4. Mount your usb drive with `sudo mount /dev/sdX /cdrom`, where X is the letter of your USB drive
+5. Type `exit` and try the detection again
 
 ## Video card is too old
 
