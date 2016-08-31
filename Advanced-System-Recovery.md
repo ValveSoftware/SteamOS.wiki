@@ -37,6 +37,8 @@ su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam 
 su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
 ```
 
+If you are told you are missing 32-bit libraries, punch the filename into [packages.debian.org](https://www.debian.org/distrib/packages#search_contents) under the search type "Package Contents." You will want to install the 32 bit variant, such as `package:i386`. 
+
 **Temporarily disabling Auto-login and updating Steam manually**
 
 Ensure you have the [desktop and steam logins](https://github.com/ValveSoftware/SteamOS/wiki/Setting-steam-and-desktop-user-passwords) set. Follow the [Change The Default Login To The Desktop Session](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Change-The-Default-Login-To-The-Desktop-Session) wiki page to boot into desktop mode directly. 
