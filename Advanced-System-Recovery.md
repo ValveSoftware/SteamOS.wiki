@@ -27,10 +27,13 @@ apt-get install -y xvfb
 su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
 ```
 
-If this does not work, you can reset the installed packages and force the update again:
+**Do NOT attempt unless you are brave :)**
+
+If this does not work, you can reset the Steam folder and bootstrap again
 
 ```
-rm -rf /home/steam/.local/share/Steam/packages/*
+rm -rf /home/steam/.local/share/Steam*
+su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam --reset'
 su - steam -c '/usr/bin/xvfb-run -a -e /tmp/steam_update_log.txt /usr/bin/steam'
 ```
 
