@@ -21,6 +21,7 @@ The main autorepair script attempts to:
 * Rebuild dkms modules (such as nvidia drivers). 
 
 [Plymouth](https://wiki.debian.org/plymouth) is called to display recovery message and progress.
+
 Script outputs updated:  20160711
 
 # What triggers this
