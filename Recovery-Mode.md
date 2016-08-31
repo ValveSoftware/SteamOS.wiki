@@ -8,6 +8,17 @@ Choose "Advanced options for SteamOS GNU/Linux", which you'll want the first ava
 
 You will likely need a working network connection. If you need to install `libiw30` and `wireless-tools`, you can get that from [the Debian repository](http://debian.cs.binghamton.edu/debian/pool/main/w/wireless-tools). Search for a amd64.deb suffix. Despite this, it is probably just easier to connect you machine to a wired network connection.
 
+## Pausing auto recovery and using SSH
+
+You can insert something akin to the below into `/usr/bin/steamos-autorepair.sh` and reboot your machine. This will give you time to run commands over SSH (if you have this installed). It is not the most clean way, but it will give you access to your already configure WLAN connection without hassle.
+
+```
+plymouth display-message --text="Sleeping for 500 seconds"
+sleep 500s
+```
+
+## Manually Establishing a connection
+
 ```
 # List network devices
 ifconfig -a
