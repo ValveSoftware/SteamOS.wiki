@@ -17,6 +17,12 @@ plymouth display-message --text="Sleeping for 500 seconds"
 sleep 500s
 ```
 
+Using a timer:
+
+```
+i=400; while [ $i -gt 0 ]; do plymouth display-message --text="Sleping for 400 seconds. $i seconds remaining"; i=`expr $i - 1`; sleep 1;  done
+```
+
 ## Manually Establishing a connection
 
 ```
