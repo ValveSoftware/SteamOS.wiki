@@ -191,8 +191,8 @@ Now when you launch the desktop, it should work like expected.
 
 A full explanation of the steamos-autorepair script can be found at the [SteamOS auto-repair process](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-auto-repair-process) wiki page.
 
-The autorepair may kick in because the Steam big picture session failed to start due to a problem with the Steam client. In this case the autorepair process will fail because it doesn’t do any client-related problem fixing.  
-You’ll end up with a boot loop with the following message:  
+The autorepair may kick in because the Steam big picture session fails to start due to a problem with the Steam client. In this case the autorepair process won’t succeed because it doesn’t do any client-related problem fixing.  
+You’ll end up with a boot loop on the following message:  
 `SteamOS is attempting to recover from a fatal error`
 
 If that happens you may try the following steps. The goal is to launch the Steam client manually from a desktop session and let it repair itself.
