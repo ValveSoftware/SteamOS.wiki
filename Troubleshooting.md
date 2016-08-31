@@ -197,7 +197,7 @@ You’ll end up with a boot loop with the following message:
 
 If that happens you may try the following steps. The goal is to launch the Steam client manually from a desktop session and let it repair itself.
 - At early boot press `Esc` repeatedly to reach boot menu
-- Choose Advanced options, and then the first (recovery mode) entry available  
+- Choose Advanced options, and then the first `(recovery mode)` entry available  
 At this stage you should be in front of a root prompt like `root@steamos:~#`
 - If not done already, create a password for `desktop` user:  
 `passwd desktop`  
