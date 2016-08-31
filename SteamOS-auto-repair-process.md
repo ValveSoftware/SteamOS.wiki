@@ -18,9 +18,9 @@ The main autorepair script attempts to:
 
 * Fix [dpkg](http://linux.die.net/man/1/dpkg) configurations that may be broken/unfinished
 * Fix unfinished/broken packages with `apt-get -f -y install`
-* Update [Plymouth](https://wiki.debian.org/plymouth) (Graphical GUI during boot)
-* rebuild dkms modules (such as nvidia drivers). 
+* Rebuild dkms modules (such as nvidia drivers). 
 
+[Plymouth](https://wiki.debian.org/plymouth) is called to display recovery message and progress.
 Script outputs updated:  20160711
 
 # What triggers this
