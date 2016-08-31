@@ -107,4 +107,19 @@ sleep 1
 reboot
 ```
 
+# Pausing auto-repair
+
+This is useful if you wish to pause the auto repair to check out things, or have a WLAN connection that you don't want to go through the trouble of setting up manually. Any set of the below commands can be inserted early on in the process, after `service plymouth-reboot start`.
+
+```
+plymouth display-message --text="Sleeping for 500 seconds"
+sleep 500s
+```
+
+Using a timer:
+
+```
+i=400; while [ $i -gt 0 ]; do plymouth display-message --text="Sleeping for 400 seconds. $i seconds remaining"; i=`expr $i - 1`; sleep 1;  done
+```
+
 
