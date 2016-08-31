@@ -2,6 +2,12 @@
 
 Methods and topics for recovering your system if you are unable to reach Steam BPM or boot your system.
 
+## Graphics Driver Problems
+
+* [Nvidia](https://github.com/ValveSoftware/SteamOS/wiki/manually-installing-nvidia-drivers)
+* AMD
+* Intel/Mesa
+
 ## Recovery mode
 
 See the "[Recovery Mode](https://github.com/ValveSoftware/SteamOS/wiki/Recovery-Mode)" wiki entry.
