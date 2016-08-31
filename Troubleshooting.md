@@ -191,21 +191,22 @@ Now when you launch the desktop, it should work like expected.
 
 A full explanation of the steamos-autorepair script can be found at the [SteamOS auto-repair process](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-auto-repair-process) wiki page.
 
-The autorepair may kick in because the Steam big picture session failed to start due to a problem with the steam client. In this case the autorepair process will fail because it doesn’t include client-related problem fixing.
+The autorepair may kick in because the Steam big picture session failed to start due to a problem with the Steam client. In this case the autorepair process will fail because it doesn’t do any client-related problem fixing.
 
-If that happen you may try the following steps to launch the steam client manually and let it fix itself.
-- At early boot press Esc repeatedly to reach boot menu
-- Choose Advanced options, and first recovery mode available
-At this stage you should be in front of a root prompt (ending with # character)
-- If not done already, create a password for desktop user:
-`passwd desktop`
-- Disable automatic login for login manager lightdm:
+If that happens you may try the following steps. The goal is to launch the steam client manually and let it repair itself.
+- At early boot press `Esc` repeatedly to reach boot menu
+- Choose Advanced options, and then the first (recovery mode) entry available  
+At this stage you should be in front of a root prompt like `root@steamos:~#`
+- If not done already, create a password for `desktop` user:  
+`passwd desktop`  
+and enter the password twice.
+- Disable automatic login for login manager `lightdm`:   
 `sed -i -e "s/^autologin-user=/#\0/" /usr/share/lightdm/lightdm.conf.d/20_steamos.conf`
-- Reboot and login as desktop with the previously set password 
+- Reboot and login as `desktop` user with the previously set password 
 - Open a terminal and launch Steam as steam user:
-`sudo su -c "steam" steam`
-Then let the steam client fix itself.
-- When done, quit steam and restore automatic login for lightdm:
+`sudo su -c "steam" steam`  
+Then let the Steam client fix itself.
+- When done, exit Steam and restore automatic login for `lightdm`:  
 `sed -i -e "s/^#\(autologin-user=\)/\1/" /usr/share/lightdm/lightdm.conf.d/20_steamos.conf`
 
 
