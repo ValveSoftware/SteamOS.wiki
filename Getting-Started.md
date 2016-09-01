@@ -7,6 +7,7 @@
   - [List of System Requirements](#list-of-system-requirements)
 - [Assessing your system for compatibility](#assessing-your-system-for-compatibility)
   - [CPU](#cpu)
+  - [Motherbord](#motherboard)
   - [Disk Drive](#disk-drive)
   - [GPU](#gpu)
   - [Dual GPU configurations](#dual-gpu-configurations)
@@ -51,6 +52,10 @@ Valve has placed standards in place for OEM's selling [Steam Machines](http://st
 ## CPU
 
 While the Steam Link will use an ARM processor, the DIY-approach with the SteamOS distribution is currently only supported on x86 processors. While Intel and AMD processors are the most popular in this spectrum, they are not the only manufacturers.
+
+## Motherboard
+
+It is not required you have a UEFI-compatible motherboard, but suggested. Ensure you do not have secure boot enabled, and CSM disabled.
 
 ## Disk Drive
 
