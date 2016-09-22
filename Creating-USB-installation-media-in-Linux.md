@@ -12,6 +12,8 @@
 
 ###Using file-roller (preferred)
 
+![file-roller](https://help.ubuntu.com/community/File%20Roller?action=AttachFile&do=get&target=archive-manager2.png)
+
 [File Roller](https://help.ubuntu.com/community/File%20Roller) is included in most distros, especially GNOME-variants. Recently I have had a bit of trouble having the installer find the USB drive as a CDROM device / install 100% correctly. The method that always worked reliably, was the GUI tool, file-roller. Simply format a drive as FAT32 using parted/gparted, and double click the ZIP archive. Extract the contents to the USB drive path.
 
 ###Using unzip (main installers)
