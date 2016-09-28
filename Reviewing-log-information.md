@@ -17,6 +17,12 @@ Logs In many cases, reviewing the logs under `/tmp/dumps/` can help. You will se
 * `/home/steam/.local/share/Steam`
 * `/home/steam/.steam`
 
+## steamos-autorepair logs
+
+Use systemd's journalctl command for this:
+
+`sudo journalctl -u steamos-autorepair.service`
+
 ## Upgrade logs
 * `/var/log/unattended-upgrades`
 
