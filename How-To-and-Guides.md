@@ -42,6 +42,7 @@ List of useful How-To information and help for SteamOS
 * [[Valve] How-To page for SteamOS](https://support.steampowered.com/kb_cat.php?id=102)
 * [[Valve] Creating a restore disk](https://support.steampowered.com/kb_article.php?ref=6963-EYVB-8167)
 * [[Valve] Installing SteamOS](https://support.steampowered.com/kb_article.php?ref=6372-YZBN-3066)
+* [Viewing FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
 * [Where can I find crash/output logs?](https://github.com/ValveSoftware/SteamOS/wiki/Reviewing-log-information)
 * [Working with display drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers)
 
