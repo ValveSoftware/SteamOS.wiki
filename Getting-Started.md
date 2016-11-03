@@ -83,7 +83,7 @@ Please be aware that your GPU must support at least OpenGL 2.1 for SteamOS. Stea
 
 |Vendor       | Driver        | Vulkan | stable ver.    | beta ver.    |Release notes                     |
 |-------------|---------------|--------|----------------|--------------|----------------------------------|
-| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.30.1 | 16.40.4 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
+| AMD | [amdgpu-pro](http://repo.steampowered.com/steamos/pool/non-free/a/amdgpu-pro-dkms) | Yes | 16.40.4 | 16.40.4 |[link](http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Beta-Driver-for-Vulkan-Release-Notes.aspxx)|
 | AMD | [fglrx](http://repo.steampowered.com/steamos/pool/non-free/f/fglrx-driver) | No | 15.9 | 15.9|[link](http://support.amd.com/en-us/kb-articles/Pages/AMDCatalyst15-9LINReleaseNotes.aspx)|
 | Intel | intel + [mesa](http://repo.steampowered.com/steamos/pool/main/m/mesa)<sup> [\[2\]](#cite2)</sup><sup>[\[3\]](#cite3)</sup>  | No | 10.6.3 |10.6.3 |[link](http://www.mesa3d.org/) |
 | Nvidia | [nvidia](http://repo.steampowered.com/steamos/pool/non-free/n/nvidia-graphics-drivers) | Yes | 367.00.27 |367.00.27 |[link](https://developer.nvidia.com/vulkan-driver) | \
