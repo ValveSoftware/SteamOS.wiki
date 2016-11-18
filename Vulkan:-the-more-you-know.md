@@ -14,6 +14,10 @@
 
 > Vulkan is a low-overhead, cross-platform 3D graphics and compute API first announced at GDC 2015 by the Khronos Group. The Vulkan API was initially referred to as the "next generation OpenGL initiative" by Khronos, but use of those names were discontinued once the Vulkan name was announced. Vulkan is derived from and built upon components of AMD's Mantle API, which was donated by AMD to Khronos with the intent of giving Khronos a foundation on which to begin developing a low-level API that they could standardize across the industry, much like OpenGL<sup>[1](#cite1)</sup>.
 
+# Identifying Vulkan capability 
+
+See: http://vulkan.gpuinfo.org/
+
 # Links
 
 * [GitHub (Khronos Group)](https://github.com/KhronosGroup)
