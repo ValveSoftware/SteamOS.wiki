@@ -1,26 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [About](#about)
-- [SteamOS Install process](#steamos-install-process)
-- [Post-installation actions](#post-installation-actions)
-  - [](#)
-- [The boot process](#the-boot-process)
-  - [# The boot process](##-the-boot-process)
-  - [](#-1)
-- [The update process](#the-update-process)
-  - [# The update process](##-the-update-process)
-  - [](#-2)
-  - [# Unattended upgrades](##-unattended-upgrades)
-- [Unattended upgrades](#unattended-upgrades)
-  - [History behind how unattended upgrades work](#history-behind-how-unattended-upgrades-work)
-  - [What creates reboot/update notifications?](#what-creates-rebootupdate-notifications)
-- [GPU drivers / Display](#gpu-drivers--display)
-- [Citations](#citations)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # About
 The purpose of this page is to breakdown the different technical and architectural areas of SteamOS. What is similar to Debian? What is added?
 
@@ -29,13 +6,12 @@ The purpose of this page is to breakdown the different technical and architectur
 See: [Installation](https://github.com/ValveSoftware/SteamOS/wiki/Installation)
 
 # Post-installation actions
+
 A number of items are processed after a clean installation of SteamOS.
 
 See: [post_install.sh](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc)
 
----
 # The boot process
----
 
 In a semi-linear fashion, the boot workflow is:
 
@@ -52,17 +28,14 @@ In a semi-linear fashion, the boot workflow is:
 9. Any Steam updates or SteamOS upgrades(via the [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c) are processed. `/etc/apt/apt.conf.d` processes configuration files in numerical order.
 10. Any updates requiring reboot will signal the Gnome "inbox" notification to notify the user a reboot/restart is needed.
 
----
 # The update process
----
 
 This script fires off after login. It handles a few scenarios where packages may have been misconfigured, the unattended upgrades for the OS, and notifications for the Steam client.
 
 See: [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c_
 
----
 # Unattended upgrades
----
+
 Unattended upgrades are processed after a user logs into the Steam client. The client is designed to automatically run `/usr/bin/steamos-update` after this has occurred. Based on numerical pinning in in `/etc/apt/apt.conf.d/<conf_file>`, software packages are upgraded automatically. The configuration determines what sources, from where, and how to handle conflicts (if applicable).
 
 See: [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c)
