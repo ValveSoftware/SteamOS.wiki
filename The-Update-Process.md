@@ -19,6 +19,10 @@ Information regarding update notifications on SteamOS
 
 Once you login, [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/5c8dff20378c04bf5bb3) fires off. This will process a few items, including the [unattended-upgrade](https://github.com/Jimdo/unattended-upgrades/blob/master/unattended-upgrade) process. After this script is complete, the "inbox" is refreshed. Any updates requiring restart of the Steam client or SteamOS will be indicated by an envelope in the top right corner of the screen.
 
+# SteamOS boot workflow
+
+See: [SteamOS-Boot-Process](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-Boot-Process)
+
 # The "Restart to update SteamOS" flag won't go away!
 
 _Do not anything in this section if you have not carefully read through the previous "Debugging SteamOS upgrade issues" entry!_
