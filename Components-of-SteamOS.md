@@ -1,34 +1,43 @@
 # About
-The purpose of this page is to breakdown the different areas of SteamOS. What is similar to Debian? What is added?
+The purpose of this page is to breakdown the different technical and architectural areas of SteamOS. What is similar to Debian? What is added?
+
+# SteamOS Install process
+
+See: [Installation](https://github.com/ValveSoftware/SteamOS/wiki/Installation)
+
+# Post-installation actions
+A number of items are processed after a clean installation of SteamOS.
+
+See: [post_install.sh](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc)
 
 ---
 # The boot process
 ---
 
-In a linear fashion, the boot workflow is:
+In a semi-linear fashion, the boot workflow is:
 
 1. User turns on machine
 2. GRUB bootloader loads and executes the default kernel and initrd image
 3. Services and run-level programs are started
-4. If [Plymouth](https://en.wikipedia.org/wiki/Plymouth_(software)) fails to start, the [autorepair service](steamos-autorepair.service) as a "run once" type, kicking off `[/usr/bin/steamos-autorepair]
-5. The greeter service, [lightdm](https://en.wikipedia.org/wiki/LightDM) is started, which processes the supplimentary file [/usr/share/lightdm/lightdm.conf.d/20_steamos.conf](https://gist.github.com/mdeguzis/f731e2f2611a145a18373d8efb1e010b). This automatically performs a log in for user "steam".
-
-
-
-(https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc)`
-5. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compository (steamcompmgr) and Steam itself
-3. User logs in
-4. `/usr/bin/steamos-update` fires off
+4. If [Plymouth](https://en.wikipedia.org/wiki/Plymouth_(software)) fails to start, the [autorepair service](steamos-autorepair.service) as a "run once" type, kicking off [/usr/bin/steamos-autorepair](https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc)
+5. The greeter service, [lightdm](https://en.wikipedia.org/wiki/LightDM) is started, which processes the supplementary file [/etc/lightdm.conf](https://gist.github.com/mdeguzis/9b2650960a39ce5731e7cccd2120a562). This automatically performs a log in for user "steam".
+  * The default sessions for users "desktop" and "steam" are set during the one-time only `post_install.sh` [here](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc#file-post_install-sh-L52).
+6. The default session for either user (typically always "steam" unless changed) is processed out of `/usr/share/xessions/<session_name>.desktop` is processed
+6. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compositor (steamcompmgr) and Steam itself
+7. User logs in
+8. `/usr/bin/steamos-update` fires off
+9. Any Steam updates or SteamOS upgrades(via the [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c) are processed. `/etc/apt/apt.conf.d` processes configuration files in numerical order.
+10. Any updates requiring reboot will signal the Gnome "inbox" notification to notify the user a reboot/restart is needed.
 
 ---
 # The update process
 ---
 
-## Unattended upgrades
+## Details behind how unattended upgrades work
 
-**Some backstory**
+*Note: This is purely anecdotal, and merely provides some insight into the process*
 
-There are [various problems](https://wiki.ubuntu.com/AutomaticUpdates) associated with unattended upgrades. The debian packages are not designed for unattended upgrades. Various things may require user intervention.
+There are [various problems](https://wiki.ubuntu.com/AutomaticUpdates) associated with unattended upgrades. The Debian packages are not designed for unattended upgrades. Various things may require user intervention.
 
 The Debian policy dictates that package upgrades must take care of preserving user changes to configuration files. This article will explain you how most packages ensure this. This is important knowledge for anyone who has to manage upgrades: knowing how it works lets you easily automate most of it and deal correctly with the fallout.
 How dpkg manages configuration files
@@ -85,7 +94,7 @@ For instance:
 /run/unattended-upgrades/ready.json (END)
 ```
 
-**Problems:****
+**Problems:**
 
 * package may prompt in the postinst script (using the read command)
 * package may ask questions with debconf
@@ -99,7 +108,6 @@ Conffile questions may come up if a package ships with an insecure configuration
 
 * [Debian policy](https://www.debian.org/doc/debian-policy/ch-files.html#s-config-files)
 * [Everything you need to know about conffiles: configuration files managed by dpkg](https://raphaelhertzog.com/2010/09/21/debian-conffile-configuration-file-managed-by-dpkg/) [backup archive link](https://archive.is/HnlFT)
-
 
 ## What creates reboot/update notifications?
 
