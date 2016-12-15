@@ -51,7 +51,7 @@ See the [Common Installation Issues](https://github.com/ValveSoftware/SteamOS/wi
 
 ## Debugging SteamOS upgrade issues
 
-If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue. The commands below are a core subset of what is going on when you check for OS updates in SteamOS. See [`/usr/bin/steamos-update`](https://gist.githubusercontent.com/ProfessorKaos64/f213ff5244b372566df06b1e94b6fe2c/raw/81f0908ca7cf142dffbe0ca64f155174713bbca2/steamos-update) for more. 
+If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue. The commands below are a core subset of what is going on when you check for OS updates in SteamOS. See [`/usr/bin/steamos-update`](https://gist.github.com/mdeguzis/5c8dff20378c04bf5bb3) for more. 
 
 **Review the output from these commands**  
 
