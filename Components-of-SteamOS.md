@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [SteamOS Install process](#steamos-install-process)
+- [Post-installation actions](#post-installation-actions)
+- [The boot process](#the-boot-process)
+- [The update process](#the-update-process)
+- [Unattended upgrades](#unattended-upgrades)
+  - [History behind how unattended upgrades work](#history-behind-how-unattended-upgrades-work)
+  - [What creates reboot/update notifications?](#what-creates-rebootupdate-notifications)
+- [GPU drivers / Display](#gpu-drivers--display)
+- [Citations](#citations)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 The purpose of this page is to breakdown the different technical and architectural areas of SteamOS. What is similar to Debian? What is added?
 
