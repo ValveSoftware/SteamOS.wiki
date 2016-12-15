@@ -25,7 +25,7 @@ In a semi-linear fashion, the boot workflow is:
 6. The default session for either user (typically always "steam" unless changed) is processed out of `/usr/share/xessions/<session_name>.desktop` is processed
 6. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compositor ([steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr)) and Steam itself
 7. User logs in
-8. `/usr/bin/steamos-update` fires off
+8. [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c) fires off
 9. Any Steam updates or SteamOS upgrades(via the [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c) are processed. `/etc/apt/apt.conf.d` processes configuration files in numerical order.
 10. Any updates requiring reboot will signal the Gnome "inbox" notification to notify the user a reboot/restart is needed.
 
@@ -33,9 +33,20 @@ In a semi-linear fashion, the boot workflow is:
 # The update process
 ---
 
-## Details behind how unattended upgrades work
+This script fires off after login. It handles a few scenarios where packages may have been misconfigured, the unattended upgrades for the OS, and notifications for the Steam client.
 
-*Note: This is purely anecdotal, and merely provides some insight into the process*
+See: [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c_
+
+---
+# Unattended upgrades
+---
+Unattended upgrades are processed after a user logs into the Steam client. The client is designed to automatically run `/usr/bin/steamos-update` after this has occurred. Based on numerical pinning in in `/etc/apt/apt.conf.d/<conf_file>`, software packages are upgraded automatically. The configuration determines what sources, from where, and how to handle conflicts (if applicable).
+
+See: [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c)
+
+## History behind how unattended upgrades work
+
+*Note: This is purely anecdotal, and merely provides some insight into the process, especially if mixing sources*
 
 There are [various problems](https://wiki.ubuntu.com/AutomaticUpdates) associated with unattended upgrades. The Debian packages are not designed for unattended upgrades. Various things may require user intervention.
 
