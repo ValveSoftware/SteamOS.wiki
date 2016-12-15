@@ -21,7 +21,7 @@ Once you login, [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/5c8df
 
 # SteamOS boot workflow
 
-See: [SteamOS-Boot-Process](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-Boot-Process)
+See: [SteamOS-Boot-Process](https://github.com/ValveSoftware/SteamOS/wiki/Components-of-SteamOS#the-boot-process)
 
 # The "Restart to update SteamOS" flag won't go away!
 
