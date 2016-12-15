@@ -7,9 +7,9 @@
 - [Post-installation actions](#post-installation-actions)
 - [The boot process](#the-boot-process)
 - [The update process](#the-update-process)
+  - [What creates reboot/update notifications?](#what-creates-rebootupdate-notifications)
 - [Unattended upgrades](#unattended-upgrades)
   - [History behind how unattended upgrades work](#history-behind-how-unattended-upgrades-work)
-  - [What creates reboot/update notifications?](#what-creates-rebootupdate-notifications)
 - [GPU drivers / Display](#gpu-drivers--display)
 - [Citations](#citations)
 
@@ -50,6 +50,12 @@ In a semi-linear fashion, the boot workflow is:
 This script fires off after login. It handles a few scenarios where packages may have been misconfigured, the unattended upgrades for the OS, and notifications for the Steam client.
 
 See: [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c_
+
+## What creates reboot/update notifications?
+
+`update-notifier-common` was removed in Debian Jessie. `unattended-upgrades` now includes a simple script `/etc/kernel/postinst.d/unattended-upgrades` which touches the file. `reboot-notifier` is another small package which is compatible with the format of update-notifier-common. SteamOS makes use of `unattended-upgrades` to update the system in a seamless fashion.
+
+Once you login, [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/5c8dff20378c04bf5bb3) fires off. This will process a few items, including the [unattended-upgrade](https://github.com/Jimdo/unattended-upgrades/blob/master/unattended-upgrade) process. After this script is complete, the "inbox" is refreshed. Any updates requiring restart of the Steam client or SteamOS will be indicated by an envelope in the top right corner of the screen.
 
 # Unattended upgrades
 
@@ -132,12 +138,6 @@ Conffile questions may come up if a package ships with an insecure configuration
 
 * [Debian policy](https://www.debian.org/doc/debian-policy/ch-files.html#s-config-files)
 * [Everything you need to know about conffiles: configuration files managed by dpkg](https://raphaelhertzog.com/2010/09/21/debian-conffile-configuration-file-managed-by-dpkg/) [backup archive link](https://archive.is/HnlFT)
-
-## What creates reboot/update notifications?
-
-`update-notifier-common` was removed in Debian Jessie. `unattended-upgrades` now includes a simple script `/etc/kernel/postinst.d/unattended-upgrades` which touches the file. `reboot-notifier` is another small package which is compatible with the format of update-notifier-common. SteamOS makes use of `unattended-upgrades` to update the system in a seamless fashion.
-
-Once you login, [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/5c8dff20378c04bf5bb3) fires off. This will process a few items, including the [unattended-upgrade](https://github.com/Jimdo/unattended-upgrades/blob/master/unattended-upgrade) process. After this script is complete, the "inbox" is refreshed. Any updates requiring restart of the Steam client or SteamOS will be indicated by an envelope in the top right corner of the screen.
 
 # GPU drivers / Display
 
