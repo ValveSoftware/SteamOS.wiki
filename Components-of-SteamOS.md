@@ -23,7 +23,7 @@ In a semi-linear fashion, the boot workflow is:
 5. The greeter service, [lightdm](https://en.wikipedia.org/wiki/LightDM) is started, which processes the supplementary file [/etc/lightdm.conf](https://gist.github.com/mdeguzis/9b2650960a39ce5731e7cccd2120a562). This automatically performs a log in for user "steam".
   * The default sessions for users "desktop" and "steam" are set during the one-time only `post_install.sh` [here](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc#file-post_install-sh-L52).
 6. The default session for either user (typically always "steam" unless changed) is processed out of `/usr/share/xessions/<session_name>.desktop` is processed
-6. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compositor (steamcompmgr) and Steam itself
+6. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compositor ([steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr)) and Steam itself
 7. User logs in
 8. `/usr/bin/steamos-update` fires off
 9. Any Steam updates or SteamOS upgrades(via the [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c) are processed. `/etc/apt/apt.conf.d` processes configuration files in numerical order.
@@ -114,6 +114,12 @@ Conffile questions may come up if a package ships with an insecure configuration
 `update-notifier-common` was removed in Debian Jessie. `unattended-upgrades` now includes a simple script `/etc/kernel/postinst.d/unattended-upgrades` which touches the file. `reboot-notifier` is another small package which is compatible with the format of update-notifier-common. SteamOS makes use of `unattended-upgrades` to update the system in a seamless fashion.
 
 Once you login, [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/5c8dff20378c04bf5bb3) fires off. This will process a few items, including the [unattended-upgrade](https://github.com/Jimdo/unattended-upgrades/blob/master/unattended-upgrade) process. After this script is complete, the "inbox" is refreshed. Any updates requiring restart of the Steam client or SteamOS will be indicated by an envelope in the top right corner of the screen.
+
+# GPU drivers / Display
+
+Graphics switching and glx-alternatives are processed via [/etc/init.d/update-graphics](https://gist.github.com/mdeguzis/cf7fa5e2cf510540e29760b79c167052). This runs as a service and is designed to update the graphics stack based on your current hardware.
+
+See: [Working-with-display-drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers)
 
 # Citations
 
