@@ -69,7 +69,7 @@ There is a classic system V init script that handles graphics switching. This sc
 
 You will see here how drivers are processed, and how services are handled.
 
-The complete raw text of this file (as of 20160601) can be found in [this GitHub Gist](https://gist.github.com/ProfessorKaos64/cf7fa5e2cf510540e29760b79c167052).
+The complete raw text of this file (as of 20160601) can be found in [this GitHub Gist](https://gist.github.com/mdeguzis/cf7fa5e2cf510540e29760b79c167052).
 
 # Running Mesa drivers instead of fglrx
 
