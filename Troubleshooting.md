@@ -88,7 +88,7 @@ For further reading, please see [this entry](https://github.com/ProfessorKaos64/
 SteamOS update levels depend on 2 things roughly:
 
 1. If you have `steamos-beta-repo` installed or not (optional)
-2. The current version of `steamos-updatelvel`
+2. The current version of `steamos-updatelevel`
 
 You can see that here:
 ```
