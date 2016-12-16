@@ -47,5 +47,9 @@ On the [Getting Started](https://github.com/ValveSoftware/SteamOS/wiki/Getting-S
 # Ready to begin?
 Head on over to the [Getting Started](https://github.com/ValveSoftware/SteamOS/wiki/Getting-Started) wiki page. There you will find some good information on installing SteamOS. Be also sure to check out the link on the right side, including several How-To's, the hardware wiki, and FAQ pages. 
 
+# Want to learn more?
+
+See the Documentation Portal wiki links to your right.
+
 # References
 1. <a name="cite1"></a>[SteamOS (Wikipedia)](https://en.wikipedia.org/wiki/SteamOS)
