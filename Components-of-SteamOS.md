@@ -49,7 +49,7 @@ In a semi-linear fashion, the boot workflow is:
 
 This script fires off after login. It handles a few scenarios where packages may have been misconfigured, the unattended upgrades for the OS, and notifications for the Steam client.
 
-See: [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c_
+See: [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c)
 
 ## What creates reboot/update notifications?
 
