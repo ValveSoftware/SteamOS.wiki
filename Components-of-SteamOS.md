@@ -73,7 +73,7 @@ Once you login, [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/5c8df
 
 # Unattended upgrades
 
-Unattended upgrades are processed after a user logs into the Steam client. The client is designed to automatically run `/usr/bin/steamos-update` after this has occurred. Based on numerical pinning in in `/etc/apt/apt.conf.d/<conf_file>`, software packages are upgraded automatically. The configuration determines what sources, from where, and how to handle conflicts (if applicable).
+Unattended upgrades are processed after a user logs into the Steam client. The client is designed to automatically run `/usr/bin/steamos-update` after this has occurred. Based on numerical pinning in `/etc/apt/apt.conf.d/<conf_file>`, software packages are upgraded automatically. The configuration determines what sources, from where, and how to handle conflicts (if applicable).
 
 See: [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c)
 
