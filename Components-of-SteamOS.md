@@ -35,7 +35,7 @@ In a semi-linear fashion, the boot workflow is:
 1. User turns on machine
 2. GRUB bootloader loads and executes the default kernel and initrd image
 3. Services and run-level programs are started
-4. If [Plymouth](https://en.wikipedia.org/wiki/Plymouth_(software)) fails to start, the [autorepair service](steamos-autorepair.service) as a "run once" type, kicking off [/usr/bin/steamos-autorepair](https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc)
+4. If [Plymouth](https://en.wikipedia.org/wiki/Plymouth_(software)) fails to start, the [autorepair service](steamos-autorepair.service), as a "run once" type, initiates [/usr/bin/steamos-autorepair](https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc)
 5. The greeter service, [lightdm](https://en.wikipedia.org/wiki/LightDM) is started, which processes the supplementary file [/etc/lightdm.conf](https://gist.github.com/mdeguzis/9b2650960a39ce5731e7cccd2120a562). This automatically performs a log in for user "steam".
   * The default sessions for users "desktop" and "steam" are set during the one-time only `post_install.sh` [here](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc#file-post_install-sh-L52).
 6. The default session for either user (typically always "steam" unless changed) is processed out of `/usr/share/xessions/<session_name>.desktop` is processed
