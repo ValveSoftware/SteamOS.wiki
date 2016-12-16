@@ -81,7 +81,7 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 
 The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. `ready.json` will also show what may be causing the issue. This file will show packages to install, upgrade, as well as those that are possibly being held back.
 
-For further reading, please see [this entry](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades).
+For further reading, please see [this entry](https://github.com/ValveSoftware/SteamOS/wiki/Components-of-SteamOS#unattended-upgrades).
 
 ## I saw an announcement for an OS update, why don't I have it?
 
@@ -145,7 +145,7 @@ If a package sticks here, it is advised to:
 
 So, if Steam is running and `/var/run/reboot-required` exists, a Steam UI flag is displayed. This should be gone after a reboot, but if it isn't then it is suggested you delete it manually. `/var/run/reboot-required.pkgs` (if present) should tell you which packages required the reboot. As noted above `ready.json` may hold some information important for debugging as well.
 
-For more information, please the wiki page [update-notifications](https://github.com/ValveSoftware/SteamOS/wiki/Update-Notifications)
+For more information, please the wiki page [update-notifications](https://github.com/ValveSoftware/SteamOS/wiki/Components-of-SteamOS#the-update-process)
 
 ## Gnome-terminal does not launch on SteamOS Brewmaster!
 
@@ -189,7 +189,7 @@ Now when you launch the desktop, it should work like expected.
 
 ## Autorepair boot loop
 
-A full explanation of the steamos-autorepair script can be found at the [SteamOS auto-repair process](https://github.com/ValveSoftware/SteamOS/wiki/SteamOS-auto-repair-process) wiki page.
+A full explanation of the steamos-autorepair script can be found at the [SteamOS auto-repair process](https://github.com/ValveSoftware/SteamOS/wiki/Components-of-SteamOS#the-autorepair-process) wiki page.
 
 The autorepair may kick in because the Steam big picture session fails to start due to a problem with the Steam client. In this case the autorepair process won’t succeed because it doesn’t do any client-related problem fixing.  
 You’ll end up with a boot loop on the following message:  
