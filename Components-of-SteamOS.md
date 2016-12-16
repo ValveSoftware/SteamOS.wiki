@@ -163,7 +163,8 @@ See: [Working-with-display-drivers](https://github.com/ValveSoftware/SteamOS/wik
 
 * With a normal, unaltered system start, lightdm will log in user "steam" automatically, in which the default session (set during post-install) "steamos-sessoin" is launched. 
 * Once the "Desktop Session" is enabled in the Steam Client > Settings Gear > Interface, an option to exit to the desktop is inserted into the power menu. 
-  * The work to make this happen was already done in post-install, so what is happening here, is you are switching to a new TTY and logging in as user "desktop", which calls about the default session "gnome" for that user.
+  * The work to make this happen was already done in post-install, so what is happening here, is you are switching to a new session (on a different TTY) and logging in as user "desktop", which calls about the default session "gnome" for that user.
+  * This script is presumably a reverse of the `/usr/bin/returntosteam`, but baked into the Linux client
 * A desktop icon, named "[Return to Steam](https://gist.github.com/mdeguzis/44390f6c33286d062c1b36eddc431ec6)" initiates the script [/usr/bin/returntosteam](https://gist.github.com/mdeguzis/52c6a825a86330c531ff981a460170e4), which switches the you back to the original session user "steam" started earlier, as before, with `dbus-send`. This icon is not to be confused with the normal [steam.desktop](https://gist.github.com/mdeguzis/68fad717a06625df4da0a9dd2d952bca) desktop file.
 
 # The autorepair process
