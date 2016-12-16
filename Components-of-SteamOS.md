@@ -26,6 +26,18 @@ See: [Installation](https://github.com/ValveSoftware/SteamOS/wiki/Installation)
 
 A number of items are processed after a clean installation of SteamOS.
 
+As a general overview, this includes:
+
+* User and user group creation
+* Seat defaults for lightdm (the graphical greeter)
+* Setup configuration and processing of the recovery image
+* Creation and teardown of `/usr/bin/post_logon.sh`
+* Network connection setup
+* Default session configuration via `dbus-send`
+* Grub setup
+* Temporary sudo configuration for `/usr/bin/post_logon.sh`
+* Early graphics handling and installation of GPU drivers
+
 See: [post_install.sh](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc)
 
 # The boot process
