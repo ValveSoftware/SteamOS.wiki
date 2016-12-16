@@ -170,7 +170,7 @@ See also: [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftwar
 
 # The autorepair process
 
-As mentioned abov, the [autorepair service](https://gist.github.com/mdeguzis/db9df72b6f7f72cb65ce178dda192261), is a "run once" type service. This initiates [/usr/bin/steamos-autorepair](https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc), which performs the following tasks
+As mentioned above, the [autorepair service](https://gist.github.com/mdeguzis/db9df72b6f7f72cb65ce178dda192261), is a "run once" type service. This initiates [/usr/bin/steamos-autorepair](https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc), which performs the following tasks
 
 1. Checks if the greeter, Lightdm, fails to start within an acceptable time frame (10 seconds)
 2. Starts dependent services for script
