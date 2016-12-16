@@ -204,7 +204,7 @@ At this stage you should be in front of a root prompt like `root@steamos:~#`
 and enter the password twice.
 - Disable automatic login for login manager `lightdm`:   
 `sed -i -e "s/^autologin-user=/#\0/" /usr/share/lightdm/lightdm.conf.d/20_steamos.conf`
-- Reboot and login as `desktop` user with the previously set password. *Note: If you get an error right after login, see [this](#Error-right-after-login-as-desktop-user)*
+- Reboot and login as `desktop` user with the previously set password. *Note: If you get an error right after login, see [this](#error-right-after-login-as-desktop-user)*
 - Open a terminal and launch Steam as steam user:
 `sudo su -c "steam" steam`  
 Then let the Steam client fix itself.
@@ -216,7 +216,7 @@ Then let the Steam client fix itself.
 
 When, during troubleshooting, you get an error immediately after logging in as desktop user, SteamOS is broken. You can repair SteamOS by choosing the "Restore System Partition" item in the bootloader. Important to note is that this will only fix your OS, not the Steam Client itself. It is possible that both your OS and the steam client are broken. Running a broken Steam Client on a restored OS might break the OS again.
 
-To fix this, you need to do the steps described in "[Autorepair boot loop](#Autorepair-boot-loop)" immediately after restoring the system partition. So after restoring the system partition you have to login as "desktop" user without first starting steam normally.
+To fix this, you need to do the steps described in "[Autorepair boot loop](#autorepair-boot-loop)" immediately after restoring the system partition. So after restoring the system partition you have to login as "desktop" user without first starting steam normally.
 
 ## The date / time is not right
 
