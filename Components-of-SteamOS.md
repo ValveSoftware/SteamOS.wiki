@@ -157,7 +157,8 @@ Conffile questions may come up if a package ships with an insecure configuration
 
 Graphics switching and glx-alternatives are processed via [/etc/init.d/update-graphics](https://gist.github.com/mdeguzis/cf7fa5e2cf510540e29760b79c167052). This runs as a service and is designed to update the graphics stack based on your current hardware.
 
-See: [Working-with-display-drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers)
+See: [Working-with-display-drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers)  
+See also: [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates)
 
 # Session switching
 
