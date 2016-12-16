@@ -9,6 +9,7 @@
 - [Alternate community versions of SteamOS](#alternate-community-versions-of-steamos)
 - [Ready to begin?](#ready-to-begin)
 - [References](#references)
+- [Want to learn more?](#want-to-learn-more)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
