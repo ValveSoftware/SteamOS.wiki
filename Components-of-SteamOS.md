@@ -13,6 +13,7 @@
 - [GPU drivers / Display](#gpu-drivers--display)
 - [Session switching](#session-switching)
 - [The autorepair process](#the-autorepair-process)
+- [SteamOS Differences vs. Debian](#steamos-differences-vs-debian)
 - [Citations](#citations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -21,6 +22,8 @@
 The purpose of this page is to breakdown the different technical and architectural areas of SteamOS. What is similar to Debian? What is added?
 
 # SteamOS Install process
+
+**[ ! ]** \<This section requires more expansion\> **[ ! ]**
 
 See: [Installation](https://github.com/ValveSoftware/SteamOS/wiki/Installation)
 
@@ -52,7 +55,7 @@ In a semi-linear fashion, the boot workflow is:
 4. If [LightDM](https://en.wikipedia.org/wiki/LightDM) fails to start, the [autorepair service](https://gist.github.com/mdeguzis/db9df72b6f7f72cb65ce178dda192261), as a "run once" type, initiates [/usr/bin/steamos-autorepair](https://gist.github.com/mdeguzis/4e53f81c82b69f5562eae510f65c85bc)
 5. The greeter service, [lightdm](https://en.wikipedia.org/wiki/LightDM) is started, which processes the supplementary file [/etc/lightdm.conf](https://gist.github.com/mdeguzis/9b2650960a39ce5731e7cccd2120a562). This automatically performs a log in for user "steam".
   * The default sessions for users "desktop" and "steam" are set during the one-time only `post_install.sh` [here](https://gist.github.com/mdeguzis/c6dc2b588642a0bb42c62d8bb5dc2bbc#file-post_install-sh-L52).
-  * The default session for either user (typically always "steam" unless changed) is processed out of `/usr/share/xessions/<session_name>.desktop` is processed
+  * The default session for either user (typically always "steam" unless changed) is processed out of `/usr/share/xessions/<session_name>.desktop`
 6. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compositor ([steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr)) and Steam itself
 7. User logs in
 8. [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c) fires off
@@ -178,6 +181,10 @@ As mentioned above, the [autorepair service](https://gist.github.com/mdeguzis/db
 4. Repair attempts are made with `dpkg` and `apt-get` to fix any misconfigurations and other problems with packages. 
 5. [DKMS](https://en.wikipedia.org/wiki/Dynamic_Kernel_Module_Support) modules are forcefully rebuilt
 6. User is notified repair is complete and system is restarted
+
+# SteamOS differences vs. Debian
+
+**[ ! ]** \<This section requires more expansion\> **[ ! ]**
 
 # Citations
 
