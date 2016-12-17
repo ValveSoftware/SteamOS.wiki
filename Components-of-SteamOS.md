@@ -59,7 +59,7 @@ In a semi-linear fashion, the boot workflow is:
 6. [steamos-session](https://gist.github.com/mdeguzis/833507c42e366c6981ef52b52f1b6c2d) is initiated, starting the compositor ([steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr)) and Steam itself
 7. User logs in
 8. [/usr/bin/steamos-update](https://gist.github.com/mdeguzis/f213ff5244b372566df06b1e94b6fe2c) fires off
-9. Any Steam updates or SteamOS upgrades(via the [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c) are processed. `/etc/apt/apt.conf.d` processes configuration files in numerical order.
+9. Any Steam updates or SteamOS upgrades(via the [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43f37be80750c)) are processed. `/etc/apt/apt.conf.d` processes configuration files in numerical order.
 10. Any updates requiring reboot will signal the Gnome "inbox" notification to notify the user a reboot/restart is needed.
 
 # The update process
