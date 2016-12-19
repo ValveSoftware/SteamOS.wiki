@@ -4,6 +4,7 @@
 
 - [Welcome to the SteamOS wiki!](#welcome-to-the-steamos-wiki)
 - [About SteamOS](#about-steamos)
+- [Prior versions of SteamOS](#prior-versions-of-steamos)
 - [Picking the right Steam Machine](#picking-the-right-steam-machine)
 - [About this wiki](#about-this-wiki)
 - [Alternate community versions of SteamOS](#alternate-community-versions-of-steamos)
@@ -39,6 +40,11 @@ Valve stated has added support for movies, television, and music functionality t
 
 Contributions and documentation are very welcome. This wiki is very much community-driven by awesome folks like you. Please see the contribution [guidelines](https://github.com/ValveSoftware/SteamOS/wiki/wiki-guidelines) for advice in contributing to this wiki. Most primary resources are located in the table of contents sidebar to your right. While the Steam for Linux community page has a guides section, [Steam Universe](https://steamcommunity.com/groups/steamuniverse) does not.
 
+# Prior versions of SteamOS
+
+The current release of SteamOS is codenamed "Brewmaster," based on Debian 8.x "Jessie." While there is no official page stating the prior release, Alchemist, is unsupported, several statements have been made to that effect. You can reference the official statment from John Vert (Valve) below.
+
+Source: [Steam Community](https://steamcommunity.com/groups/steamuniverse/discussions/1/496880203078572666/)
 
 # Alternate community versions of SteamOS
 
