@@ -187,7 +187,7 @@ As mentioned above, the [autorepair service](https://gist.github.com/mdeguzis/db
 **[ ! ]** \<This section requires more expansion\> **[ ! ]**
 
 * A stack of python helpers that work between the Steam Client and SteamOS to extend the functions of Steam BPM.
-
+  * *Needs expansion/proof*
 # Citations
 
 1. <a name="cite1"></a> [Everything you need to know about conffiles: configuration files managed by dpkg](https://raphaelhertzog.com/2010/09/21/debian-conffile-configuration-file-managed-by-dpkg/)
