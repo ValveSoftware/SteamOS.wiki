@@ -84,7 +84,7 @@ See: [unattended upgrade](https://gist.github.com/mdeguzis/f646b3d93cf5556bb7d43
 
 *Note: This is purely anecdotal, and merely provides some insight into the process, especially if mixing sources*
 
-There are [various problems](https://wiki.ubuntu.com/AutomaticUpdates) associated with unattended upgrades. The Debian packages are not designed for unattended upgrades. Various things may require user intervention.
+There are [various problems](https://anarc.at/blog/2016-12-22-debian-considering-automated-upgrades) associated with unattended upgrades. The Debian packages are not designed for unattended upgrades. Various things may require user intervention.
 
 The Debian policy dictates that package upgrades must take care of preserving user changes to configuration files. This article will explain you how most packages ensure this. This is important knowledge for anyone who has to manage upgrades: knowing how it works lets you easily automate most of it and deal correctly with the fallout.
 How dpkg manages configuration files
@@ -162,6 +162,8 @@ Graphics switching and glx-alternatives are processed via [/etc/init.d/update-gr
 
 See: [Working-with-display-drivers](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-display-drivers)  
 See also: [Custom Resolutions and Refresh Rates](https://github.com/ValveSoftware/SteamOS/wiki/Custom-Resolutions-And-Refresh-Rates)
+
+See also: [Debian considering automated upgrades (good info)](https://anarc.at/blog/2016-12-22-debian-considering-automated-upgrades/)
 
 # Session switching
 
