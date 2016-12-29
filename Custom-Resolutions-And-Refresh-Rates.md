@@ -5,6 +5,7 @@
 - [Warning!](#warning)
 - [Before we begin](#before-we-begin)
 - [Process](#process)
+- [Desktop Mode](#desktop-mode)a
 - [Applying the changes](#applying-the-changes)
 - [Issues tickets in progress regarding this matter](#issues-tickets-in-progress-regarding-this-matter)
 
@@ -84,9 +85,21 @@ nano /usr/bin/steamos/set_hd_mode.sh
   GOODMODES=("2560x1440" "1920x1080" "1280x720")
   GOODRATES=("60.0" "59.95" "59.9") # CEA modes guarantee or one the other, but not both?
 
-  # First, some logging
+# First, some logging
 ```
 Note that the first options in GOODMODES and GOODRATES are preferred by the script, if you were you add your preferred resolution after another functional resolution, it would never be picked.
+
+# Desktop mode
+
+T his script does not run when the desktop mode is launched, which means the Gnome gets to decide which resolution it uses. This could result in 'no signal' when launching the desktop. You can force `set_hd_mode.sh` to run by creating a file like `/home/desktop/.config/autostart/set_hd_mode.desktop` with the following content:
+
+```
+[Desktop Entry]
+Type=Application
+Exec=/usr/bin/steamos/set_hd_mode.sh
+X-GNOME-Autostart-enabled=true
+Name=sethdmode
+```
 
 # Applying the changes
 To apply the changes you just have to save them and reboot the machine or restart the window manager(can be forced  by killing Steam). In this example SteamOS would use the 2560x1440 resolution at 59.95 hz after that.
