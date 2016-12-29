@@ -5,7 +5,7 @@
 - [Warning!](#warning)
 - [Before we begin](#before-we-begin)
 - [Process](#process)
-- [Desktop Mode](#desktop-mode)e
+- [Desktop Mode](#desktop-mode)
 - [Applying the changes](#applying-the-changes)
 - [Issues tickets in progress regarding this matter](#issues-tickets-in-progress-regarding-this-matter)
 
