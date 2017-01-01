@@ -16,6 +16,8 @@ In order to use elevated privileges requiring use of "sudo," the desktop users p
 # Desktop mode
 This can be enabled in Steam > Settings > Display > Interface
 
+After enabling desktop mode the Exit button will have an additional option, "Return to Desktop" that will switch to the SteamOS desktop. 
+
 # Locating gnome-terminal
 This is located by either:
 
