@@ -24,6 +24,8 @@ This is located by either:
 1. Clicking "Activities" (top left) in desktop mode, and typing gnome-terminal
 2. Navigating to `/usr/share/applications` in a file browser and opening "Terminal"
 
+There is a bug in `brewmaster` where the `gonme-terminal` will not start if you encounter this bug you should use an alternative terminal program by typing `Alt+F2` and typing `xterm`.
+
 # Set the desktop password 
 
 ```
