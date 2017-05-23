@@ -13,7 +13,7 @@
 - [GPU drivers / Display](#gpu-drivers--display)
 - [Session switching](#session-switching)
 - [The autorepair process](#the-autorepair-process)
-- [SteamOS Differences vs. Debian](#steamos-differences-vs-debian)
+- [SteamOS differences vs. Debian](#steamos-differences-vs-debian)
 - [Citations](#citations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

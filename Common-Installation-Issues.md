@@ -4,6 +4,8 @@
 
 - [About](#about)
 - [Issues List](#issues-list)
+  - [Cannot detect CD-ROM when using USB install media](#cannot-detect-cd-rom-when-using-usb-install-media)
+  - [Video card is too old](#video-card-is-too-old)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

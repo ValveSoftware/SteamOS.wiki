@@ -3,6 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
+- [Identifying Vulkan capability](#identifying-vulkan-capability)
 - [Links](#links)
 - [Sources](#sources)
 

@@ -7,6 +7,7 @@
   - [/lib/systemd/system/lightdm.service.d/steamos-autorecover.conf](#libsystemdsystemlightdmservicedsteamos-autorecoverconf)
   - [steamos-autorepair.service](#steamos-autorepairservice)
   - [/usr/bin/steamos-autorepair](#usrbinsteamos-autorepair)
+- [Pausing auto-repair](#pausing-auto-repair)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

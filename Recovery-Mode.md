@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Establishing a network connection](#establishing-a-network-connection)
+  - [Pausing auto recovery and using SSH](#pausing-auto-recovery-and-using-ssh)
+  - [Manually Establishing a connection](#manually-establishing-a-connection)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 
 If SteamOS fails to fully start, or enter the default Big Picture Mode home screen, you may have more serious problems going on. Before continuing below, you will have to boot into recovery mode. To do this, git the ESC key several times as you start your machine. You will reach a GRUB boot menu.

@@ -4,13 +4,13 @@
 
 - [Welcome to the SteamOS wiki!](#welcome-to-the-steamos-wiki)
 - [About SteamOS](#about-steamos)
-- [Prior versions of SteamOS](#prior-versions-of-steamos)
 - [Picking the right Steam Machine](#picking-the-right-steam-machine)
 - [About this wiki](#about-this-wiki)
+- [Prior versions of SteamOS](#prior-versions-of-steamos)
 - [Alternate community versions of SteamOS](#alternate-community-versions-of-steamos)
 - [Ready to begin?](#ready-to-begin)
-- [References](#references)
 - [Want to learn more?](#want-to-learn-more)
+- [References](#references)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

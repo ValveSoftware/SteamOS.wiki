@@ -4,6 +4,7 @@
 
 - [Where to find crash logs and other output](#where-to-find-crash-logs-and-other-output)
   - [Steam Client logs](#steam-client-logs)
+  - [steamos-autorepair logs](#steamos-autorepair-logs)
   - [Upgrade logs](#upgrade-logs)
 - [How else can I review what is going on?](#how-else-can-i-review-what-is-going-on)
 - [What should I do with these logs?](#what-should-i-do-with-these-logs)

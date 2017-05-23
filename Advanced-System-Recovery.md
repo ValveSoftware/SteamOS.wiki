@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+  - [Graphics Driver Problems](#graphics-driver-problems)
+  - [Recovery mode](#recovery-mode)
+  - [Restoring missing files and/or updating Steam](#restoring-missing-files-andor-updating-steam)
+  - [Still stuck after reading through this wiki page?](#still-stuck-after-reading-through-this-wiki-page)
+  - [Troubleshooting resources](#troubleshooting-resources)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 
 Methods and topics for recovering your system if you are unable to reach Steam BPM or boot your system.
