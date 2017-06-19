@@ -31,6 +31,32 @@ Valve stated has added support for movies, television, and music functionality t
 <p align=center><a href="https://youtu.be/vrEEKIinjvE"><img src="http://i.ytimg.com/vi/vrEEKIinjvE/maxresdefault.jpg" title="What is SteamOS? | The Linux Gamer" width="600" height="320" /></a></p>
 <p align=center>Video: What is SteamOS? (Click to play)</p>
 
+# Why SteamOS?
+
+**You may be interested in SteamOS if...**
+
+* You are a gamer that wants to play PC games in the living room
+* You want a "hands free" experience, all controlled by a gamepad
+* You mainly use Steam for your gaming needs.
+
+**Why Should I choose SteamOS over Windows? What are it's advantages?**
+
+* Designed to not get in the way (see: UAC, Firewall, Virus scanners on Windows)
+* Free to use, free to hack on.
+* Custom compositor (See: [steamcompmgr](https://github.com/ValveSoftware/SteamOS/wiki/steamcompmgr)) that keeps Steam and games front and center
+* No screen tearing
+* Automatic Steam client and Operating System updates
+* 100% designed to be used from the living room with a gamepad, and therefore provides a smoother living room experience than Windows or Mac OS
+* No need to reboot for installation of Games
+* Fast boot times
+* Supported by the largest PC games vendor, Valve.
+* No need to mess with your operating system, control panel, install/uninstall of programs.
+
+**SteamOS may not be for you if...**
+
+* You require a full desktop experience
+* You cannot part with games that are only designed for Windows
+
 # Picking the right Steam Machine
 
 <p align=center><a href="https://youtu.be/PXrkHbxvumY"><img src="http://i.imgur.com/VKg0Ut7.png" title="Picking the Right Steam Machine | The Linux Gamer" width="600" height="320" /></a></p>
