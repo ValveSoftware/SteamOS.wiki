@@ -5,6 +5,7 @@
 - [Warning!](#warning)
 - [About](#about)
 - [How to enable the OS beta](#how-to-enable-the-os-beta)
+- [If you require packages from brewmaster_beta during installation](#if-you-require-packages-from-brewmaster_beta-during-installation)
 - [Original source](#original-source)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

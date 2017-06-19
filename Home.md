@@ -4,6 +4,7 @@
 
 - [Welcome to the SteamOS wiki!](#welcome-to-the-steamos-wiki)
 - [About SteamOS](#about-steamos)
+- [Why SteamOS?](#why-steamos)
 - [Picking the right Steam Machine](#picking-the-right-steam-machine)
 - [About this wiki](#about-this-wiki)
 - [Prior versions of SteamOS](#prior-versions-of-steamos)
