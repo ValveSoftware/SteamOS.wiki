@@ -120,7 +120,7 @@ However, one of the SteamOS developers [noted](https://www.reddit.com/r/SteamOS/
 # Obtaining SteamOS
 ***
 
-##Official sources and releases
+## Official sources and releases
 
 * [Main information page](http://store.steampowered.com/steamos/buildyourown)
 * [Standard ZIP archive (UEFI)](http://repo.steampowered.com/download/SteamOSInstaller.zip) 
