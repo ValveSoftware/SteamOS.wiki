@@ -31,7 +31,7 @@ The current system requirements page at store.steampowered.com/steamos are a bit
 
 Valve has placed standards in place for OEM's selling [Steam Machines](http://store.steampowered.com/hardware/#Machines) for purchase. If purchase a Steam Machine, system requirements are not something you need to worry about. However, choosing the right Steam Machine is another matter. Do I plan for upgrade ability, or size and convenience? Whether or not you build your own, or purchase a Steam Machine, SteamOS will still be at your disposal.
 
-##List of System Requirements 
+## List of System Requirements 
 
 |                |                                          |
 |----------------|------------------------------------------|
