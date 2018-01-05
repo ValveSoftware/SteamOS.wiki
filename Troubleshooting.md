@@ -52,6 +52,8 @@ See the [Common Installation Issues](https://github.com/ValveSoftware/SteamOS/wi
 
 ## Debugging SteamOS upgrade issues
 
+### Investigation
+
 If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue. The commands below are a core subset of what is going on when you check for OS updates in SteamOS. See the wiki page on the [update process](https://github.com/ValveSoftware/SteamOS/wiki/The-Update-Process) for more. 
 
 **Review the output from these commands**  
@@ -83,6 +85,34 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log. `ready.json` will also show what may be causing the issue. This file will show packages to install, upgrade, as well as those that are possibly being held back.
 
 For further reading, please see [this entry](https://github.com/ValveSoftware/SteamOS/wiki/Components-of-SteamOS#unattended-upgrades).
+
+### Manually Upgrading
+
+If you hit a black screen after updating, it's possible the unattended upgrade got stuck or packages were held back. Generally these steps can help:
+
+Find and kill the upgrade process as soon as you get the repair screen or use recovery mode
+```
+ps -aux | grep repair
+sudo kill -9 <PID>
+```
+
+Carefully review and execute a full upgrade
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get dist-upgrade
+```
+
+Once you have all packages upgraded (double check the above again), you should be ok to remove old packages:
+```
+sudo apt-get autoremove
+sudo apt-get autoclean
+```
+
+Reboot:
+```
+sudo shutdown -r now
+```
 
 ## I saw an announcement for an OS update, why don't I have it?
 
