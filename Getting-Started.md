@@ -4,6 +4,7 @@
 
 - [Notice](#notice)
   - [System Requirements](#system-requirements)
+  - [List of System Requirements](#list-of-system-requirements)
 - [Assessing your system for compatibility](#assessing-your-system-for-compatibility)
   - [CPU](#cpu)
   - [Motherboard](#motherboard)
@@ -12,6 +13,7 @@
   - [Dual GPU configurations](#dual-gpu-configurations)
 - [Before we begin](#before-we-begin)
 - [Obtaining SteamOS](#obtaining-steamos)
+  - [Official sources and releases](#official-sources-and-releases)
   - [Alternative Installers](#alternative-installers)
 - [Creating a USB key](#creating-a-usb-key)
 - [Installation](#installation)
