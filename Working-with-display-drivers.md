@@ -59,6 +59,14 @@ Driver libraries are sourced from `/usr/lib/`, such as:
 
 If you do not see your driver installed here, chances are it is not installed, properly installed, or otherwise available.
 
+# Where do these drivers get loaded from?
+When a hardware change is detected, this script is then fired off as part of the process:
+
+```
+/etc/init.d/update-graphics
+```
+Check this file on your system to get an idea of how the drivers are loaded.
+
 # Changing the targeted display driver
 
 With SteamOS beta release 115, you can drop a script into /etc/update-graphics.d and override the default graphics selection. See /etc/update-graphics.d/00-update.
