@@ -15,5 +15,6 @@
 
 |   Brand   |   Model |  OS ver.      |     link   | Tested on | Compat Lvl |
 |-----------|---------|---------------|------------|-----------|------------|
-|Saphire | Radion r9 270x 4GB|unknown|[Link](http://www.newegg.com/Product/Product.aspx?Item=N82E16814202049)|20151112|Full|
-|MSI| Radion r7 360 2GB|unknown|[Link](http://www.amazon.com/MSI-R7-360-2GD5-OC/dp/B00ZGF0TQY/ref=sr_1_1?ie=UTF8&qid=1447458435&sr=8-1&keywords=r7+360+MSI)|20151112|Full|
+|Saphire | Radeon r9 270x 4GB|unknown|[Link](http://www.newegg.com/Product/Product.aspx?Item=N82E16814202049)|20151112|Full|
+|MSI| Radeon r7 360 2GB|unknown|[Link](http://www.amazon.com/MSI-R7-360-2GD5-OC/dp/B00ZGF0TQY/ref=sr_1_1?ie=UTF8&qid=1447458435&sr=8-1&keywords=r7+360+MSI)|20151112|Full|
+|unknown | Radeon RX 580 8GB | unknown | [Link](https://www.newegg.com/Product/ProductList.aspx?Description=amd%20radeon%20rx%20580%208gb&Submit=ENE)|20190326|Full|
