@@ -11,7 +11,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Warning!
-There is _no easy way_ to opt out of the beta, you will need to either restore your system partition or wait for "brewmaster" to catch up to the brewmaster_beta! Once this has happened (which is hard to tell, unless you track changes closely), you will be once again on the "stable" OS update channel. Of the two options, restoring your system would be the easiest route, but will wipe out custom programs you have installed. For more information about performing a system restore, please see the [the relevant support article](https://support.steampowered.com/kb_article.php?s=160a1b438fe8006d03d34607aa3626 4e&ref=8470-QSKM-049). A restore will not remove your games.
+There is _no easy way_ to opt out of the beta, you will need to either restore your system partition or wait for "brewmaster" to catch up to the brewmaster_beta! Once this has happened (which is hard to tell, unless you track changes closely), you will be once again on the "stable" OS update channel. Of the two options, restoring your system would be the easiest route, but will wipe out custom programs you have installed. For more information about performing a system restore, please see the [the relevant support article](https://support.steampowered.com/kb_article.php?ref=8470-QSKM-0491). A restore will not remove your games.
 
 # About
 This page details how to opt into the beta channel of the SteamOS operating system. Please _do not_ confusing "SteamOS beta" with the Steam _client_ beta (available in Settings > System)
