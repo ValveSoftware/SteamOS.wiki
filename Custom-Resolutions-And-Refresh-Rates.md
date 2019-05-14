@@ -91,7 +91,7 @@ Note that the first options in GOODMODES and GOODRATES are preferred by the scri
 
 # Desktop mode
 
-T his script does not run when the desktop mode is launched, which means the Gnome gets to decide which resolution it uses. This could result in 'no signal' when launching the desktop. You can force `set_hd_mode.sh` to run by creating a file like `/home/desktop/.config/autostart/set_hd_mode.desktop` with the following content:
+This script does not run when the desktop mode is launched, which means the Gnome gets to decide which resolution it uses. This could result in 'no signal' when launching the desktop. You can force `set_hd_mode.sh` to run by creating a file like `/home/desktop/.config/autostart/set_hd_mode.desktop` with the following content:
 
 ```
 [Desktop Entry]
