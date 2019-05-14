@@ -63,7 +63,7 @@ To use the highest resolution found in this example, we'd have to add a resoluti
 
 **Editing:**
 ```
-nano /usr/bin/steamos/set_hd_mode.sh
+sudo nano /usr/bin/steamos/set_hd_mode.sh
 ```
 
 **set_hd_mode.sh before editing**
