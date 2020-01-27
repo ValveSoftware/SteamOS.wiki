@@ -20,7 +20,13 @@ This page details how to opt into the beta channel of the SteamOS operating syst
 
 SteamOS currently has two different repositories, the most current being "brewmaster" and "brewmaster_beta". "brewmaster_beta" is a testing release where fixes and features will gradually accumulate on a daily or weekly basis. When the beta stabilizes, those fixes will be promoted to the "brewmaster" repository. This process is similar to the existing steam/steam_beta process. Important security updates or critical bugfixes may get pushed directly to "brewmaster" if needed. We are just starting to evaluate what the best process is and the release cadence might vary in the future.
 
-If you want to opt your machine into brewmaster_beta, you can run this command from a terminal session on the desktop: "sudo apt install steamos-beta-repo" Now when SteamOS checks for updates, you will get the newer packages from the brewmaster_beta repository.
+If you want to opt your machine into brewmaster_beta, you can run this command from a terminal session on the desktop:
+
+```
+sudo apt install steamos-beta-repo
+```
+
+Now when SteamOS checks for updates, you will get the newer packages from the brewmaster_beta repository.
 
 Some people have noticed that the installed versions of some SteamOS packages are newer than the packages in the brewmaster repository. The reason for this is some installers may be built from the "brewmaster_beta" repository in order to get everyone the latest fixes. 
 
