@@ -72,7 +72,7 @@ The default partitioning scheme is as follows:
 
 **Regarding USB drives as install targets**:
 
-USB drives as install targets are _not supported_. The installer is hardcoded to ignore USB drives as install targets, This is to avoid situations where some motherboards might present USB drvices in the wrong order, causing the installer to try and install over itself (i.e. if the installer is sda, and it tries to install to sda as a target).
+USB drives as install targets are _not supported_. The installer is hardcoded to ignore USB drives as install targets, This is to avoid situations where some motherboards might present USB devices in the wrong order, causing the installer to try and install over itself (i.e. if the installer is sda, and it tries to install to sda as a target).
 
 ## GPU
 
