@@ -20,7 +20,7 @@ USB drive with at least 1 GB of free storage
 First you'll need to download the latest ISO [here](http://repo.steampowered.com/download/brewmaster/).
 
 You can use one of the following tools to flash the ISO to your USB pendrive:
-* [Rufus](https://tracker.iplocation.net/ivvy/)
+* [Rufus](https://tracker.iplocation.net/ivxx/)
 * [Win32 Disk Imager](https://tracker.iplocation.net/ivvz/)
 
 Alternatively, you could also burn the ISO to a DVD with the following tool:
