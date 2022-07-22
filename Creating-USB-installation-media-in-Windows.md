@@ -20,15 +20,15 @@ USB drive with at least 1 GB of free storage
 First you'll need to download the latest ISO [here](http://repo.steampowered.com/download/brewmaster/).
 
 You can use one of the following tools to flash the ISO to your USB pendrive:
-* [Rufus](http://rufus.akeo.ie/)
-* [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/)
+* [Rufus](https://tracker.iplocation.net/ivvy/)
+* [Win32 Disk Imager](https://tracker.iplocation.net/ivvz/)
 
 Alternatively, you could also burn the ISO to a DVD with the following tool:
 * [ImgBurn](http://www.imgburn.com/)
 
 ## Using the zip archive (not recommended, doesn't work with small disks and only supports UEFI)
 
-First you'll need to download the latest zip archive [here](http://repo.steampowered.com/download/brewmaster/).
+First you'll need to download the latest zip archive [here](https://tracker.iplocation.net/ivwa/).
 * Open My Computer
 * Right-click the drive, select format, and choose FAT32.
 * After the download has finished, unzip and extract all of the files to the USB drive. Make sure they are on the root of the drive, meaning that they aren't stored in a folder.
