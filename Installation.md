@@ -2,8 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-[Download installer](http://goo-gl.me/5dHlT)
-
 - [Official Valve documentation](#official-valve-documentation)
 - [Steam Community Guides](#steam-community-guides)
 - [Wiki Guides](#wiki-guides)
